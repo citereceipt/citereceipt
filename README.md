@@ -87,6 +87,20 @@ npx -y citereceipt mcp                    # MCP server over stdio
 claude mcp add citereceipt -- npx -y citereceipt mcp
 ```
 
+Or install the plugin, which adds the MCP server plus a skill that tells Claude when to check figures:
+
+```
+/plugin marketplace add citereceipt/citereceipt
+/plugin install citereceipt@citereceipt
+```
+
+**Skill only** (for agents that read `SKILL.md`, such as Claude Code, Codex, Cursor and OpenClaw; the skill runs the CLI through `npx`):
+
+```bash
+npx skills add citereceipt/citereceipt --skill citereceipt   # skills.sh
+clawhub install citereceipt                                  # ClawHub
+```
+
 **Claude Desktop, Cursor, VS Code and other MCP clients**
 
 ```json

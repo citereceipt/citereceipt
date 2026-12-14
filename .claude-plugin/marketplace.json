@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "citereceipt",
+  "description": "CiteReceipt for Claude Code: check every cited figure in a draft against its source.",
+  "owner": {
+    "name": "CiteReceipt",
+    "url": "https://github.com/citereceipt"
+  },
+  "plugins": [
+    {
+      "name": "citereceipt",
+      "source": "./",
+      "description": "Check every figure in a draft against the source it cites, with evidence passages, not-on-page flags and local receipts.",
+      "version": "0.1.0",
+      "homepage": "https://github.com/citereceipt/citereceipt",
+      "category": "productivity"
+    }
+  ]
+}

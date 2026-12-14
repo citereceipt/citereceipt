@@ -53,6 +53,17 @@ test("evidenceResult: not_found only when no figure is on the page; otherwise ne
   assert.match(noFig.passages[0]?.text ?? "", /Annual report/);
 });
 
+test("evidenceResult: a claim whose only figure is a date gets the not-on-page check", () => {
+  const src = check("https://e.test/climo");
+  const page = "Table 1. Progress of the average Atlantic season\n\nNumber | Named systems | Hurricanes | Major Hurricanes\n\n1 | Jun 20 | Aug 11 | Sep 1";
+  const found = evidenceResult({ text: "On average, the first hurricane forms by August 11." }, page, src);
+  assert.equal(found.verdict, "needs_judgment");
+  assert.deepEqual(found.figures, [{ raw: "August 11", onPage: true }]);
+  assert.match(found.passages[0].text, /Cell Aug 11: column "Hurricanes"/);
+  const missing = evidenceResult({ text: "On average, the first hurricane forms by August 25." }, page, src);
+  assert.equal(missing.verdict, "not_found");
+});
+
 test("summarize counts each verdict; coverage counts only supported", () => {
   const s = summarize([
     result("c1", "supported"), result("c2", "needs_judgment"), result("c3", "needs_judgment"),

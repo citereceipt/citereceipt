@@ -2,7 +2,7 @@
 // ignoring units and decimal scale (tables often put "Millions of dollars" or "(%)" only in a header).
 // It never decides whether the claim is right; it decides only whether the figure is on the page
 // and returns the passages, with table headers, for a reader (usually the calling agent) to judge.
-import { parseNumbers } from "./normalize.js";
+import { MONTHS, parseDates, parseNumbers } from "./normalize.js";
 import type { Claim } from "./types.js";
 
 export interface Passage { text: string; location: string; matched: string; overlap: number; start: number; end: number }
@@ -92,7 +92,60 @@ function rawNumbers(text: string): RawNum[] {
   return out;
 }
 
-type Fig = { raw: string; value: number; decimals: number; approx: boolean; percent?: boolean; durationTol?: number };
+type CalendarDate = { month: number; day: number; year?: number };
+type Fig = { raw: string; value: number; decimals: number; approx: boolean; percent?: boolean; durationTol?: number; date?: CalendarDate };
+
+// ---------------------------------------------------------------------------
+// Calendar dates ("August 11", "Dec 9, 2026") are figures when a claim has no other figure: a claim whose only
+// figure is a date that is not on the page is flagged like any other. Years alone and month-year mentions are not.
+
+const MONTH_RE = "jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?";
+const monthOf = (s: string): number => MONTHS[s.toLowerCase().replace(/\.$/, "")] ?? 0;
+const validDay = (month: number, day: number): boolean => month >= 1 && month <= 12 && day >= 1 && day <= 31;
+const fullYear = (y: string): number => (y.length === 2 ? 2000 + +y : +y);
+
+interface PageDate extends CalendarDate { start: number; end: number; raw: string }
+
+/** Dates with a day in a claim. */
+function claimDates(text: string): Fig[] {
+  return parseDates(text)
+    .filter((d) => d.month && d.day)
+    .map((d) => ({
+      raw: d.raw, value: (d.year ?? 0) * 10000 + d.month! * 100 + d.day!, decimals: 0, approx: false,
+      date: { month: d.month!, day: d.day!, year: d.year },
+    }));
+}
+
+/**
+ * Dates with a day on the page: every format parseDates reads, plus numeric dates in either day-month order
+ * ("8/11/2026", "11.08.2026", "2026/08/11"), "11-Aug" and "Aug-11", and the second day of a range ("Aug 11–15").
+ * Reading generously here keeps the not-on-page flag from firing on a date the page does state.
+ */
+function pageDates(text: string): PageDate[] {
+  const out: PageDate[] = [];
+  const push = (month: number, day: number, year: number | undefined, start: number, raw: string) => {
+    if (validDay(month, day)) out.push({ month, day, year, start, end: start + raw.length, raw });
+  };
+  for (const d of parseDates(text)) if (d.month && d.day) push(d.month, d.day, d.year, d.start, d.raw);
+  for (const m of text.matchAll(/(?<![\d/.])(\d{1,2})([/.])(\d{1,2})\2((?:19|20)?\d{2})(?![\d/.])/g)) {
+    const a = +m[1], b = +m[3], y = fullYear(m[4]);
+    push(a, b, y, m.index!, m[0]);
+    if (a !== b) push(b, a, y, m.index!, m[0]);
+  }
+  for (const m of text.matchAll(/(?<![\d/])((?:19|20)\d{2})\/(\d{1,2})\/(\d{1,2})(?![\d/])/g)) push(+m[2], +m[3], +m[1], m.index!, m[0]);
+  for (const m of text.matchAll(new RegExp(`\\b(\\d{1,2})-(${MONTH_RE})\\.?(?:-((?:19|20)?\\d{2}))?\\b`, "gi"))) {
+    push(monthOf(m[2]), +m[1], m[3] ? fullYear(m[3]) : undefined, m.index!, m[0]);
+  }
+  for (const m of text.matchAll(new RegExp(`\\b(${MONTH_RE})-(\\d{1,2})\\b`, "gi"))) push(monthOf(m[1]), +m[2], undefined, m.index!, m[0]);
+  for (const m of text.matchAll(new RegExp(`\\b(${MONTH_RE})\\.?\\s+(\\d{1,2})\\s?[–—-]\\s?(\\d{1,2})\\b(?:,?\\s+((?:19|20)\\d{2}))?`, "gi"))) {
+    push(monthOf(m[1]), +m[3], m[4] ? +m[4] : undefined, m.index!, m[0]);
+  }
+  return out;
+}
+
+function sameDate(a: CalendarDate, b: CalendarDate): boolean {
+  return a.month === b.month && a.day === b.day && (a.year === undefined || b.year === undefined || a.year === b.year);
+}
 
 /** Precision implied by trailing zeros: "384,000" is stated to the thousand. */
 function trailingZeroDecimals(value: number, decimals: number): number {
@@ -192,6 +245,45 @@ function isTableLine(line: string): boolean {
   return /\|/.test(line) || (line.length < 200 && (line.match(/\d[\d.,]*/g) ?? []).length >= 3);
 }
 
+/** A cell that holds a plain value ("1,869,590", "- 184,075", "27.3*", "4.5%"), not a label, a date or a year. */
+const VALUE_CELL = /^[-+–−]?\s*[$€£¥]?\s*(?:\d[\d,]*(?:\.\d+)?|\.\d+)\s*%?\*?$/;
+const YEAR_CELL = /^(?:19|20)\d{2}$/;
+
+/** A pipe-table row with at least one value cell. Rows above the first such row are header rows. */
+function isDataRow(line: string): boolean {
+  if (!line.includes("|")) return true;
+  return line.split("|").some((c) => {
+    const t = c.trim();
+    return VALUE_CELL.test(t) && !YEAR_CELL.test(t);
+  });
+}
+
+/** Index of the "|" cell of `line` that contains character offset `at`. */
+function cellIndexAt(line: string, at: number): number {
+  let idx = 0;
+  for (let i = 0; i < Math.min(at, line.length); i++) if (line[i] === "|") idx++;
+  return idx;
+}
+
+/**
+ * "Cell 30,589: row "Orbital Period (days)", column "URANUS"": where a matched value sits in a pipe table.
+ * The column is named only from header rows with exactly as many cells as the matched row, so it is never a guess.
+ */
+function cellLabel(row: string, at: number, raw: string, headers: string[]): string {
+  if (!row.includes("|") || !raw.trim()) return "";
+  const cells = row.split("|").map((c) => c.trim());
+  const idx = cellIndexAt(row, at);
+  const rowName = idx > 0 && cells[0] && !VALUE_CELL.test(cells[0]) ? cells[0] : "";
+  const colNames = headers
+    .map((h) => h.split("|").map((c) => c.trim()))
+    .filter((hc) => hc.length === cells.length && hc[idx])
+    .map((hc) => hc[idx]);
+  const parts: string[] = [];
+  if (rowName) parts.push(`row "${rowName.slice(0, 80)}"`);
+  if (colNames.length) parts.push(`column "${colNames.join(" / ").slice(0, 80)}"`);
+  return parts.length ? `Cell ${raw.trim().slice(0, 40)}: ${parts.join(", ")}` : "";
+}
+
 function clipAround(s: string, at: number, max: number): string {
   if (s.length <= max) return s;
   const a = Math.max(0, Math.min(at - Math.floor(max / 2), s.length - max));
@@ -225,25 +317,42 @@ function passageAround(text: string, start: number, end: number): RawPassage {
       captions.unshift(l);
       if (captions.length >= 2) break;
     }
-    const header = above.length ? above[above.length - 1] : undefined;
-    let headerText = "";
-    if (header && budget > 20) {
-      headerText = clipAround(header.text, 0, Math.min(budget - 1, 300));
-      budget -= headerText.length + 1;
+    // Header rows run from the top of the block down to the first data row (at most 4), so a multi-row header
+    // such as "Week ended Dec 9, 2026 | Change from week ended" / "Dec 2, 2026 | Dec 10, 2025" stays whole.
+    // A block with no such rows keeps its first line as the header.
+    const topDown = [...above].reverse();
+    let headerRows: Array<{ text: string; start: number }> = [];
+    if (line.includes("|")) {
+      for (const r of topDown) {
+        if (headerRows.length >= 4 || isDataRow(r.text)) break;
+        headerRows.push(r);
+      }
+    }
+    if (!headerRows.length && topDown.length) headerRows = [topDown[0]];
+    const label = end > start ? cellLabel(line, start - ls, text.slice(start, end), headerRows.map((h) => h.text)) : "";
+    if (label) budget -= label.length + 1;
+    const headerTexts: string[] = [];
+    for (const h of headerRows) {
+      if (budget <= 20) break;
+      const t = clipAround(h.text, 0, Math.min(budget - 1, 300));
+      headerTexts.push(t);
+      budget -= t.length + 1;
     }
     const caps = captions.filter((c) => {
       if (c.length > 200 || c.length + 1 > budget) return false;
       budget -= c.length + 1;
       return true;
     });
+    const headerStarts = new Set(headerRows.map((h) => h.start));
+    const between = above.filter((r) => !headerStarts.has(r.start)); // nearest first
     const near: string[] = [];
-    for (const r of above.slice(0, -1)) {
+    for (const r of between) {
       if (r.text.length + 1 > budget - 2) break;
       near.unshift(r.text);
       budget -= r.text.length + 1;
     }
-    const gap = above.length - 1 > near.length;
-    const parts = [...caps, ...(headerText ? [headerText] : []), ...(gap && headerText ? ["…"] : []), ...near, row];
+    const gap = between.length > near.length;
+    const parts = [...caps, ...headerTexts, ...(gap && headerTexts.length ? ["…"] : []), ...near, row, ...(label ? [label] : [])];
     return { text: parts.join("\n"), location: `chars ${ls}-${le}`, start: ls, end: le };
   }
   const half = Math.floor((MAX_PASSAGE_CHARS - 2) / 2);
@@ -294,14 +403,22 @@ function keywordPassages(claimText: string, sourceText: string, max: number): Pa
 }
 
 export function findEvidence(claim: Claim, sourceText: string, maxPassages = MAX_PASSAGES): Evidence {
-  const figs = claimFigures(claim.text ?? "");
+  // A date counts only when it is the claim's only figure ("forms by August 11"). Beside an amount it is usually an
+  // as-of date, and finding it on the page must not stop the not-on-page flag for an amount that is missing.
+  const amounts = claimFigures(claim.text ?? "");
+  const figs = amounts.length ? amounts : claimDates(claim.text ?? "");
   if (!figs.length) {
     return { figures: [], allFiguresOnPage: false, anyFigureOnPage: false, passages: keywordPassages(claim.text ?? "", sourceText, maxPassages) };
   }
-  const nums = rawNumbers(sourceText);
+  const nums = figs.some((f) => !f.date) ? rawNumbers(sourceText) : [];
+  const dates = figs.some((f) => f.date) ? pageDates(sourceText) : [];
   const cw = words(claim.text ?? "");
   const hits: { start: number; end: number; raw: string }[] = [];
-  const matchedByFig: RawNum[][] = figs.map((f) => nums.filter((n) => matchesAtSomeScale(f, n)));
+  const matchedByFig: RawNum[][] = figs.map((f) =>
+    f.date
+      ? dates.filter((d) => sameDate(f.date!, d)).map((d) => ({ value: 0, start: d.start, end: d.end, raw: d.raw }))
+      : nums.filter((n) => matchesAtSomeScale(f, n)),
+  );
   const figures = figs.map((f, i) => {
     for (const n of matchedByFig[i]) hits.push({ start: n.start, end: n.end, raw: n.raw });
     return { raw: f.raw, value: f.value, found: matchedByFig[i].length > 0 };

@@ -357,8 +357,10 @@ export function buildReceipt(results: ClaimResult[], input: AuditReceipt["input"
 
 /** The rubric handed to the calling agent, verbatim. */
 export const JUDGING_RUBRIC = `You get a claim taken from a draft, and passages from its cited source in which the claim's figures appear
-(table passages include the header rows above them; units and scale such as "Millions of dollars", "(%)",
-"(10^6 km)" are often stated only in a header). Decide, using ONLY these passages:
+(table passages include the header rows above them and may end with a line such as
+Cell 30,589: row "Orbital Period (days)", column "URANUS", naming the row and column a matched value sits in;
+units and scale such as "Millions of dollars", "(%)", "(10^6 km)" are often stated only in a header).
+Decide, using ONLY these passages:
 
 - supported: the passages state the claimed figure(s) for the same subject, the same metric, the same unit
   and the same time period or date. Honest rounding is fine when the claim signals it or the rounding is

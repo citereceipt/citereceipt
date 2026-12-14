@@ -49,7 +49,60 @@ test("figures match at any unit scale; table passages carry the header and capti
   const p = e.passages[0].text;
   assert.ok(p.length <= MAX_PASSAGE_CHARS);
   assert.match(p, /^Income statement\nMillions of dollars\nLine \| 2024 \| 2023\n…\n/, p);
-  assert.match(p, /Revenue \| 4,600 \| 3,900$/);
+  assert.match(p, /Revenue \| 4,600 \| 3,900\nCell 4,600: row "Revenue", column "2024"$/);
+});
+
+test("a multi-row table header is kept whole, down to the first data row", () => {
+  const rows = Array.from({ length: 40 }, (_, i) => `Item ${i} | ${1000 + i} | + ${i} | - ${i + 5}`).join("\n\n");
+  const page = [
+    "Millions of dollars",
+    "Assets | Week ended Dec 9, 2026 | Change from week ended",
+    "Dec 2, 2026 | Dec 10, 2025",
+    rows,
+    "Mortgage-backed securities | 1,869,590 | 0 | - 184,075",
+  ].join("\n\n");
+  const p = ev("Holdings fell by $184 billion from a year earlier.", page).passages[0].text;
+  assert.ok(p.length <= MAX_PASSAGE_CHARS);
+  assert.match(p, /Assets \| Week ended Dec 9, 2026 \| Change from week ended\nDec 2, 2026 \| Dec 10, 2025\n…\n/, p);
+  assert.match(p, /Mortgage-backed securities \| 1,869,590 \| 0 \| - 184,075\n/);
+});
+
+test("a matched cell is labelled with its row and column; the column only when the header lines up", () => {
+  const planets = [
+    "| MERCURY | VENUS | URANUS | NEPTUNE",
+    "Mass (10^24kg) | 0.330 | 4.87 | 86.8 | 102",
+    "Orbital Period (days) | 88.0 | 224.7 | 30,589 | 59,800",
+  ].join("\n\n");
+  const p = ev("Neptune takes about 30,589 days to orbit the Sun.", planets).passages[0].text;
+  assert.match(p, /\nCell 30,589: row "Orbital Period \(days\)", column "URANUS"$/, p);
+  // Header with fewer cells than the row (merged columns): row only, never a guessed column.
+  const merged = ["Item | Week ended | Change", "Dec 2 | Dec 10", "Securities | 1,869,590 | 0 | - 184,075"].join("\n\n");
+  assert.match(ev("Holdings were $1.87 trillion.", merged).passages[0].text, /\nCell 1,869,590: row "Securities"$/);
+  // Prose is not labelled.
+  assert.doesNotMatch(ev("Acme had 42 staff.", "Acme had 42 staff in 2025.").passages[0].text, /Cell /);
+});
+
+test("calendar dates are figures, found in any common format and checked for the year", () => {
+  for (const page of [
+    "1 | Jun 20 | Aug 11 | Sep 1",
+    "The first hurricane forms on 11 August on average.",
+    "Average date: August 11th.",
+    "Date: 8/11/2026",
+    "Date: 11.08.2026",
+    "Date: 2026/08/11",
+    "Opens 11-Aug-26",
+    "Season window Aug 9–11, 2026",
+  ]) {
+    assert.deepEqual(onPage("The first hurricane forms by August 11.", page), [true], page);
+  }
+  assert.deepEqual(onPage("The first hurricane forms by August 11.", "1 | Jun 20 | Aug 12 | Sep 1"), [false]);
+  assert.deepEqual(onPage("The release was dated December 9, 2026.", "Released Dec 9, 2025."), [false]);
+  assert.deepEqual(onPage("The release was dated December 9, 2026.", "Released Dec 9."), [true]);
+  // Years alone and month-year mentions are still not figures.
+  assert.deepEqual(ev("It launched in March 2025.", "It launched in April 2024.").figures, []);
+  // Beside an amount, a date is context: finding it must not hide that the amount is missing.
+  const asOf = ev("The 10-year rate was 4.07% on December 10, 2026.", "Rates on December 10, 2026: 10-year 4.14%.");
+  assert.deepEqual(asOf.figures.map((f) => [f.raw, f.found]), [["4.07%", false]]);
 });
 
 test("at most 3 passages per claim, each at most 700 characters", () => {

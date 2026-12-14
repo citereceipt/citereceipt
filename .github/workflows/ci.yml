@@ -36,3 +36,21 @@ jobs:
           cat holdout.txt
           grep -q "0/99 bad claims approved" holdout.txt
           grep -q "(81/81)" holdout.txt
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build image
+        run: docker build -t citereceipt-mcp .
+      - name: MCP handshake over stdio lists all tools
+        run: |
+          printf '%s\n' \
+            '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"ci","version":"0"}}}' \
+            '{"jsonrpc":"2.0","method":"notifications/initialized"}' \
+            '{"jsonrpc":"2.0","id":2,"method":"tools/list"}' \
+            | timeout 20 docker run -i --rm citereceipt-mcp > out.jsonl || true
+          cat out.jsonl
+          for t in check_source verify_claims audit_report record_judgments get_receipt; do
+            grep -q "\"$t\"" out.jsonl || { echo "missing tool $t"; exit 1; }
+          done

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "citereceipt",
+  "version": "0.1.0",
+  "description": "Check every figure in a draft against the source it cites before you hand it over. A skill that runs the open-source CiteReceipt CLI (pinned npm version) to fetch each cited page lawfully, flag figures that are not on the page, and judge the rest from evidence passages.",
+  "author": {
+    "name": "CiteReceipt",
+    "url": "https://github.com/citereceipt"
+  },
+  "homepage": "https://github.com/citereceipt/citereceipt",
+  "repository": "https://github.com/citereceipt/citereceipt",
+  "license": "MIT-0",
+  "keywords": ["citations", "fact-checking", "verification", "research"]
+}

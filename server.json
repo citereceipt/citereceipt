@@ -4,12 +4,12 @@
   "title": "CiteReceipt",
   "description": "Check each figure in a draft against its cited source: evidence, not-on-page flags, receipts.",
   "repository": { "url": "https://github.com/citereceipt/citereceipt", "source": "github" },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "citereceipt",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": { "type": "stdio" },
       "packageArguments": [ { "type": "positional", "value": "mcp" } ]
     }

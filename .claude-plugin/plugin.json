@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "citereceipt",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Check every figure in a draft against the source it cites: lawful fetching, evidence passages, not-on-page flags and local receipts. Adds the CiteReceipt MCP server (runs locally with npx, no API key) and a skill that tells Claude when and how to use it.",
   "author": {
     "name": "CiteReceipt",

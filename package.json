@@ -1,6 +1,6 @@
 {
   "name": "citereceipt",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Check every figure in an AI agent's draft against the source it cites: lawful fetching, evidence passages, not-on-page flags and receipts. MCP server, CLI and library.",
   "license": "Apache-2.0",
   "type": "module",

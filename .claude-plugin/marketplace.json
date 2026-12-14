@@ -11,7 +11,7 @@
       "name": "citereceipt",
       "source": "./",
       "description": "Check every figure in a draft against the source it cites, with evidence passages, not-on-page flags and local receipts.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "homepage": "https://github.com/citereceipt/citereceipt",
       "category": "productivity"
     }

@@ -74,7 +74,7 @@ An earlier version also raised 5 false alarms on these reports. They are fixed, 
 
 ## Install
 
-Requires Node.js 20 or later.
+Requires Node.js 22 or later.
 
 ```bash
 npx -y citereceipt audit report.md       # CLI

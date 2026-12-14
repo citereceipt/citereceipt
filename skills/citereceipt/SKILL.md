@@ -5,7 +5,7 @@ description: Check that every figure in a draft (report, memo, answer, README) m
 
 # CiteReceipt: check figures against their cited sources
 
-Use the `citereceipt` CLI. It runs with `npx -y citereceipt` (Node 20+) and needs no API key.
+Use the `citereceipt` CLI. It runs with `npx -y citereceipt` (Node 22+) and needs no API key.
 
 ## Workflow
 

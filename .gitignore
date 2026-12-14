@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tgz
+.DS_Store
+.env
+.env.*
+
+# Internal launch notes: kept locally, not in the public repo
+LAUNCH.md
+LAUNCH_POST.md

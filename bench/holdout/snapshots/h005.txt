@@ -1,0 +1,107 @@
+Federal Reserve Board - Industrial Production and Capacity Utilization - G.17
+
+Release Date: November 17, 2026
+
+G.17 Annual Revision Planned to be Released at noon (EST) on November 24, 2026
+
+Industrial production (IP) decreased 0.4 percent in October after increasing 0.7 percent in September. Manufacturing output rose 0.3 percent in October, while mining output decreased 0.8 percent and the index for utilities fell 4.3 percent. Manufacturing output excluding motor vehicles and parts edged down 0.1 percent. At 103.4 percent of its 2017 average, total IP in October was 2.1 percent above its year-earlier level. Capacity utilization dropped to 76.4 percent in October, a rate that is 3.0 percentage points below its long-run (1972–2025) average.
+
+Industrial Production and Capacity Utilization: Summary
+
+Seasonally adjusted
+
+Industrial production | 2017=100 | Percent change
+
+2026 | 2026 | Oct. '25 to Oct. '26
+
+May[r] | June[r] | July[r] | Aug.[r] | Sept.[r] | Oct.[p] | May[r] | June[r] | July[r] | Aug.[r] | Sept.[r] | Oct.[p]
+
+Total index | 102.7 | 103.0 | 103.2 | 103.1 | 103.8 | 103.4 | .1 | .3 | .2 | -.1 | .7 | -.4 | 2.1
+
+Previous estimates | 102.7 | 103.0 | 103.2 | 103.3 | 104.0 | | .1 | .2 | .2 | .1 | .7 | |
+
+Major market groups
+
+Final Products | 98.7 | 99.0 | 99.4 | 99.2 | 99.8 | 99.6 | .1 | .3 | .4 | -.2 | .7 | -.2 | 2.3
+
+Consumer goods | 97.3 | 97.4 | 97.4 | 97.2 | 98.1 | 97.4 | -.3 | .2 | .0 | -.2 | 1.0 | -.7 | -.2
+
+Business equipment | 99.4 | 99.9 | 100.8 | 100.6 | 100.5 | 101.5 | .9 | .5 | .9 | -.2 | -.1 | 1.0 | 7.8
+
+Nonindustrial supplies | 99.5 | 99.7 | 99.4 | 99.0 | 99.6 | 99.3 | .0 | .1 | -.2 | -.4 | .6 | -.3 | 1.7
+
+Construction | 101.0 | 101.4 | 101.4 | 100.6 | 101.5 | 101.1 | .6 | .3 | .1 | -.8 | .9 | -.4 | 2.0
+
+Materials | 107.5 | 107.8 | 108.0 | 108.3 | 109.2 | 108.4 | .2 | .3 | .2 | .2 | .8 | -.7 | 2.2
+
+Major industry groups
+
+Manufacturing (see note below) | 98.1 | 98.3 | 98.4 | 98.2 | 98.4 | 98.7 | .1 | .3 | .1 | -.2 | .3 | .3 | 2.2
+
+Previous estimates | 98.1 | 98.3 | 98.4 | 98.2 | 98.4 | | .1 | .2 | .1 | -.2 | .3 | |
+
+Mining | 122.8 | 123.3 | 123.4 | 124.4 | 124.2 | 123.1 | .7 | .4 | .1 | .8 | -.2 | -.8 | 2.4
+
+Utilities | 110.0 | 110.3 | 111.5 | 111.8 | 116.7 | 111.7 | .0 | .2 | 1.1 | .2 | 4.4 | -4.3 | 1.7
+
+Capacity utilization | Percent of capacity | Capacity growth
+
+Average 1972- 2025 | 1988- 89 high | 1990- 91 low | 1994- 95 high | 2009 low | 2025 Oct. | |
+
+2026 | Oct. '25 to Oct. '26
+
+May[r] | June[r] | July[r] | Aug.[r] | Sept.[r] | Oct.[p]
+
+Total industry | 79.4 | 85.2 | 78.8 | 85.0 | 66.5 | 75.6 | 76.2 | 76.3 | 76.4 | 76.3 | 76.8 | 76.4 | 1.2
+
+Previous estimates | | | | | | | 76.2 | 76.3 | 76.4 | 76.4 | 76.9 | |
+
+Manufacturing (see note below) | 78.2 | 85.5 | 77.2 | 84.6 | 63.4 | 75.1 | 75.9 | 76.0 | 76.0 | 75.8 | 75.9 | 76.0 | 1.0
+
+Previous estimates | | | | | | | 75.9 | 76.0 | 76.0 | 75.8 | 75.9 | |
+
+Mining | 85.2 | 86.3 | 84.4 | 88.6 | 78.3 | 84.4 | 86.4 | 86.8 | 86.8 | 87.5 | 87.2 | 86.4 | .0
+
+Utilities | 84.0 | 93.2 | 84.7 | 93.2 | 78.1 | 71.1 | 69.9 | 69.9 | 70.5 | 70.5 | 73.5 | 70.2 | 2.9
+
+Stage-of-process groups
+
+Crude | 84.5 | 87.9 | 84.9 | 90.0 | 76.5 | 82.6 | 84.0 | 84.0 | 83.8 | 84.5 | 84.3 | 83.9 | .1
+
+Primary and semifinished | 80.1 | 86.4 | 77.9 | 87.7 | 63.5 | 75.4 | 75.9 | 75.9 | 76.1 | 76.0 | 76.9 | 76.0 | 1.3
+
+Finished | 76.6 | 83.3 | 77.4 | 80.7 | 66.3 | 73.2 | 73.6 | 73.9 | 74.0 | 73.6 | 73.8 | 74.0 | 1.3
+
+[r] Revised. [p] Preliminary.
+
+Market Groups
+
+The major market groups posted mixed results in October. The indexes for business equipment and for defense and space equipment rose 1.0 percent and 0.9 percent, respectively. All other major market groups posted declines. The production of consumer goods declined 0.7 percent. Within consumer goods, an increase in the durable goods component, led by a gain of 3.0 percent in the output of automotive products, was more than offset by decreases in the nondurable non-energy and energy components. The indexes for construction supplies and for business supplies declined 0.4 percent and 0.3 percent, respectively. The index for materials fell 0.7 percent, driven by a decline of 2.2 percent in its energy component.
+
+Industry Groups
+
+Manufacturing output rose 0.3 percent in October. The durable manufacturing index increased 0.5 percent, led by a 4.4 percent rise in the output of motor vehicles and parts. Nondurable manufacturing output was unchanged, as increases in the indexes for plastics and rubber products and for food, beverage, and tobacco products were offset by declines in all other industry groups.
+
+Mining output declined 0.8 percent in October. The index for utilities fell back 4.3 percent after rising 4.4 percent in September. The output of both electric and natural gas utilities declined in October.
+
+Capacity utilization for manufacturing ticked up in October to 76.0 percent, a rate that is 2.2 percentage points below its long-run (1972–2025) average. The operating rate for mining moved down 0.8 percentage point to 86.4 percent, and the operating rate for utilities declined 3.3 percentage points to 70.2 percent. The rate for mining was 1.2 percentage points above its long-run average, while the rate for utilities remained substantially below its long-run average.
+
+Revision of Industrial Production and Capacity Utilization
+
+The Federal Reserve Board plans to issue its annual revision to the indexes of industrial production (IP) and the related measures of capacity utilization on November 24, 2026. The base year for the revised indexes will be 2022. New annual benchmark data for manufacturing from the Census Bureau for 2023 and 2024 will be incorporated, as well as other annual data, including information on the mining of metallic and nonmetallic minerals (except fuels). The updated IP indexes will include revisions to the monthly indicator (either product data or input data) and to seasonal factors for each industry. In addition, the estimation methods for some series may be changed. Any modifications to the methods for estimating the output of an industry will affect the index from 1972 to the present.
+
+Capacity and capacity utilization will be revised to incorporate data for manufacturing through the fourth quarter of 2025 from the U.S. Census Bureau's Quarterly Survey of Plant Capacity Utilization, along with new data on capacity from the U.S. Geological Survey, the U.S. Department of Energy, and other organizations.
+
+Note. The statistics in this release cover output, capacity, and capacity
+utilization in the U.S. industrial sector, which is defined by the Federal
+Reserve to comprise manufacturing, mining, and electric and gas utilities.
+Mining is defined as all industries in sector 21 of the North American
+Industry Classification System (NAICS); electric and gas utilities are those
+in NAICS sectors 2211 and 2212. Manufacturing comprises NAICS manufacturing
+industries (sector 31-33) plus the logging industry and the newspaper,
+periodical, book, and directory publishing industries (except exclusive Internet
+publishing). Logging and publishing are classified elsewhere in NAICS (under
+agriculture and information respectively), but historically they were considered to
+be manufacturing and were included in the industrial sector under the Standard
+Industrial Classification (SIC) system. In December 2002, the Federal Reserve
+reclassified all of its industrial output data from the SIC system to NAICS.

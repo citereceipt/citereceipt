@@ -1,0 +1,9 @@
+{
+  "name": "citereceipt",
+  "version": "0.1.0",
+  "description": "Check every figure in a draft against the source it cites, with evidence passages and receipts.",
+  "mcpServers": {
+    "citereceipt": { "command": "npx", "args": ["-y", "citereceipt", "mcp"] }
+  },
+  "contextFileName": "GEMINI.md"
+}

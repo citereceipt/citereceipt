@@ -1,0 +1,144 @@
+G.19                                                                                         Consumer Credit                                                For release at 3 p.m. (Eastern Time)
+                                                                                                 October 2026                                                                                   December 7, 2026
+
+In October, consumer credit increased at a seasonally adjusted annual rate of 1.4 percent. Revolving credit decreased at an annual rate of 2.6 percent, while nonrevolving credit increased at an annual rate of 2.8
+percent.
+
+Consumer Credit Outstanding1
+Seasonally adjusted. Billions of dollars except as noted.
+
+                                                                                                                        2025                                                   2026
+                                                                                                                                                              r            r                r           r        p
+                                                2021         2022         2023         2024         2025          Q3           Q4            Q1          Q2           Q3              Aug         Sep         Oct
+
+Total percent change (annual rate)2               5.7          7.7           2.7          2.0          2.2          2.3          2.1          2.6          3.1          3.7             1.7        6.0          1.4
+    Revolving                                     6.9         15.4           8.9          4.1          3.1          3.4          3.5          4.2          4.9          2.9            -4.6       13.4         -2.6
+    Nonrevolving3                                 5.4          5.4           0.6          1.2          1.8          1.9          1.6          2.0          2.4          3.9             3.9        3.4          2.8
+
+Total flow (annual rate)2,4                    237.8        345.7        129.8          98.0        107.2        113.7        107.4        130.4        157.4        189.9         87.2          313.1        73.8
+    Revolving                                   65.7        159.1        106.2          52.9         40.0         43.9         46.4         55.4         64.9         39.3        -61.9          181.3       -35.2
+    Nonrevolving3                              172.2        186.6         23.6          45.1         67.2         69.8         61.0         75.0         92.5        150.6        149.1          131.8       109.1
+
+Total outstanding                            4,512.7      4,858.4      4,988.2      4,947.2      5,098.8      5,072.0      5,098.8       5,131.4      5,170.8      5,218.2       5,192.2        5,218.2     5,224.4
+    Revolving                                1,033.5      1,192.6      1,298.9      1,297.0      1,324.3      1,312.7      1,324.3       1,338.2      1,354.4      1,364.2       1,349.1        1,364.2     1,361.3
+    Nonrevolving3                            3,479.2      3,665.8      3,689.4      3,650.3      3,774.5      3,759.2      3,774.5       3,793.2      3,816.4      3,854.0       3,843.0        3,854.0     3,863.1
+
+Terms of Credit
+Not seasonally adjusted. Percent except as noted.
+
+Commercial bank interest rates5
+  New car loans
+   60-month                                      4.82         5.36         7.83         8.16         7.65         7.64         7.24          7.53         7.14         7.54           7.54         n.a.        n.a.
+   72-month                                      4.82         5.50         7.89         8.29         7.80         7.80         7.50          7.53         6.97         7.17           7.17         n.a.        n.a.
+  Credit card plans
+   All accounts                                14.60        16.26        20.90         21.58        21.22        21.39        20.97        21.00        20.94        21.19        21.19            n.a.        n.a.
+   Accounts assessed interest                  16.45        17.91        22.15         22.89        22.32        22.83        22.30        21.52        22.15        22.36        22.36            n.a.        n.a.
+  Personal loans
+   24-month                                      9.38         9.87       11.87         12.27        11.50        11.14        11.63        11.36        11.86        11.90        11.90            n.a.        n.a.
+
+Finance companies (new car loans)6
+    Interest rates                   4.6                      5.2          6.7          6.2          6.4          6.3          6.1          6.2          6.2           6.4             n.a.        6.4         n.a.
+    Maturity (months)                 67                       67           66           66           66           66           66           67           67            67             n.a.         67         n.a.
+    Amount financed (dollars)     35,307                   38,900       38,716       39,386       40,582       40,803       41,742       41,727       41,814        42,734             n.a.     42,734         n.a.
+This release is generally issued on the fifth business day of each month. See the Statistical Release Schedule for more information.
+Footnotes appear on the second and third pages.
+
+Consumer Credit Outstanding (Levels)
+Not seasonally adjusted
+Billions of dollars
+
+                                                                                                                         2025                                     2026
+                                                                                                                                                        r        r       r               r       p
+                                                             2021       2022      2023       2024       2025        Q3          Q4       Q1        Q2         Q3     Aug           Sep        Oct
+
+Total                                                    4,512.7 4,858.4 4,988.2 4,947.2 5,098.8 5,039.6 5,098.8 5,072.1 5,122.9 5,185.9 5,158.3 5,185.9 5,190.4
+
+Major holders
+    Depository institutions                              1,827.2 2,032.8 2,117.6 2,025.2 2,074.2 2,013.4 2,074.2 2,035.0 2,080.4 2,106.4 2,098.2 2,106.4 2,107.4
+    Finance companies                                      695.1 682.7 727.3 739.4 713.6 717.0 713.6 702.9 699.6 700.8 696.7 700.8 700.4
+    Credit unions                                          532.0 636.7 662.6 650.0 721.3 722.1 721.3 716.5 724.6 736.7 732.4 736.7 742.3
+    Federal government7                                  1,436.4 1,487.3 1,462.2 1,518.0 1,578.0 1,573.3 1,578.0 1,606.7 1,607.9 1,632.0 1,620.9 1,632.0 1,630.4
+    Nonprofit and educational institutions8                 22.0    18.9    18.6    14.6    11.8    13.7    11.8    11.0    10.4    10.0    10.1    10.0     9.9
+Major types of credit, by holder
+  Revolving                                              1,033.5 1,192.6 1,298.9 1,297.0 1,324.3 1,267.4 1,324.3 1,277.4 1,309.0 1,318.9 1,311.9 1,318.9 1,319.4
+    Depository institutions                                944.2 1,095.7 1,195.5 1,193.0 1,219.7 1,165.4 1,219.7 1,175.8 1,206.0 1,215.4 1,209.1 1,215.4 1,215.3
+    Finance companies                                       24.7    22.3    20.8    18.3    16.3    15.6    16.3    15.2    15.3    14.8    15.0    14.8    14.8
+    Credit unions                                           64.7    74.7    82.5    85.7    88.3    86.4    88.3    86.5    87.7    88.7    87.8    88.7    89.3
+    Federal government7                                       ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...
+    Nonprofit and educational institutions8                   ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...     ...
+
+   Nonrevolving                                          3,479.2 3,665.8 3,689.4 3,650.3 3,774.5 3,772.2 3,774.5 3,794.7 3,813.9 3,867.0 3,846.3 3,867.0 3,870.9
+    Depository institutions                                883.0 937.1 922.0 832.2 854.4 848.0 854.4 859.3 874.4 891.1 889.0 891.1 892.1
+    Finance companies                                      670.4 660.5 706.4 721.1 697.3 701.5 697.3 687.7 684.3 685.9 681.7 685.9 685.6
+    Credit unions                                          467.4 562.0 580.1 564.4 633.0 635.7 633.0 630.0 637.0 647.9 644.6 647.9 653.0
+    Federal government7                                  1,436.4 1,487.3 1,462.2 1,518.0 1,578.0 1,573.3 1,578.0 1,606.7 1,607.9 1,632.0 1,620.9 1,632.0 1,630.4
+    Nonprofit and educational institutions8                 22.0    18.9    18.6    14.6    11.8    13.7    11.8    11.0    10.4    10.0    10.1    10.0     9.9
+Memo
+  Student Loans9                                         1,733.4 1,764.1 1,729.1 1,778.4 1,834.7 1,833.0 1,834.7 1,862.7 1,861.8 1,883.6                                 n.a. 1,883.6          n.a.
+  Motor Vehicle Loans10                                  1,388.1 1,494.9 1,550.7 1,564.3 1,562.2 1,560.7 1,562.2 1,559.7 1,574.7 1,592.0                                 n.a. 1,592.0          n.a.
+
+
+Footnotes
+        1. Covers most credit extended to individuals, excluding loans secured by real estate. Includes receivables carried on the balance sheet of the institution as well as outstanding balances
+           of pools upon which securities have been issued; under the current accounting rule, most of those balances remain on the balance sheets of the loan originator.
+        2. The series for consumer credit outstanding and its components may contain breaks that result from discontinuities in source data. Percent changes are adjusted to exclude
+           the effect of such breaks. In addition, percent changes are at a simple annual rate and are calculated from unrounded data.
+        3. Includes motor vehicle loans and all other loans not included in revolving credit, such as loans for mobile homes, education, boats, trailers, or vacations. These loans may
+           be secured or unsecured.
+        4. Flow data represent changes in the level of credit due to economic and financial activity, and exclude breaks in the data series due to changes in methodology, source data,
+           and other technical aspects of the estimation that could affect the level of credit.
+        5. Interest rates are annual percentage rates (APR) as specified by the Federal Reserve’s Regulation Z. Interest rates for new-car loans and personal loans at commercial
+           banks are simple unweighted averages of each bank’s most common rate charged during the first calendar week of the middle month of each quarter. For credit card
+           accounts, the rate for all accounts is the stated APR averaged across all credit card accounts at all reporting banks. The rate for accounts assessed interest is the
+           annualized ratio of total finance charges at all reporting banks to the total average daily balances against which the finance charges were assessed (excludes accounts
+           for which no finance charges were assessed).
+
+Consumer Credit Outstanding (Flows)
+Not seasonally adjusted
+Billions of dollars, annual rate
+
+                                                                                                                         2025                                      2026
+                                                                                                                                    r                    r        r       r               r       p
+                                                            2021       2022       2023       2024       2025        Q3         Q4         Q1        Q2         Q3     Aug           Sep        Oct
+
+Total                                                      237.8      345.7      129.8       98.0     107.2      175.9      236.7 -106.9          203.2      252.1      260.0      331.6       53.4
+
+Major holders
+    Depository institutions                                139.7      205.6       84.7       46.7       74.8      95.6      243.0 -156.7          181.5      104.2       75.0       99.4       11.3
+    Finance companies                                       17.8      -12.4       44.6       12.1      -25.8     -31.1      -13.8  -42.8          -13.1        4.7      -23.7       49.0       -4.4
+    Credit unions                                           26.9      104.7       25.9      -12.6        0.9       0.6       -3.4  -19.0           32.4       48.3       55.7       50.9       67.1
+    Federal government7                                     55.4       51.0      -25.1       55.8       60.1     112.1       18.9 114.5             4.8       96.4      154.0      133.6      -19.4
+    Nonprofit and educational institutions8                 -2.0       -3.2       -0.3       -4.0       -2.8      -1.3       -7.9   -2.9           -2.4       -1.5       -0.9       -1.2       -1.3
+Major types of credit, by holder
+  Revolving                                                  65.7     159.1      106.2       52.9       40.0       44.5     227.6 -187.6          126.2        39.8     -15.3       83.9         5.8
+    Depository institutions                                  68.9     151.5       99.8       52.3       39.3       42.9     217.4 -175.9          121.0        37.5     -13.0       75.0        -0.6
+    Finance companies                                        -5.6      -2.5       -1.4       -2.6       -2.0       -2.1       2.9   -4.5            0.5        -1.9      -1.9       -2.3        -0.4
+    Credit unions                                             2.4      10.0        7.8        3.2        2.6        3.7       7.4   -7.2            4.7         4.3      -0.3       11.2         6.8
+    Federal government7                                        ...       ...        ...        ...        ...        ...       ...    ...            ...         ...       ...        ...         ...
+    Nonprofit and educational institutions8                    ...       ...        ...        ...        ...        ...       ...    ...            ...         ...       ...        ...         ...
+
+   Nonrevolving                                            172.2      186.6       23.6       45.1       67.2     131.5         9.1       80.7       77.0     212.2      275.3      247.6       47.6
+    Depository institutions                                 70.8       54.1      -15.1       -5.6       35.5      52.7        25.6       19.3       60.5      66.7       88.0       24.4       11.9
+    Finance companies                                       23.5       -9.9       46.0       14.7      -23.8     -29.0       -16.7      -38.4      -13.6       6.6      -21.8       51.3       -4.0
+    Credit unions                                           24.6       94.6       18.1      -15.7       -1.7      -3.1       -10.8      -11.8       27.7      44.0       56.0       39.6       60.4
+    Federal government7                                     55.4       51.0      -25.1       55.8       60.1     112.1        18.9      114.5        4.8      96.4      154.0      133.6      -19.4
+    Nonprofit and educational institutions8                 -2.0       -3.2       -0.3       -4.0       -2.8      -1.3        -7.9       -2.9       -2.4      -1.5       -0.9       -1.2       -1.3
+Memo
+  Student Loans9                                             39.6      30.7      -34.9       49.2       56.3     121.5          6.9     112.0       -3.4       87.1       n.a.      87.1        n.a.
+  Motor Vehicle Loans10                                      90.4     106.8       55.8       13.6       -2.1      -0.2          5.8      -9.8       59.8       69.2       n.a.      69.2        n.a.
+
+
+       6. Covers most of the captive and non-captive finance companies. The series of finance company new car loan terms included in previous releases are discontinued. They remain
+           available from the Data Download Program.
+       7. Includes student loans originated by the Department of Education under the Federal Direct Loan Program and the Perkins Loan Program, as well as Federal Family Education
+           Program loans that the government purchased under the Ensuring Continued Access to Student Loans Act.
+       8. Includes student loans originated under the Federal Family Education Loan Program and held by educational institutions and nonprofit organizations.
+       9. Includes student loans originated under the Federal Family Education Loan Program and the Direct Loan Program; Perkins loans; and private student loans without government
+           guarantees. This memo item includes loan balances that are not included in the nonrevolving credit balances. For additional information, see public documentation. Data for
+           this memo item are released for each quarter-end month.
+      10. Includes motor vehicle loans owned and securitized by depository institutions, finance companies, and credit unions. The estimate also includes loans owned by nonfinancial business
+           business lenders through 2019. Includes loans for passenger cars and other vehicles such as minivans, vans, sport-utility vehicles, pickup trucks, and similar light trucks for personal use.
+           Loans for boats, motorcycles and recreational vehicles are not included. Data for this memo item are released for each quarter-end month.
+
+r=revised. p=preliminary. n.a.=not available. ...=not applicable.
+

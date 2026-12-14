@@ -1,0 +1,194 @@
+                                                                                                 Air Traffic by the Numbers
+
+Introduction
+Air Traffic by the Numbers, or the ATO Fact Book, is a source book containing annual U.S. airport and air traffic control
+operations and performance data from the Federal Aviation Administration (FAA). It also includes information on air
+passenger travelers, runway incursions, commercial space launch activity, the economic impact of aviation, and so on.
+
+The ATO Fact Book, first published by the Office of Performance Analysis, Air Traffic Organization (ATO) of the FAA in
+2017, is updated annually, with current data up until FY2024. This document represents the 9th edition of Air Traffic By
+the Numbers.
+
+The storyline behind this year’s Fact Book is the ongoing recovery from the impact of the COVID-19 global pandemic on
+air traffic. FY2024 sees NAS wide air traffic returning to pre-pandemic levels while some metrics are surpassing them.
+
+The format of this edition is unchanged from last year. Section 1 includes some overall aviation-related statistics. NAS
+demand and efficiency measures appear in Section 2. Delay, diversion, go-around, and cancellation information follow in
+Section 3. Section 4 includes the latest data on the use of various traffic management initiatives (TMI). Safety metrics are
+reported in Section 5 and other ATO topics of interest, such as flight services and commercial space, are available in
+Section 6. The ATO Fact Book also includes historical annual airport tower and center operations for 1946-2024
+(Appendix III).
+
+Below are brief selected results for FY2024.
+    • The number of air traffic controllers increased by 2.9%, to 14,264.
+    • The number of pilot certificates increased by 5.2% in CY2024 to 848,770; and remote (or drone) pilot certificates
+       increased by 16%, to 427,598.
+    • The number of passengers flown by air carriers rose above the pre-pandemic average level of 1 billion
+       passengers in FY2017-2019 by 6.5%, to 1.1 billion in FY2024.
+    • IFR flights in the U.S. rose by 3.4%, to 16.1 million, reaching the pre-pandemic baseline average of 16.1 million in
+       FY2017-2019.
+    • VFR flights exceeded pre-pandemic levels by 5%, to 14.5 million.
+    • Core 30 airport operations rose by 4.7%, to 12.7 million. Operations handled by stand-alone TRACONS rose by
+       3.3%, to 19.8 million, and operations handled by centers rose by 3.6%, to 43.6 million (Section 2). Airport,
+       TRACON, and center average operations were higher pre-pandemic (FY2017-2019), at 13 million, 19.9 million,
+       and 43.8 million, respectively.
+    • Delays at the Core 30 airports increased by 13%, however have decreased by 38.6% compared to pre-pandemic
+       levels. Weather, runway and volume were the leading causes of delay.
+    • Commercial space launches increased 34% to 157 launches
+
+This publication benefited from the contributions of many offices and individuals throughout the Air Traffic Organization
+and the Federal Aviation Administration. As always, we thank everyone who participated in this effort.
+
+                                                 System Events and Analysis Group (AJR-G3)
+                                                 Office of Performance Analysis
+                                                 System Operations Services
+                                                 Air Traffic Organization
+                                                 Federal Aviation Administration
+                                                 U.S. Department of Transportation
+
+                                                 May 2025
+
+
+
+
+FAA Air Traffic Organization • System Operations Services                                                              v
+
+                                                                         Air Traffic by the Numbers
+
+
+
+
+                                              Intentionally Left Blank
+
+
+
+
+FAA Air Traffic Organization • System Operations Services                                     1
+
+                                                                                                                    Air Traffic by the Numbers
+
+Section 1. FAA Air Traffic Management System Overview for FY2024
+
+                                 ATO Program and Financing
+                                                                                                            $8.8
+                                 Operations Budget Estimate (in $billions) (FY2024)
+                                 Flights Handled                                                    16,191,379
+                                     Scheduled                                                       9,802,886
+                                     Unscheduled                                                     6,388,493
+                                 Airspace (in millions of sq mi)                                          29.4
+                                     Oceanic                                                              24.1
+                                     Domestic                                                               5.3
+                                 Airports                                                               19,482
+                                     Public Use Airports                                                 5,146
+                                     Private Use Airports                                               14,336
+                                 Federal Air Traffic Control Facilities 1                                  313
+                                     Stand-Alone ATC Tower Facilities                                      142
+                                     Stand-Alone TRACON Facilities                                          25
+                                     Combined ATC Tower/TRACON Facilities 2                                121
+                                     Centers and Combined Control Facilities                                25
+                                          ARTCC                                                             21
+                                          CCFs                                                                4
+                                 Contract Air Traffic Control Towers 3                                     264
+                                 Controllers                                                            14,264
+                                 Flights Service
+                                      Alaska FSS                                                            17
+                                      Federal Contract FSS                                                   2
+                                 NAVAIDS                                                                12,691
+                                 Alaska Weather Cameras                                                    251
+                                 GA Aircraft (CY2023)                                                  206,953
+                                     Fixed Wing                                                        166,788
+                                     Rotorcraft                                                         10,051
+                                     Experimental/Light-craft/Other                                     30,114
+                                 GA Flight Hours (CY2023)                                           28,563,000
+                                  1.   HNL/HCF are counted as a single facility.
+                                  2.   Combined ATC towers and TRACONs are located within the same building.
+                                  3.   Includes two new contract towers introduced during FY2024.
+
+Sources:
+ATO Program and Financing: U.S. Dept. of Transportation, Budget Estimates: FY2024, Federal Aviation Administration, Exhibit II-2.
+Flights Handled: Federal Aviation Administration, Air Traffic Organization, Office of Performance Analysis (AJR-G); Innovata, Flight Schedule
+     Database, accessed January 28, 2025.
+Airspace: Federal Aviation Administration, Air Traffic Organization, Office of Performance Analysis (AJR-G).
+Airports and NAVAIDS: Federal Aviation Administration, Air Traffic Organization, Airport Safety, Airport Data and Information Portal (ADIP), January
+     29, 2025. https://adip.faa.gov/agis/public/#/airportSearch/advanced ; Federal Aviation Administration, Air Traffic Organization, Technical
+     Operations (AJW), Monthly NAS Operational Facilities Inventory, October 1, 2024.
+     https://my.faa.gov/org/linebusiness/ato/operations/ajw1/noag/nas_policy/fsep/media/NOF.pdf
+ATC Towers, TRACONs, and Enroute Centers & CCFs: Federal Aviation Administration, Air Traffic Organization, Office of Performance Analysis (AJR-
+     G), Operations Network (OPSNET), September 2024
+Alaska Weather Cameras: Federal Aviation Administration, Air Traffic Organization, Aviation Weather & Aeronautical Services (AJM-33), FAA
+     Aviation Weather Cameras, accessed January 29, 2025. https://weathercams.faa.gov
+Controllers: Federal Aviation Administration, Office of Finance and Management, Data Analysis and Reporting Services Branch (ABP-230), Air Traffic
+     Controller and Academy Movement Report - September FY2024, September 29, 2024.
+GA Aircraft and GA Flight Hours: Federal Aviation Administration, Aviation Safety (AVS), General Aviation and Part 135 Activity Surveys – CY2023,
+     Tables 1.1 and 1.3, January 29, 2025. https://www.faa.gov/data_research/aviation_data_statistics/general_aviation/
+
+
+FAA Air Traffic Organization • System Operations Services                                                                                      2
+
+                                                            Air Traffic by the Numbers
+
+Core 30 Airports
+
+
+
+
+Air Route Traffic Control Centers (ARTCC)
+
+
+
+
+FAA Air Traffic Organization • System Operations Services                        3
+
+                                                            Air Traffic by the Numbers
+
+Air Traffic Controllers
+
+
+
+
+FAA Air Traffic Organization • System Operations Services                        4
+
+                                                                                                 Air Traffic by the Numbers
+
+Pilot Certificates
+The table below shows the number of pilot certificates held by age group (upper panel below) and by year (lower panel).
+The upper panel illustrates that student, commercial, and remote (or drone) pilots tend to be younger, while airline
+transport pilots tend to be older. The lower panel informs us that the number of total active pilot certificates held in the
+U.S. increased by 5.2%, from 806,939 in CY2023 to 848,770 in CY2024, mainly due to an increase in student pilot
+certificates from 316,470 to 345,495. Further, the number of remote pilot certifications (which began in August 2016)
+increased by 16%, from 368,633 in 2023 to 427,598 in 2024. Note, the pilot total does not include flight instructors and
+remote pilots.
+
+
+
+
+Source: Federal Aviation Administration, Office of Aviation Policy and Plans (APO), U.S. Civil Airmen Statistics, 2024,
+Table 12, February 4, 2025. https://www.faa.gov/data_research/aviation_data_statistics/civil_airmen_statistics/
+
+
+FAA Air Traffic Organization • System Operations Services                                                                 5
+
+                                                                                                       Air Traffic by the Numbers
+
+Commercial Flight and Available Seat Mile (ASM) Trends
+Commercial air passenger travel continues to recover from the impact of the COVID-19 pandemic. The pandemic
+affected travel numbers from FY2020 through FY2023 (graph and first table below). From FY2023 to FY2024, the number
+of scheduled commercial flights rose by 4.9% to 10.7 million (graph) and the number of passengers rose by 6.5% to 1.1
+billion (table). Revenue passenger miles (RPMs) and available seat miles (ASMs) also increased, by 8.75% and 9.2%, to
+1.6 and 1.95 trillion, respectively (first table). The load factor, the percentage of available seat miles flown by paying
+commercial passengers is back to pre-pandemic levels. The table below shows passenger numbers for the past two
+recent fiscal years as well as for the pre- and post-pandemic averages.
+The second table shows the economic impact of civil aviation prior to the pandemic and the initial recovery, in terms of
+jobs, earnings, and overall impact in dollar and percentage terms. The impact of 4.0% in CY2022 is still slightly below the
+pre-pandemic impact of 4.9% in CY2019. Estimates for more recent years are not yet available.
+
+
+
+
+Sources:
+Passenger Statistics: U.S. Dept. of Transportation, Bureau of Transportation Statistics, T100 Segment Data, April 7, 2025.
+Economic Impact of Civil Aviation: Federal Aviation Administration, Office of Aviation Policy and Plans, Forecast and Performance
+Analysis Division (APO-100), Economic Impact of Civil Aviation on the U.S. Economy, September 2024. https://www.faa.gov/2024-
+economic-impact-report
+FAA Air Traffic Organization • System Operations Services                                                                      6
+

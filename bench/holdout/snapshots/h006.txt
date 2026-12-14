@@ -1,0 +1,115 @@
+Federal Reserve Board - H.15 - Selected Interest Rates (Daily) - December 11, 2026
+
+Release date: December 11, 2026
+
+Selected Interest Rates
+Yields in percent per annum
+
+Instruments | 2026 Dec 4 | 2026 Dec 7 | 2026 Dec 8 | 2026 Dec 9 | 2026 Dec 10
+
+Federal funds (effective) 1 2 3 | 3.89 | 3.89 | 3.89 | 3.89 | 4.14
+
+Commercial Paper 3 4 5 6 | | | | |
+
+Nonfinancial | | | | |
+
+1-month | n.a. | 4.17 | 4.18 | n.a. | n.a.
+
+2-month | 4.17 | 4.21 | n.a. | 4.19 | n.a.
+
+3-month | n.a. | n.a. | n.a. | n.a. | n.a.
+
+Financial | | | | |
+
+1-month | n.a. | n.a. | n.a. | n.a. | n.a.
+
+2-month | n.a. | n.a. | n.a. | n.a. | n.a.
+
+3-month | 4.22 | 4.24 | 4.32 | 4.16 | 4.36
+
+Bank prime loan 2 3 7 | 7.00 | 7.00 | 7.00 | 7.00 | 7.00
+
+Discount window primary credit 2 8 | 4.00 | 4.00 | 4.00 | 4.00 | 4.25
+
+U.S. government securities | | | | |
+
+Treasury bills (secondary market) 3 4 | | | | |
+
+4-week | 4.10 | 4.10 | 4.10 | 4.10 | 4.11
+
+3-month | 4.23 | 4.26 | 4.26 | 4.26 | 4.25
+
+6-month | 4.36 | 4.39 | 4.39 | 4.40 | 4.39
+
+1-year | 4.45 | 4.46 | 4.48 | 4.48 | 4.47
+
+Treasury constant maturities | | | | |
+
+Nominal 9 | | | | |
+
+1-month | 4.28 | 4.28 | 4.29 | 4.30 | 4.29
+
+3-month | 4.34 | 4.37 | 4.37 | 4.38 | 4.36
+
+6-month | 4.51 | 4.54 | 4.54 | 4.54 | 4.54
+
+1-year | 4.67 | 4.68 | 4.71 | 4.70 | 4.70
+
+2-year | 4.79 | 4.79 | 4.83 | 4.78 | 4.78
+
+3-year | 4.81 | 4.78 | 4.81 | 4.74 | 4.75
+
+5-year | 4.85 | 4.84 | 4.85 | 4.78 | 4.78
+
+7-year | 4.91 | 4.91 | 4.92 | 4.84 | 4.84
+
+10-year | 5.01 | 5.01 | 5.01 | 4.92 | 4.93
+
+20-year | 5.42 | 5.41 | 5.42 | 5.35 | 5.35
+
+30-year | 5.37 | 5.37 | 5.38 | 5.31 | 5.30
+
+Inflation indexed 10 | | | | |
+
+5-year | 2.73 | 2.73 | 2.72 | 2.64 | 2.64
+
+7-year | 2.81 | 2.80 | 2.79 | 2.71 | 2.71
+
+10-year | 2.90 | 2.89 | 2.88 | 2.81 | 2.80
+
+20-year | 3.13 | 3.12 | 3.11 | 3.04 | 3.04
+
+30-year | 3.26 | 3.24 | 3.24 | 3.18 | 3.18
+
+Inflation-indexed long-term average 11 | 3.27 | 3.25 | 3.25 | 3.19 | 3.19
+
+n.a. | Not available.
+
+Footnotes
+
+1. As of March 1, 2016, the daily effective federal funds rate (EFFR) is a volume-weighted median of transaction-level data collected from depository institutions in the Report of Selected Money Market Rates (FR 2420). Prior to March 1, 2016, the EFFR was a volume-weighted mean of rates on brokered trades.
+
+2. Weekly figures are averages of 7 calendar days ending on Wednesday of the current week; monthly figures include each calendar day in the month.
+
+3. Annualized using a 360-day year or bank interest.
+
+4. On a discount basis.
+
+5. Interest rates interpolated from data on certain commercial paper trades settled by The Depository Trust Company. The trades represent sales of commercial paper by dealers or direct issuers to investors (that is, the offer side). The 1-, 2-, and 3-month rates are equivalent to the 30-, 60-, and 90-day dates reported on the Board's Commercial Paper Web page (www.federalreserve.gov/releases/cp/).
+
+6. Financial paper that is insured by the FDIC's Temporary Liquidity Guarantee Program is not excluded from relevant indexes, nor is any financial or nonfinancial commercial paper that may be directly or indirectly affected by one or more of the Federal Reserve's liquidity facilities. Thus the rates published after September 19, 2008, likely reflect the direct or indirect effects of the new temporary programs and, accordingly, likely are not comparable for some purposes to rates published prior to that period.
+
+7. Rate posted by a majority of top 25 (by assets in domestic offices) insured U.S.-chartered commercial banks. Prime is one of several base rates used by banks to price short-term business loans.
+
+8. The rate charged for discounts made and advances extended under the Federal Reserve's primary credit discount window program, which became effective January 9, 2003. This rate replaces that for adjustment credit, which was discontinued after January 8, 2003. For further information, see www.federalreserve.gov/boarddocs/press/bcreg/2002/200210312/default.htm. The rate reported is that for the Federal Reserve Bank of New York. Historical series for the rate on adjustment credit as well as the rate on primary credit are available at www.federalreserve.gov/releases/h15/data.htm.
+
+9. Yields on actively traded non-inflation-indexed issues adjusted to constant maturities. The 30-year Treasury constant maturity series was discontinued on February 18, 2002, and reintroduced on February 9, 2006. From February 18, 2002, to February 9, 2006, the U.S. Treasury published a factor for adjusting the daily nominal 20-year constant maturity in order to estimate a 30-year nominal rate. The historical adjustment factor can be found at home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics. Source: U.S. Treasury.
+
+10. Yields on Treasury inflation protected securities (TIPS) adjusted to constant maturities. Source: U.S. Treasury. Additional information on both nominal and inflation-indexed yields may be found at home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics.
+
+11. Based on the unweighted average bid yields for all TIPS with remaining terms to maturity of more than 10 years.
+
+Note: Current and historical H.15 data, along with weekly, monthly, and annual averages, are available on the Board's Data Download Program (DDP) at www.federalreserve.gov/datadownload/Choose.aspx?rel=H15). Weekly, monthly and annual rates are averages of business days unless otherwise noted.
+
+Description of the Treasury Nominal and Inflation-Indexed Constant Maturity Series
+Yields on Treasury nominal securities at “constant maturity” are interpolated by the U.S. Treasury from the daily yield curve for non-inflation-indexed Treasury securities. This curve, which relates the yield on a security to its time to maturity, is based on the closing market bid yields on actively traded Treasury securities in the over-the-counter market. These market yields are calculated from composites of quotations obtained by the Federal Reserve Bank of New York. The constant maturity yield values are read from the yield curve at fixed maturities, currently 1, 3, and 6 months and 1, 2, 3, 5, 7, 10, 20, and 30 years. This method provides a yield for a 10-year maturity, for example, even if no outstanding security has exactly 10 years remaining to maturity. Similarly, yields on inflation-indexed securities at “constant maturity” are interpolated from the daily yield curve for Treasury inflation protected securities in the over-the-counter market. The inflation-indexed constant maturity yields are read from this yield curve at fixed maturities, currently 5, 7, 10, 20, and 30 years.

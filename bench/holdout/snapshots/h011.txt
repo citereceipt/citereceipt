@@ -1,0 +1,593 @@
+Federal Reserve Balance Sheet: Factors Affecting Reserve Balances - H.4.1 - December 10, 2026
+
+Release Date:
+December 10, 2026
+
+Factors Affecting Reserve Balances of Depository Institutions and Condition Statement of Federal Reserve Banks |
+
+1. Factors Affecting Reserve Balances of Depository Institutions
+
+Millions of dollars
+
+Reserve Bank credit, related items, and reserve balances of depository institutions at Federal Reserve Banks | Averages of daily figures | Wednesday Dec 9, 2026
+
+Week ended Dec 9, 2026 | Change from week ended
+
+Dec 2, 2026 | Dec 10, 2025
+
+Reserve Bank credit | 6,692,920 | - 14,731 | + 202,551 | 6,696,794
+
+Securities held outright1 | 6,471,410 | + 5,731 | + 226,510 | 6,474,223
+
+U.S. Treasury securities | 4,599,472 | + 5,730 | + 410,584 | 4,602,286
+
+Bills2 | 591,947 | + 5,518 | + 396,454 | 594,706
+
+Notes and bonds, nominal2 | 3,618,779 | - 1,119 | + 48,750 | 3,618,779
+
+Notes and bonds, inflation-indexed2 | 279,614 | + 1,119 | - 30,102 | 279,614
+
+Inflation compensation3 | 109,132 | + 212 | - 4,518 | 109,186
+
+Federal agency debt securities2 | 2,347 | 0 | 0 | 2,347
+
+Mortgage-backed securities4 | 1,869,590 | 0 | - 184,075 | 1,869,590
+
+Unamortized premiums on securities held outright5 | 205,272 | - 302 | - 21,093 | 205,175
+
+Unamortized discounts on securities held outright5 | -26,704 | - 146 | - 3,406 | -26,700
+
+Repurchase agreements6 | 163 | - 20,942 | + 145 | 12
+
+Foreign official | 1 | + 1 | - 1 | 3
+
+Others | 162 | - 20,943 | + 145 | 9
+
+Loans | 8,692 | - 617 | + 762 | 8,871
+
+Primary credit | 8,679 | - 587 | + 827 | 8,859
+
+Secondary credit | 0 | - 29 | 0 | 0
+
+Seasonal credit | 5 | - 2 | - 7 | 5
+
+Paycheck Protection Program Liquidity Facility | 7 | 0 | - 58 | 7
+
+Other credit extensions | 0 | 0 | 0 | 0
+
+Net portfolio holdings of MS Facilities 2020 LLC (Main Street Lending Program)7 | 516 | 0 | - 1,945 | 516
+
+Float | -209 | + 31 | + 62 | -252
+
+Central bank liquidity swaps8 | 121 | - 1 | + 97 | 121
+
+Other Federal Reserve assets9 | 33,660 | + 1,514 | + 1,421 | 34,828
+
+Foreign currency denominated assets10 | 18,485 | - 125 | - 763 | 18,499
+
+Gold stock | 11,041 | 0 | 0 | 11,041
+
+Special drawing rights certificate account | 15,200 | 0 | 0 | 15,200
+
+Treasury currency outstanding11 | 53,564 | + 14 | + 728 | 53,564
+
+Total factors supplying reserve funds | 6,791,209 | - 14,842 | + 202,516 | 6,795,098
+
+Note: Components may not sum to totals because of rounding. Footnotes appear at the end of the table.
+
+H.4.1
+
+1. Factors Affecting Reserve Balances of Depository Institutions (continued)
+
+Millions of dollars
+
+Reserve Bank credit, related items, and reserve balances of depository institutions at Federal Reserve Banks | Averages of daily figures | Wednesday Dec 9, 2026
+
+Week ended Dec 9, 2026 | Change from week ended
+
+Dec 2, 2026 | Dec 10, 2025
+
+Currency in circulation11 | 2,518,550 | + 2,705 | + 91,642 | 2,520,916
+
+Reverse repurchase agreements12 | 332,328 | - 2,069 | + 7,816 | 329,877
+
+Foreign official and international accounts | 331,771 | - 2,192 | + 9,637 | 329,596
+
+Others | 557 | + 123 | - 1,821 | 281
+
+Treasury cash holdings | 303 | 0 | - 19 | 306
+
+Deposits with F.R. Banks, other than reserve balances | 1,119,923 | - 105,055 | + 27,315 | 1,072,355
+
+Term deposits held by depository institutions | 0 | 0 | 0 | 0
+
+U.S. Treasury, General Account | 867,519 | - 95,181 | + 8,573 | 823,025
+
+Foreign official | 9,488 | - 3 | + 52 | 9,487
+
+Other13 | 242,916 | - 9,871 | + 18,690 | 239,843
+
+Treasury contributions to credit facilities14 | 0 | 0 | - 821 | 0
+
+Other liabilities and capital15 | -172,190 | + 2,705 | + 16,401 | -171,267
+
+Total factors, other than reserve balances, absorbing reserve funds | 3,798,915 | - 101,714 | + 142,334 | 3,752,188
+
+Reserve balances with Federal Reserve Banks | 2,992,295 | + 86,873 | + 60,183 | 3,042,910
+
+Note: Components may not sum to totals because of rounding.
+
+1. | Includes securities lent to dealers under the overnight securities lending facility; refer to table 1A.
+
+2. | Face value of the securities.
+
+3. | Compensation that adjusts for the effect of inflation on the original face value of inflation-indexed securities.
+
+4. | Guaranteed by Fannie Mae, Freddie Mac, and Ginnie Mae. The current face value shown is the remaining principal balance of the securities.
+
+5. | Reflects the premium or discount, which is the difference between the purchase price and the face value of the securities that has not been amortized. For U.S. Treasury securities, Federal agency debt securities, and mortgage-backed securities, amortization is on an effective-interest basis.
+
+6. | Cash value of agreements.
+
+7. | Refer to note on consolidation below.
+
+8. | Dollar value of foreign currency held under these agreements valued at the exchange rate to be used when the foreign currency is returned to the foreign central bank. This exchange rate equals the market exchange rate used when the foreign currency was acquired from the foreign central bank.
+
+9. | Includes bank premises, accrued interest, and other accounts receivable.
+
+10. | Revalued daily at current foreign currency exchange rates.
+
+11. | Estimated.
+
+12. | Cash value of agreements, which are collateralized by U.S. Treasury securities, federal agency debt securities, and mortgage-backed securities
+
+13. | Includes deposits held at the Reserve Banks by international and multilateral organizations, government-sponsored enterprises, designated financial market utilities, and deposits held by depository institutions in joint accounts in connection with their participation in certain private-sector payment arrangements. Also includes certain deposit accounts other than the U.S. Treasury, General Account, for services provided by the Reserve Banks as fiscal agents of the United States.
+
+14. | Book value. Amount of equity investments in MS Facilities 2020 LLC.
+
+15. | Includes the liability for earnings remittances due to the U.S. Treasury.
+
+Sources: Federal Reserve Banks and the U.S. Department of the Treasury.
+
+H.4.1
+
+1A. Memorandum Items
+
+Millions of dollars
+
+Memorandum item | Averages of daily figures | Wednesday Dec 9, 2026
+
+Week ended Dec 9, 2026 | Change from week ended
+
+Dec 2, 2026 | Dec 10, 2025
+
+Securities held in custody for foreign official and international accounts | 2,784,461 | - 13,698 | - 296,517 | 2,790,663
+
+Marketable U.S. Treasury securities1 | 2,516,290 | - 13,861 | - 255,222 | 2,522,420
+
+Federal agency debt and mortgage-backed securities2 | 195,082 | - 13 | - 35,773 | 195,081
+
+Other securities3 | 73,090 | + 177 | - 5,521 | 73,162
+
+Securities lent to dealers | 39,240 | + 3,488 | + 6,532 | 42,563
+
+Overnight facility4 | 39,240 | + 3,488 | + 6,532 | 42,563
+
+U.S. Treasury securities | 39,240 | + 3,488 | + 6,532 | 42,563
+
+Federal agency debt securities | 0 | 0 | 0 | 0
+
+Note: Components may not sum to totals because of rounding.
+
+1. | Includes securities and U.S. Treasury STRIPS at face value, and inflation compensation on TIPS. Does not include securities pledged as collateral to foreign official and international account holders against reverse repurchase agreements with the Federal Reserve presented in tables 1, 5, and 6.
+
+2. | Face value of federal agency securities and current face value of mortgage-backed securities, which is the remaining principal balance of the securities.
+
+3. | Includes non-marketable U.S. Treasury securities, supranationals, corporate bonds, asset-backed securities, and commercial paper at face value.
+
+4. | Face value. Fully collateralized by U.S. Treasury securities.
+
+H.4.1
+
+2. Maturity Distribution of Securities, Loans, and Selected Other Assets and Liabilities, December 9, 2026
+
+Millions of dollars
+
+Remaining Maturity | Within 15 days | 16 days to 90 days | 91 days to 1 year | Over 1 year to 5 years | Over 5 year to 10 years | Over 10 years | All
+
+Loans1 | 3,773 | 5,098 | 0 | 0 | 0 | ... | 8,871
+
+U.S. Treasury securities2 | | | | | | |
+
+Holdings | 117,857 | 456,408 | 501,527 | 1,426,891 | 465,865 | 1,633,737 | 4,602,286
+
+Weekly changes | + 5,010 | - 3,267 | + 3,539 | + 65 | + 12 | + 56 | + 5,416
+
+Federal agency debt securities3 | | | | | | |
+
+Holdings | 0 | 0 | 0 | 2,134 | 213 | 0 | 2,347
+
+Weekly changes | 0 | 0 | 0 | 0 | 0 | 0 | 0
+
+Mortgage-backed securities4 | | | | | | |
+
+Holdings | 0 | 0 | 259 | 4,871 | 114,476 | 1,749,984 | 1,869,590
+
+Weekly changes | 0 | 0 | 0 | 0 | + 194 | - 195 | 0
+
+Repurchase agreements5 | 12 | 0 | ... | ... | ... | ... | 12
+
+Central bank liquidity swaps6 | 121 | 0 | 0 | 0 | 0 | 0 | 121
+
+Reverse repurchase agreements5 | 329,877 | 0 | ... | ... | ... | ... | 329,877
+
+Term deposits | 0 | 0 | 0 | ... | ... | ... | 0
+
+Note: Components may not sum to totals because of rounding.
+...Not applicable.
+
+1. | Loans includes primary, secondary, and seasonal loans; the Paycheck Protection Program Liquidity Facility (PPPLF); and other credit extensions. A component of PPPLF loans presented in the Within 15 days category has reached contractual maturity, and collection is expected based upon the terms of the PPPLF. Loans exclude the loans from the Federal Reserve Bank of Boston (FRBB) to MS Facilities 2020 LLC, which were eliminated when preparing the FRBB's statement of condition, consistent with consolidation under generally accepted accounting principles.
+
+2. | Face value. For inflation-indexed securities, includes the original face value and compensation that adjusts for the effect of inflation on the original face value of such securities.
+
+3. | Face value.
+
+4. | Guaranteed by Fannie Mae, Freddie Mac, and Ginnie Mae. The current face value shown is the remaining principal balance of the securities.
+
+5. | Cash value of agreements.
+
+6. | Dollar value of foreign currency held under these agreements valued at the exchange rate to be used when the foreign currency is returned to the foreign central bank. This exchange rate equals the market exchange rate used when the foreign currency was acquired from the foreign central bank.
+
+H.4.1
+
+3. Supplemental Information on Mortgage-Backed Securities
+
+Millions of dollars
+
+Account name | Wednesday
+
+Dec 9, 2026
+
+Mortgage-backed securities held outright1 | 1,869,590
+
+Residential mortgage-backed securities | 1,862,286
+
+Commercial mortgage-backed securities | 7,304
+
+Commitments to buy mortgage-backed securities2 | 20
+
+Commitments to sell mortgage-backed securities2 | 145
+
+Cash and cash equivalents3 | 0
+
+1. | Guaranteed by Fannie Mae, Freddie Mac, and Ginnie Mae. The current face value shown is the remaining principal balance of the securities.
+
+2. | Current face value. Includes residential and commercial mortgage-backed securities. Residential mortgage-backed securities generally settle within 180 calendar days and include commitments associated with outright transactions, dollar rolls, and coupon swaps. Commercial mortgage-backed securities generally settle within three business days.
+
+3. | This amount is included in other Federal Reserve assets in table 1 and in other assets in table 5 and table 6.
+
+4. Information on Principal Accounts of Credit Facilities LLC
+
+Millions of dollars
+
+Credit Facilities LLC: | Wednesday Dec 9, 2026
+
+| Net portfolio holdings of
+
+Credit Facilities LLC
+
+Outstanding | | |
+
+principal | Outstanding | |
+
+amount | amount of | Treasury |
+
+of loan | facility | contributions |
+
+extended to | asset | and |
+
+the LLC | purchases | other assets1 | Total
+
+MS Facilities 2020 LLC (Main Street Lending Program) | 0 | 0 | 516 | 516
+
+Note: Components may not sum to totals because of rounding.
+
+1. | Refer to the note on consolidation accompanying table 6.
+
+H.4.1
+
+5. Consolidated Statement of Condition of All Federal Reserve Banks
+
+Millions of dollars
+
+Assets, liabilities, and capital | Eliminations from consolidation | Wednesday Dec 9, 2026 | Change since
+
+Wednesday | Wednesday
+
+Dec 2, 2026 | Dec 10, 2025
+
+Assets | | | |
+
+Gold certificate account | | 11,037 | 0 | 0
+
+Special drawing rights certificate account | | 15,200 | 0 | 0
+
+Coin | | 1,279 | + 14 | - 190
+
+Securities, unamortized premiums and discounts, repurchase agreements, and loans | | 6,661,581 | + 2,268 | + 205,174
+
+Securities held outright1 | | 6,474,223 | + 5,415 | + 229,236
+
+U.S. Treasury securities | | 4,602,286 | + 5,416 | + 413,311
+
+Bills2 | | 594,706 | + 5,267 | + 399,213
+
+Notes and bonds, nominal2 | | 3,618,779 | 0 | + 48,750
+
+Notes and bonds, inflation-indexed2 | | 279,614 | 0 | - 30,102
+
+Inflation compensation3 | | 109,186 | + 148 | - 4,551
+
+Federal agency debt securities2 | | 2,347 | 0 | 0
+
+Mortgage-backed securities4 | | 1,869,590 | 0 | - 184,075
+
+Unamortized premiums on securities held outright5 | | 205,175 | - 284 | - 21,062
+
+Unamortized discounts on securities held outright5 | | -26,700 | - 5 | - 3,465
+
+Repurchase agreements6 | | 12 | - 2,592 | + 10
+
+Loans7 | | 8,871 | - 267 | + 455
+
+Net portfolio holdings of MS Facilities 2020 LLC (Main Street Lending Program)8 | | 516 | 0 | - 1,948
+
+Items in process of collection | (0) | 46 | - 11 | - 7
+
+Bank premises | | 711 | + 16 | + 81
+
+Central bank liquidity swaps9 | | 121 | + 3 | + 97
+
+Foreign currency denominated assets10 | | 18,499 | - 96 | - 737
+
+Other assets11 | | 34,117 | + 3,140 | + 1,335
+
+Total assets | (0) | 6,743,107 | + 5,334 | + 203,804
+
+Note: Components may not sum to totals because of rounding. Footnotes appear at the end of the table.
+
+H.4.1
+
+5. Consolidated Statement of Condition of All Federal Reserve Banks (continued)
+
+Millions of dollars
+
+Assets, liabilities, and capital | Eliminations from consolidation | Wednesday Dec 9, 2026 | Change since
+
+Wednesday | Wednesday
+
+Dec 2, 2026 | Dec 10, 2025
+
+Liabilities | | | |
+
+Federal Reserve notes, net of F.R. Bank holdings | | 2,468,934 | + 2,030 | + 94,318
+
+Reverse repurchase agreements12 | | 329,877 | - 4,262 | - 1,682
+
+Deposits | (0) | 4,115,265 | + 4,583 | + 95,654
+
+Term deposits held by depository institutions | | 0 | 0 | 0
+
+Other deposits held by depository institutions | | 3,042,910 | + 131,677 | + 69,143
+
+U.S. Treasury, General Account | | 823,025 | - 121,640 | + 17,198
+
+Foreign official | | 9,487 | 0 | + 51
+
+Other13 | (0) | 239,843 | - 5,454 | + 9,262
+
+Deferred availability cash items | (0) | 298 | + 34 | - 57
+
+Treasury contributions to credit facilities14 | | 0 | 0 | - 821
+
+Other liabilities and accrued dividends15 | | -219,192 | + 2,949 | + 14,380
+
+Total liabilities | (0) | 6,695,181 | + 5,332 | + 201,791
+
+Capital accounts | | | |
+
+Capital paid in | | 41,141 | + 2 | + 2,014
+
+Surplus | | 6,785 | 0 | 0
+
+Other capital accounts | | 0 | 0 | 0
+
+Total capital | | 47,926 | + 2 | + 2,014
+
+Note: Components may not sum to totals because of rounding.
+
+1. | Includes securities lent to dealers under the overnight securities lending facility; refer to table 1A.
+
+2. | Face value of the securities.
+
+3. | Compensation that adjusts for the effect of inflation on the original face value of inflation-indexed securities.
+
+4. | Guaranteed by Fannie Mae, Freddie Mac, and Ginnie Mae. The current face value shown is the remaining principal balance of the securities.
+
+5. | Reflects the premium or discount, which is the difference between the purchase price and the face value of the securities that has not been amortized. For U.S. Treasury securities, Federal agency debt securities, and mortgage-backed securities, amortization is on an effective-interest basis.
+
+6. | Cash value of agreements, which are collateralized by U.S. Treasury and federal agency securities.
+
+7. | Loans includes primary, secondary, and seasonal loans and credit extended through the Paycheck Protection Program Liquidity Facility and other credit extensions.
+
+8. | Refer to note on consolidation below.
+
+9. | Dollar value of foreign currency held under these agreements valued at the exchange rate to be used when the foreign currency is returned to the foreign central bank. This exchange rate equals the market exchange rate used when the foreign currency was acquired from the foreign central bank.
+
+10. | Revalued daily at current foreign currency exchange rates.
+
+11. | Includes accrued interest, which represents the daily accumulation of interest earned, and other accounts receivable.
+
+12. | Cash value of agreements, which are collateralized by U.S. Treasury securities, federal agency debt securities, and mortgage-backed securities.
+
+13. | Includes deposits held at the Reserve Banks by international and multilateral organizations, government-sponsored enterprises, designated financial market utilities, and deposits held by depository institutions in joint accounts in connection with their participation in certain private-sector payment arrangements. Also includes certain deposit accounts other than the U.S. Treasury, General Account, for services provided by the Reserve Banks as fiscal agents of the United States.
+
+14. | Book value. Amount of equity investments in MS Facilities 2020 LLC.
+
+15. | Includes the liability for earnings remittances due to the U.S. Treasury.
+
+H.4.1
+
+6. Statement of Condition of Each Federal Reserve Bank, December 9, 2026
+
+Millions of dollars
+
+Assets, liabilities, and capital | Total | Boston | New York | Philadelphia | Cleveland | Richmond | Atlanta | Chicago | St. Louis | Minneapolis | Kansas | Dallas | San
+
+City | Francisco
+
+Assets | | | | | | | | | | | | |
+
+Gold certificates and special drawing rights certificates | 26,237 | 891 | 8,007 | 818 | 1,240 | 1,901 | 3,698 | 1,737 | 791 | 452 | 758 | 2,291 | 3,653
+
+Coin | 1,279 | 41 | 53 | 166 | 40 | 170 | 98 | 240 | 25 | 49 | 91 | 111 | 193
+
+Securities, unamortized premiums and discounts, repurchase agreements, and loans1 | 6,661,581 | 166,997 | 3,384,195 | 132,387 | 256,980 | 548,923 | 466,529 | 417,329 | 110,286 | 57,352 | 82,969 | 326,838 | 710,797
+
+Net portfolio holdings of MS | | | | | | | | | | | | |
+
+Facilities 2020 LLC (Main Street | | | | | | | | | | | | |
+
+Lending Program)2 | 516 | 516 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+
+Central bank liquidity swaps3 | 121 | 5 | 39 | 4 | 12 | 27 | 4 | 7 | 3 | 1 | 2 | 3 | 14
+
+Foreign currency denominated | | | | | | | | | | | | |
+
+assets4 | 18,499 | 772 | 5,960 | 610 | 1,880 | 4,057 | 659 | 1,011 | 463 | 110 | 244 | 525 | 2,208
+
+Other assets5 | 34,874 | 887 | 15,482 | 761 | 1,361 | 3,153 | 3,424 | 2,081 | 937 | 492 | 770 | 1,768 | 3,759
+
+Interdistrict settlement account | 0 | + 9,671 | + 52,624 | - 19,791 | - 19,364 | - 5,350 | - 16,608 | + 8,150 | - 6,302 | + 7,081 | + 18,898 | + 2,179 | - 31,188
+
+Total assets | 6,743,107 | 179,780 | 3,466,360 | 114,954 | 242,150 | 552,880 | 457,805 | 430,555 | 106,203 | 65,535 | 103,732 | 333,716 | 689,437
+
+Note: Components may not sum to totals because of rounding. Footnotes appear at the end of the table.
+
+H.4.1
+
+6. Statement of Condition of Each Federal Reserve Bank, December 9, 2026 (continued)
+
+Millions of dollars
+
+Assets, liabilities, and capital | Total | Boston | New York | Philadelphia | Cleveland | Richmond | Atlanta | Chicago | St. Louis | Minneapolis | Kansas | Dallas | San
+
+City | Francisco
+
+Liabilities | | | | | | | | | | | | |
+
+Federal Reserve notes, net | 2,468,934 | 83,223 | 739,741 | 63,610 | 117,182 | 174,395 | 364,292 | 135,600 | 78,708 | 42,556 | 64,470 | 234,947 | 370,210
+
+Reverse repurchase agreements6 | 329,877 | 8,245 | 167,629 | 6,558 | 12,738 | 27,204 | 23,129 | 20,675 | 5,452 | 2,834 | 4,110 | 16,171 | 35,132
+
+Deposits | 4,115,265 | 90,466 | 2,672,049 | 46,444 | 115,650 | 380,852 | 67,553 | 294,712 | 20,510 | 19,792 | 35,527 | 80,966 | 290,744
+
+Depository institutions | 3,042,910 | 90,450 | 1,768,131 | 46,442 | 115,617 | 380,108 | 67,540 | 127,280 | 20,503 | 19,733 | 35,502 | 80,899 | 290,706
+
+U.S. Treasury, General Account | 823,025 | 0 | 823,025 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+
+Foreign official | 9,487 | 2 | 9,460 | 1 | 4 | 9 | 1 | 2 | 1 | 0 | 1 | 1 | 5
+
+Other7 | 239,843 | 15 | 71,433 | 0 | 29 | 736 | 11 | 167,430 | 6 | 59 | 25 | 66 | 33
+
+Earnings remittances due to the U.S. Treasury8 | -229,594 | -5,407 | -132,143 | -3,343 | -9,439 | -41,090 | 150 | -23,831 | 25 | -157 | -1,313 | 82 | -13,127
+
+Other liabilities and accrued dividends | 10,700 | 923 | 3,872 | 265 | 474 | 1,406 | 803 | 813 | 307 | 228 | 302 | 394 | 913
+
+Total liabilities | 6,695,181 | 177,450 | 3,451,148 | 113,533 | 236,605 | 542,768 | 455,927 | 427,969 | 105,002 | 65,253 | 103,096 | 332,559 | 683,871
+
+Capital | | | | | | | | | | | | |
+
+Capital paid in | 41,141 | 2,047 | 13,027 | 1,197 | 4,855 | 8,624 | 1,636 | 2,215 | 1,031 | 242 | 546 | 964 | 4,756
+
+Surplus | 6,785 | 283 | 2,185 | 224 | 690 | 1,488 | 242 | 371 | 170 | 40 | 89 | 193 | 810
+
+Other capital | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+
+Total liabilities and capital | 6,743,107 | 179,780 | 3,466,360 | 114,954 | 242,150 | 552,880 | 457,805 | 430,555 | 106,203 | 65,535 | 103,732 | 333,716 | 689,437
+
+Note: Components may not sum to totals because of rounding. Footnotes appear at the end of the table.
+
+H.4.1
+
+6. Statement of Condition of Each Federal Reserve Bank, December 9, 2026 (continued)
+
+1. | Securities include outright holdings of U.S. Treasury securities, federal agency debt securities, and mortgage-backed securities, including securities lent to dealers under the overnight securities
+
+| lending facility; refer to table 1A. Mortgage-backed securities are guaranteed by Fannie Mae, Freddie Mac, and Ginnie Mae. Unamortized premiums and discounts are the differences between
+
+| the purchase price and the face value of the securities that have not been amortized. For U.S. Treasury securities, federal agency debt securities, and mortgage-backed securities,
+
+| amortization is on an effective-interest basis. Repurchase agreements reflect the cash value of agreements, which are collateralized by U.S. Treasury and federal agency securities.
+
+| Loans includes primary, secondary, and seasonal loans; the Paycheck Protection Program Liquidity Facility; and other credit extensions.
+
+2. | Refer to note on consolidation below.
+
+3. | Dollar value of foreign currency held under these agreements valued at the exchange rate to be used when the foreign currency is returned to the foreign central bank. This exchange rate equals the market exchange rate used when the foreign currency was acquired from the foreign central bank.
+
+4. | Revalued daily at current foreign currency exchange rates.
+
+5. | Includes items in process of collection, bank premises, accrued interest (which represents the daily accumulation of interest earned), and other accounts receivable.
+
+6. | Cash value of agreements, which are collateralized by U.S. Treasury securities, federal agency debt securities, and mortgage-backed securities.
+
+7. | Includes deposits held at the Reserve Banks by international and multilateral organizations, government-sponsored enterprises, designated financial market utilities, and deposits held by depository institutions in joint accounts in connection with their participation in certain private-sector payment arrangements. Also includes certain deposit accounts other than the U.S. Treasury, General Account, for services provided by the Reserve Banks as fiscal agents of the United States.
+
+8. | The Federal Reserve Banks remit residual net earnings to the U.S. Treasury after providing for the costs of operations, payment of dividends, and the amount necessary to maintain each Federal Reserve Bank's allotted surplus cap. Positive amounts represent the estimated weekly remittances due to U.S. Treasury. Negative amounts represent the cumulative deferred asset position, which is incurred during a period when earnings are not sufficient to provide for the cost of operations, payment of dividends, and maintaining surplus. The deferred asset is the amount of net earnings that the Federal Reserve Banks need to realize before remittances to the U.S. Treasury resume.
+
+| Note on consolidation:
+
+| On July 15, 2020, the Federal Reserve Bank of Boston (FRBB) began extending loans to the MS Facilities 2020 LLC, under the authority of section 13(3) of the Federal Reserve Act. The LLC is a special purpose vehicle that was formed to help ensure credit flows to small and medium-sized businesses and to eligible nonprofits. The assets of the LLC and the amount provided by U.S. Treasury as credit protection to the FRBB were used to secure the loan from the FRBB.
+
+| The FRBB is the managing member of MS Facilities 2020 LLC. Consistent with generally accepted accounting principles, the assets and liabilities of the LLC have been accounted for and consolidated with the assets and liabilities of the FRBB, in the preparation of the statements of condition shown on this release. As a consequence of the consolidation, the loan from the FRBB to the LLC is eliminated as are any balances held at the Federal Reserve Bank of New York (FRBNY) for the LLC consolidated to the FRBB. Treasury contributions to credit facilities are held at FRBNY until invested. Net assets of the LLC appear as assets on table 6 (and in table 1 and table 5), and the liabilities of the LLC to entities other than the FRBB, including those with recourse only to the portfolio holdings of the LLC, are included in other liabilities in table 1 and table 5.
+
+H.4.1
+
+7. Collateral Held against Federal Reserve Notes: Federal Reserve Agents' Accounts
+
+Millions of dollars
+
+Federal Reserve notes and collateral | Wednesday
+
+Dec 9, 2026
+
+Federal Reserve notes outstanding | 2,844,787
+
+Less: Notes held by F.R. Banks not subject to collateralization | 375,853
+
+Federal Reserve notes to be collateralized | 2,468,934
+
+Collateral held against Federal Reserve notes | 2,468,934
+
+Gold certificate account | 11,037
+
+Special drawing rights certificate account | 15,200
+
+U.S. Treasury, agency debt, and mortgage-backed securities pledged1,2 | 2,442,697
+
+Other assets pledged | 0
+
+Memo: |
+
+Total U.S. Treasury, agency debt, and mortgage-backed securities1,2 | 6,474,235
+
+Less: Face value of securities under reverse repurchase agreements | 386,006
+
+U.S. Treasury, agency debt, and mortgage-backed securities eligible to be pledged | 6,088,229
+
+Note: Components may not sum to totals because of rounding.
+
+1. | Includes face value of U.S. Treasury, agency debt, and mortgage-backed securities held outright, compensation to adjust for the effect of inflation on the original face value of inflation-indexed securities, and cash value of repurchase agreements.
+
+2. | Includes securities lent to dealers under the overnight securities lending facility; refer to table 1A.

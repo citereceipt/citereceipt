@@ -1,0 +1,896 @@
+SEER Cancer Stat Facts: Cancer of Any Site
+
+Expand All
+Collapse All
+
+Statistics at a Glance
+
+At a Glance
+
+Estimated New Cases in 2026 2,114,850
+
+% of All New Cancer Cases 100.0%
+
+Estimated Deaths in 2026 626,140
+
+% of All Cancer Deaths 100.0%
+
+5-Year
+Relative Survival
+
+70.5%
+2016–2022
+
+Year
+Rate of New Cases — SEER 8
+Rate of New Cases — SEER 12
+Death Rate — U.S.
+5-Year Relative Survival — SEER 8
+
+Observed
+Modeled Trend
+Observed
+Modeled Trend
+Observed
+Modeled Trend
+Observed
+Modeled Trend
+
+1975
+400.01
+400.40
+-
+-
+199.02
+201.09
+49.85%
+50.00%
+
+1976
+405.12
+402.67
+-
+-
+202.25
+202.03
+50.35%
+50.30%
+
+1977
+404.69
+404.94
+-
+-
+202.95
+202.97
+50.32%
+50.59%
+
+1978
+403.81
+407.23
+-
+-
+204.37
+203.92
+50.47%
+50.89%
+
+1979
+409.50
+409.54
+-
+-
+204.50
+204.88
+49.85%
+51.19%
+
+1980
+412.07
+411.85
+-
+-
+206.94
+205.83
+50.42%
+51.49%
+
+1981
+416.92
+414.18
+-
+-
+206.44
+206.80
+51.08%
+51.78%
+
+1982
+414.61
+416.53
+-
+-
+208.34
+207.76
+51.08%
+52.08%
+
+1983
+421.94
+423.68
+-
+-
+209.26
+208.74
+52.07%
+52.37%
+
+1984
+432.00
+430.96
+-
+-
+210.93
+209.71
+52.21%
+52.66%
+
+1985
+441.86
+438.36
+-
+-
+211.39
+210.69
+53.72%
+53.81%
+
+1986
+444.57
+445.89
+-
+-
+211.85
+211.68
+54.55%
+54.95%
+
+1987
+461.02
+453.55
+-
+-
+212.02
+212.67
+55.67%
+56.07%
+
+1988
+457.82
+461.34
+-
+-
+212.74
+213.66
+56.46%
+57.17%
+
+1989
+460.22
+469.26
+-
+-
+214.42
+214.66
+56.66%
+58.26%
+
+1990
+474.01
+477.33
+-
+-
+215.09
+215.66
+58.67%
+59.33%
+
+1991
+492.44
+485.52
+-
+-
+215.16
+216.67
+60.80%
+60.39%
+
+1992
+499.94
+493.86
+494.97
+493.27
+213.61
+214.58
+62.34%
+61.42%
+
+1993
+481.46
+486.68
+477.95
+481.30
+213.63
+212.52
+61.86%
+61.75%
+
+1994
+473.09
+479.60
+467.00
+469.62
+211.88
+210.47
+61.72%
+62.07%
+
+1995
+467.68
+472.62
+464.17
+469.40
+210.00
+208.45
+62.17%
+62.39%
+
+1996
+471.14
+473.43
+466.62
+469.18
+207.10
+206.44
+63.39%
+63.07%
+
+1997
+476.94
+474.24
+470.98
+468.96
+203.63
+204.45
+64.16%
+63.74%
+
+1998
+477.14
+475.05
+471.44
+468.74
+200.89
+202.48
+64.75%
+64.40%
+
+1999
+480.97
+475.87
+473.57
+468.53
+200.78
+200.53
+65.89%
+65.06%
+
+2000
+476.41
+476.68
+466.93
+468.31
+198.86
+198.60
+66.65%
+65.70%
+
+2001
+487.03
+477.50
+477.17
+468.09
+196.36
+196.69
+67.58%
+66.34%
+
+2002
+484.89
+478.31
+472.50
+467.87
+194.44
+193.76
+67.95%
+66.97%
+
+2003
+474.98
+479.13
+463.62
+467.66
+190.97
+190.88
+67.41%
+67.59%
+
+2004
+478.06
+479.95
+466.74
+467.44
+186.93
+188.04
+68.26%
+68.20%
+
+2005
+475.64
+480.77
+463.67
+467.22
+185.32
+185.25
+68.77%
+68.80%
+
+2006
+480.15
+481.59
+464.87
+467.00
+182.12
+182.49
+69.61%
+69.40%
+
+2007
+484.54
+482.42
+471.21
+466.79
+179.34
+179.78
+70.07%
+69.98%
+
+2008
+479.18
+483.24
+465.66
+466.57
+176.40
+177.11
+70.08%
+70.01%
+
+2009
+478.57
+476.32
+464.74
+466.35
+173.46
+174.47
+70.47%
+70.03%
+
+2010
+469.16
+469.50
+455.63
+457.41
+171.93
+171.88
+70.35%
+70.06%
+
+2011
+463.66
+462.77
+448.53
+448.65
+169.34
+169.33
+70.47%
+70.09%
+
+2012
+453.83
+456.14
+438.24
+440.05
+167.35
+166.81
+69.85%
+70.11%
+
+2013
+449.21
+449.61
+433.15
+431.61
+164.62
+164.33
+70.46%
+70.60%
+
+2014
+449.02
+450.31
+431.26
+432.46
+163.12
+161.88
+70.70%
+71.09%
+
+2015
+451.52
+451.01
+433.08
+433.31
+160.93
+159.48
+71.65%
+71.57%
+
+2016
+452.61
+451.71
+434.07
+434.16
+158.41
+157.11
+71.96%
+72.04%
+
+2017
+452.91
+452.41
+434.86
+435.01
+155.40
+154.77
+72.66%
+72.51%
+
+2018
+449.55
+453.11
+433.52
+435.86
+152.26
+152.47
+73.58%
+72.97%
+
+2019
+458.01
+453.82
+441.49
+436.71
+149.36
+150.20
+-
+73.42%
+
+2020
+413.50
+454.52
+399.03
+437.57
+147.29
+147.97
+-
+73.87%
+
+2021
+462.04
+455.23
+444.00
+438.43
+145.74
+145.77
+-
+74.31%
+
+2022
+452.77
+455.94
+435.47
+439.29
+143.39
+143.60
+-
+74.74%
+
+2023
+453.01
+456.65
+437.76
+440.15
+141.01
+141.47
+-
+75.17%
+
+2024
+-
+-
+-
+-
+139.10
+139.36
+-
+-
+
+New cases come from SEER 12. Deaths come from U.S. Mortality.
+All Races, Both Sexes. Rates are Age-Adjusted.
+Modeled trend lines were calculated from the underlying rates using the Joinpoint Trend Analysis Software.
+
+The 2020 incidence rate is displayed but not used in the fit of the trend line(s). Impact of COVID on SEER Cancer Incidence 2020 data
+
+New cases are also referred to as incident cases in other publications. Rates of new cases are also referred to as incidence rates.
+
+Rate of New Cases and Deaths per 100,000: The rate of new cases of cancer of any site was 450.7 per 100,000 men and women per year. The death rate was 143.2 per 100,000 men and women per year. These rates are age-adjusted and based on 2019–2023 cases and 2020–2024 deaths.
+
+Lifetime Risk of Developing Cancer: Approximately 39.2 percent of men and women will be diagnosed with cancer of any site at some point during their lifetime, based on 2021–2023 data.
+
+Prevalence of This Cancer: In 2023, there were an estimated 18,640,213 people living with cancer of any site in the United States.
+
+Did You Know? Video Series
+
+Survival Statistics
+
+How Many People Survive 5 Years Or More after Being Diagnosed with Cancer of Any Site?
+
+Relative survival is an estimate of the percentage of patients who would be expected to survive the effects of their cancer. It excludes the risk of dying from other causes. Because survival statistics are based on large groups of people, they cannot be used to predict exactly what will happen to an individual patient. No two patients are entirely alike, and treatment and responses to treatment can vary greatly.
+
+5-Year
+Relative Survival
+
+70.5%
+
+Based on data from SEER 21 (Excluding IL) 2016–2022. Gray figures represent those who have died from cancer of any site. Green figures represent those who have survived 5 years or more.
+
+Additional Information
+
+More about survival statistics
+
+Additional cancer of any site survival statistics in SEER*Explorer
+
+New Cases and Deaths
+
+How Common Is This Cancer?
+
+Rank
+Common Types of Cancer
+Estimated New Cases 2026
+Estimated Deaths 2026
+
+1.
+Prostate Cancer
+333,830
+36,320
+
+2.
+Breast Cancer (Female)
+321,910
+42,140
+
+3.
+Lung and Bronchus Cancer
+229,410
+124,990
+
+4.
+Colorectal Cancer
+158,850
+55,230
+
+5.
+Melanoma of the Skin
+112,000
+8,510
+
+6.
+Bladder Cancer
+84,530
+17,870
+
+7.
+Kidney and Renal Pelvis Cancer
+80,450
+15,160
+
+8.
+Non-Hodgkin Lymphoma
+79,320
+19,970
+
+9.
+Uterine Cancer
+68,270
+14,450
+
+10.
+Leukemia
+67,790
+23,910
+
+-
+-
+-
+
+Cancer of Any Site
+2,114,850
+626,140
+
+In 2026, it is estimated that there will be 2,114,850 new cases of cancer of any site and an estimated 626,140 people will die of this disease.
+
+Who Gets This Cancer?
+
+Among racial/ethnic groups, there are more new cases among non-Hispanic Black men and non-Hispanic White women and fewer new cases among non-Hispanic Asian/Pacific Islanders of both sexes. The rate of new cases of cancer of any site was 450.7 per 100,000 men and women per year based on 2019–2023 cases, age-adjusted.
+
+Rate of New Cases per 100,000 Persons by Race/Ethnicity & Sex: Cancer of Any Site
+
+Males
+
+All Races
+488.3
+
+Hispanic
+379.4
+
+Non-Hispanic American Indian/Alaska Native
+454.9
+
+Non-Hispanic Asian/Pacific Islander
+309.8
+
+Non-Hispanic Black
+539.7
+
+Non-Hispanic White
+522.3
+
+Females
+
+All Races
+426.2
+
+Hispanic
+368.3
+
+Non-Hispanic American Indian/Alaska Native
+440.1
+
+Non-Hispanic Asian/Pacific Islander
+327.0
+
+Non-Hispanic Black
+411.5
+
+Non-Hispanic White
+454.9
+
+All Races
+
+Hispanic
+
+Non-Hispanic American Indian/
+Alaska Native
+
+Non-Hispanic Asian /
+Pacific Islander
+
+Non-Hispanic Black
+
+Non-Hispanic White
+
+SEER 21 2019–2023, Age-Adjusted
+
+Percent of New Cases by Age Group: Cancer of Any Site
+
+Age Range
+Percent of New Cases
+
+<20
+0.9%
+
+20–34
+2.7%
+
+35–44
+4.9%
+
+45–54
+10.7%
+
+55–64
+22.9%
+
+65–74
+30.8%
+
+75–84
+19.9%
+
+>84
+7.3%
+
+Cancer of any site is most frequently diagnosed among people aged 65–74.
+
+Median Age
+At Diagnosis
+
+67
+
+SEER 21 2019–2023, All Races, Both Sexes
+
+Who Dies From This Cancer?
+
+Death rates for cancer are higher among the middle-aged and elderly populations. The death rate was 143.2 per 100,000 men and women per year based on 2020–2024 deaths, age-adjusted.
+
+Death Rate per 100,000 Persons by Race/Ethnicity & Sex: Cancer of Any Site
+
+Males
+
+All Races
+168.3
+
+Hispanic
+121.9
+
+Non-Hispanic American Indian/Alaska Native
+175.8
+
+Non-Hispanic Asian/Pacific Islander
+104.2
+
+Non-Hispanic Black
+198.6
+
+Non-Hispanic White
+175.2
+
+Females
+
+All Races
+124.7
+
+Hispanic
+92.3
+
+Non-Hispanic American Indian/Alaska Native
+139.5
+
+Non-Hispanic Asian/Pacific Islander
+81.6
+
+Non-Hispanic Black
+141.1
+
+Non-Hispanic White
+129.8
+
+All Races
+
+Hispanic
+
+Non-Hispanic American Indian/
+Alaska Native
+
+Non-Hispanic Asian /
+Pacific Islander
+
+Non-Hispanic Black
+
+Non-Hispanic White
+
+U.S. 2020–2024, Age-Adjusted
+
+Percent of Deaths by Age Group: Cancer of Any Site
+
+Age Range
+Percent of Deaths
+
+<20
+0.3%
+
+20–34
+0.7%
+
+35–44
+1.8%
+
+45–54
+5.5%
+
+55–64
+17.2%
+
+65–74
+29.4%
+
+75–84
+28.2%
+
+>84
+16.9%
+
+The percent of cancer of any site deaths is highest among people aged 65–74.
+
+Median Age
+At Death
+
+73
+
+U.S. 2020–2024, All Races, Both Sexes
+
+Trends in Rates
+
+Changes Over Time
+
+Keeping track of new cases, deaths, and survival over time (trends) can help scientists understand whether progress is being made and where additional research is needed to address challenges, such as improving screening or finding better treatments.
+
+Using statistical models for analysis, age-adjusted rates for new cancer of any site cases have been stable over 2014–2023. Age-adjusted death rates have been falling on average 1.5% each year over 2015–2024. 5-year relative survival trends are shown below.
+
+New Cases, Deaths and 5-Year Relative Survival
+
+New cases come from SEER 8. Deaths come from U.S. Mortality.
+All Races, Both Sexes. Rates are Age-Adjusted.
+Modeled trend lines were calculated from the underlying rates using the Joinpoint Trend Analysis Software.
+
+The 2020 incidence rate is displayed but not used in the fit of the trend line(s). Impact of COVID on SEER Cancer Incidence 2020 data
+
+SEER 8 5-Year Relative Survival Percent from 1975–2018, All Races, Both Sexes.
+Modeled trend lines were calculated from the underlying rates using the Joinpoint Survival Model Software.
+
+Interactive Statistics with SEER*Explorer
+
+With SEER*Explorer, you can...
+
+Create custom graphs and tables
+
+Download data and images
+
+Share links to results
+
+SEER*Explorer is an interactive website that provides easy access to a wide range of SEER cancer statistics. It provides detailed statistics for a cancer site by sex, race, calendar year, age, and for a selected number of cancer sites, by stage and histology.
+
+Explore Additional Cancer of Any Site Statistics
+
+More About This Cancer
+
+More Information
+
+Here are some resources for learning more about cancer.
+
+Learn more about cancer
+
+More about risk factors for cancer
+
+More about symptoms and diagnosis of cancer
+
+More about treatment options for cancer
+
+More about clinical trials
+
+More about cancer prevention
+
+References
+
+All statistics in this report are based on statistics from SEER and the Centers for Disease Control and Prevention's National Center for Health Statistics. Most can be found within SEER*Explorer.

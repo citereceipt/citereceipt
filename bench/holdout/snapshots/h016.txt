@@ -1,0 +1,77 @@
+Criminal Victimization, 2023
+
+NCJ Number
+
+309335
+
+Author(s)
+
+Susannah N. Tapp, PhD, BJS Statistician; Emilie J. Coen, DrPH, BJS Statistician
+
+Date Published
+
+September 2024
+
+Publication Series
+
+Criminal Victimization
+
+Annotation
+
+This publication was updated after its initial release. For details, check the corrections log.
+
+Description
+
+This report presents official estimates of nonfatal criminal victimizations reported and not reported to police from BJS’s National Crime Victimization Survey. It is the 51st in a series that began in 1973 and includes statistics on nonfatal violent crimes (rape or sexual assault, robbery, aggravated assault, and simple assault) and property crimes (burglary or trespassing, motor vehicle theft, and other types of household theft). The report also describes the characteristics of crimes and victims.
+
+See BJS's National Crime Victimization Survey (NCVS) Dashboard (N-DASH) Tool to access more NCVS data.
+
+Highlights
+
+In 2023, there were 22.5 violent victimizations per 1,000 persons age 12 or older in the United States, which was similar to the 2022 rate.
+
+The rate of violent victimization excluding simple assault for males decreased from 9.5 per 1,000 persons in 2022 to 6.9 per 1,000 in 2023.
+
+A smaller percentage of robbery victimizations that occurred in 2023 (42%) than in 2022 (64%) were reported to police.
+
+The percentage of motor vehicle thefts reported to police decreased from 81% in 2022 to 72% in 2023.
+
+Publication Type
+
+Publication
+
+Date Published: September 12, 2024
+
+Downloads
+
+Press release, (PDF 298K)
+
+Summary, (PDF 196K)
+
+Full report, (PDF 848K)
+
+Data tables, (Zip format 43K)
+
+2023 NCVS Key Findings, (PDF 158K)
+
+Domestic Violence Infographic , (PDF 187K)
+
+Prevalence Infographic, (PDF 173K)
+
+Property Crime Infographic, (PDF 163K)
+
+Related Datasets
+
+National Crime Victimization Survey (NCVS)
+
+National Archive of Criminal Justice Data's (NACJD) 2023 NCVS Dataset
+
+National Archive of Criminal Justice Data's (NACJD) 1992-2023 NCVS Concatenated…
+
+Related Topics
+
+National Crime Victimization Survey (NCVS)
+Victimization
+Victims of crime
+Victimization surveys
+Police reports

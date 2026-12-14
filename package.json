@@ -1,0 +1,74 @@
+{
+  "name": "citereceipt",
+  "version": "0.1.0",
+  "description": "Check every figure in an AI agent's draft against the source it cites: lawful fetching, evidence passages, not-on-page flags and receipts. MCP server, CLI and library.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "citereceipt": "dist/cli.js",
+    "citereceipt-mcp": "dist/mcp.js"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "node --import tsx --test test/*.test.ts",
+    "bench": "node --import tsx bench/run.ts",
+    "typecheck": "tsc -p . --noEmit",
+    "mcp": "node --import tsx src/mcp.ts",
+    "mcp:http": "node --import tsx src/mcp.ts --http --port 3000",
+    "cli": "node --import tsx src/cli.ts",
+    "start:mcp": "node dist/mcp.js",
+    "test:live": "LIVE=1 NODE_USE_ENV_PROXY=1 node --import tsx --test test/fetch.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "node-html-parser": "^9.0.22",
+    "robots-parser": "^3.1.2",
+    "unpdf": "^3.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "citations",
+    "fact-checking",
+    "verification",
+    "ai-agents",
+    "claude",
+    "llm",
+    "receipts"
+  ],
+  "homepage": "https://github.com/citereceipt/citereceipt#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/citereceipt/citereceipt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/citereceipt/citereceipt/issues"
+  },
+  "mcpName": "io.github.citereceipt/citereceipt",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "PRIVACY.md"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  }
+}

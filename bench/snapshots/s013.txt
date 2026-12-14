@@ -1,0 +1,185 @@
+Health Insurance Coverage in the United States: 2023
+
+Report Number: P60-284
+
+Introduction
+
+This report presents statistics on health insurance coverage in the United States based on information collected in the Current Population Survey Annual Social and Economic Supplement (CPS ASEC).
+
+Health Insurance Coverage in the United States: 2023
+[< 1.0 MB]
+
+Highlights
+
+In 2023, most people, 92.0 percent or 305.2 million, had health insurance, either for some or all of the year.
+
+In 2023, private health insurance coverage continued to be more prevalent than public coverage, at 65.4 percent and 36.3 percent, respectively.
+
+Of the subtypes of health insurance coverage, employment-based insurance was the most common, covering 53.7 percent of the population for some or all of the calendar year, followed by Medicaid (18.9 percent), Medicare (18.9 percent), direct-purchase coverage (10.2 percent), TRICARE (2.6 percent), and VA and CHAMPVA coverage (1.0 percent).
+
+While the private coverage rate was statistically unchanged between 2022 and 2023, the employment-based coverage rate declined by 0.7 percentage points to 53.7 percent in 2023. At the same time, the rate of direct-purchase coverage increased by 0.3 percentage points to 10.2 percent in 2023.
+
+The 2023 public coverage rate was not statistically different from the rate in 2022. Whereas, Medicare coverage increased by 0.2 percentage points to cover 18.9 percent of people.
+
+The uninsured rate for children under the age of 19 increased by 0.5 percentage points to 5.8 percent between 2022 and 2023.
+
+America Counts Stories
+
+America Counts Story
+
+How Age and Poverty Level Impact Health Insurance Coverage
+
+The percentage of people without health insurance remained around 8% in 2023 but rates varied by age and poverty level, according to data released today.
+
+America Counts Story
+
+Health Coverage for Working-Age Adults Rose in Every State Since 2013
+
+A brief, infographic and working paper from the American Community Survey estimates out today show changes in health coverage rates by age and state 2013-2023.
+
+Visualizations
+
+Figure 1. Percentage of People by Type of Health Insurance Coverage and Change From 2022 to 2023
+[<1.0 MB]
+
+Figure 2. Percentage of People Uninsured by Age Group: 2022 and 2023
+[<1.0 MB]
+
+Figure 3. Percentage of People With Selected Coverage Types and Uninsured by Age Group: 2022 and 2023
+[<1.0 MB]
+
+Figure 4. Percentage of Children Under the Age of 19 Without Health Insurance Coverage by Selected Characteristics: 2022 and 2023
+[<1.0 MB]
+
+Figure 5. Percentage of Working-Age Adults Without Health Insurance Coverage by Selected Characteristics: 2022 and 2023
+[<1.0 MB]
+
+Figure 6. Uninsured Rate by Income-to-Poverty Ratio and Medicaid Expansion Status of State for Adults Aged 19 to 64: 2022 and 2023
+[<1.0 MB]
+
+Figure 7. Health Insurance by Type and Household Income Quintile for Children Under the Age of 19 and Adults Aged 19 to 64: 2023
+[<1.0 MB]
+
+Figure 8. Health Insurance Coverage Type by Selected Characteristics: 2022 and 2023
+[<1.0 MB]
+
+Figure 9. Percentage of People Without Health Insurance Coverage: 2013 to 2023
+[<1.0 MB]
+
+Visualization
+
+Health Insurance Coverage and Type by State
+
+This visualization uses 2019, 2022 and 2023 American Community Survey 1-year estimates to examine state differences in health insurance coverage by age.
+
+Tables
+
+Table 1. Number of People by Health Insurance Coverage Status and Type: 2022 to 2023
+[< 1.0 MB]
+
+Table 1. Number of People by Health Insurance Coverage Status and Type: 2022 to 2023
+[< 1.0 MB]
+
+Appendix A Table 1. Percentage of People by Health Insurance Coverage Status and Type by Selected Characteristics: 2022 and 2023
+[< 1.0 MB]
+
+Appendix A Table 1. Percentage of People by Health Insurance Coverage Status and Type by Selected Characteristics: 2022 and 2023
+[< 1.0 MB]
+
+Appendix A Table 2. Health Insurance Coverage Status and Type by Age and Selected Characteristics: 2022 and 2023
+[< 1.0 MB]
+
+Appendix A Table 2. Health Insurance Coverage Status and Type by Age and Selected Characteristics: 2022 and 2023
+[< 1.0 MB]
+
+Uninsured Rate: 2013-2023
+[< 1.0 MB]
+
+Health Insurance Historical Tables - HHI CPS (2017-2025)
+
+HHI-01. Health Insurance Coverage Status and Type of Coverage--All Persons by Sex, Race and Hispanic Origin: 2017 to 2025
+[<1.0 MB]
+
+HHI-02. Health Insurance Coverage Status and Type of Coverage--All Persons by Age and Sex: 2017 to 2025
+[<1.0 MB]
+
+HHI-03. Health Insurance Coverage Status and Type of Coverage--Children Under 19 by Age: 2017 to 2025
+[<1.0 MB]
+
+HHI-04. Health Insurance Coverage Status and Type of Coverage by Nativity: 2017 to 2025
+[<1.0 MB]
+
+HHI-05. Health Insurance Coverage Status for Children Under 19 in Poverty: 2017 to 2025
+[<1.0 MB]
+
+Health Insurance Historical Tables - HIC ACS (2008-2025)
+
+HIC-4_ACS. Health Insurance Coverage Status and Type of Coverage by State--All Persons: 2008 to 2025
+[<1.0 MB]
+
+HIC-5_ACS. Health Insurance Coverage Status and Type of Coverage by State--Children Under 19: 2008 to 2025
+[<1.0 MB]
+
+HIC-6_ACS. Health Insurance Coverage Status and Type of Coverage by State--Persons Under 65: 2008 to 2025
+[<1.0 MB]
+
+HIC-9_ACS. Population Without Health Insurance Coverage by Race and Hispanic Origin: 2008 to 2025
+[<1.0 MB]
+
+Health Insurance Detailed Tables
+
+Table
+
+Health Insurance Current Population Survey: Tables 2018-present
+
+These tables include the CPS ASEC “H” detailed table series, presenting data from 2018 to present.
+
+Table
+
+American Community Survey Tables for Health Insurance Coverage
+
+These tables include the ACS “HI” detailed table series, presenting data from 2013 to 2025.
+
+Information on confidentiality protection, sampling error, nonsampling error, and definitions is available at https://www2.census.gov/programs-surveys/cps/techdocs/cpsmar24.pdf.
+
+The U.S. Census Bureau reviewed these data and associated products for unauthorized disclosure of confidential information and approved the disclosure avoidance practices applied to this release: Data Management System (DMS) number: P-7534374, Disclosure Review Board (DRB) approval number: CBDRB-FY24-0436.
+
+Press Release
+
+Press Release
+
+Income, Poverty and Health Insurance Coverage in the U.S.: 2023
+
+September 10, 2024
+
+The U.S. Census Bureau today announced that real median household income increased by 4.0% between 2022 and 2023.
+
+Related Brief
+
+Publication
+
+State Health Insurance Coverage: 2013, 2019, and 2023
+
+This brief uses the 2013, 2019 and 2023 American Community Survey (ACS) 1-year estimates to examine state differences in health insurance coverage by age.
+
+Related Info
+
+Working Paper
+
+State Health Insurance Coverage of Adults 19 to 64: 2013, 2019, 2023
+
+This paper uses 2013, 2019 and 2023 American Community Survey 1-year estimates to examine state differences in health insurance coverage for working-age adults.
+
+Blog
+
+Health Insurance Coverage Measurement in Two Major Surveys
+
+September 04, 2024
+
+This blog provides an overview of key similarities and differences between CPS ASEC and ACS health insurance coverage measures.
+
+Using Administrative Data to Evaluate Nonresponse Bias
+
+September 10, 2024
+
+In the latest annual income report, the Census Bureau tabulates the national income distribution using survey responses collected as part of the 2024 CPS ASEC.

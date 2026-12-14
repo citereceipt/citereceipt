@@ -1,0 +1,407 @@
+Suicide
+
+If you are in crisis, call or text the 988 Suicide & Crisis Lifeline at 988, available 24 hours a day, 7 days a week. The Lifeline provides confidential support to anyone in suicidal crisis or emotional distress. Support is also available via live chat . Para ayuda en español, llame al 988.
+
+Suicide is a major public health concern. Suicide is among the leading causes of death in the United States. Based on recent mortality data, suicide in some populations is on the rise.
+
+Definitions
+
+Suicide is defined as death caused by self-directed injurious behavior with intent to die as a result of the behavior.
+
+A suicide attempt is a self-directed, potentially injurious behavior with intent to die as a result of the behavior. A suicide attempt might not result in death or injury.
+
+Suicidal ideation refers to thinking about, considering, or planning suicide.
+
+Additional information about suicide can be found on the NIMH health topics page on Suicide Prevention.
+
+Suicide is One of the Leading Causes of Death in the United States
+
+According to the Centers for Disease Control and Prevention (CDC) WISQARS Leading Causes of Death Reports , in 2023:
+
+Suicide was the eleventh leading cause of death overall in the United States, claiming the lives of over 49,300 people.
+
+Suicide was the second leading cause of death among individuals between the ages of 10 and 34 and the fourth leading cause of death among individuals between the ages of 35 and 44.
+
+There were over two times as many suicides (49,316) in the United States as there were homicides (22,830).
+
+Table 1 shows the eleven leading causes of death in the United States, and the number of deaths attributed to each cause. Data are shown for all ages and select age groups where suicide was one of the leading eleven causes of death in 2023. The data are based on death certificate information compiled by the CDC.
+
+Table 1
+
+Download PNG image
+
+Download PDF document
+
+Leading Causes of Death in the United States for Select Age Groups (2023)
+Data Courtesy of CDC
+
+| Age Groups |
+
+Rank | 5-9 | 10-14 | 15-24 | 25-34 | 35-44 | 45-54 | 55-64 | All Ages
+
+1 | Unintentional Injury 684 | Unintentional Injury 914 | Unintentional Injury 14,126 | Unintentional Injury 30,163 | Unintentional Injury 36,159 | Malignant Neoplasms 32,867 | Malignant Neoplasms 101,714 | Heart Disease 680,981
+
+2 | Malignant Neoplasms 387 | Suicide 481 | Suicide 5,936 | Suicide 8,453 | Heart Disease 11,528 | Unintentional Injury 30,559 | Heart Disease 79,726 | Malignant Neoplasms 613,352
+
+3 | Congenital Anomalies 210 | Malignant Neoplasms 463 | Homicide 5,745 | Homicide 5,828 | Malignant Neoplasms 11,291 | Heart Disease 30,430 | Unintentional Injury 33,710 | Unintentional Injury 222,698
+
+4 | Homicide 187 | Homicide 338 | Malignant Neoplasms 1,463 | Malignant Neoplasms 3,503 | Suicide 8,533 | Liver Disease 8,866 | Diabetes Mellitus 15,958 | Cerebrovascular 162,639
+
+5 | Heart Disease 77 | Congenital Anomalies 192 | Heart Disease 835 | Heart Disease 3,474 | Liver Disease 5,013 | Suicide 7,653 | CLRD 15,748 | CLRD 145,357
+
+6 | Influenza & Pneumonia 67 | Heart Disease 96 | Congenital Anomalies 443 | Liver Disease 1,626 | Homicide 4,487 | Diabetes Mellitus 6,653 | Liver Disease 14,764 | Alzheimer's Disease 14,034
+
+7 | Septicemia 52 | Cerebrovascular 66 | Diabetes Mellitus 259 | Diabetes Mellitus 1,110 | Diabetes Mellitus 2,604 | Cerebrovascular 5,364 | Cerebrovascular 13,425 | Diabetes Mellitus 95,190
+
+8 | CLRD 46 | CLRD 58 | CLRD 219 | Cerebrovascular 579 | Cerebrovascular 2,057 | CLRD 2,641 | Suicide 7,816 | Nephritis 55,253
+
+9 | Cerebrovascular 37 | Influenza & Pneumonia 48 | Cerebrovascular 162 | Complicated Pregnancy 522 | Septicemia 987 | Homicide 2,571 | Nephritis 6,196 | Liver Disease 52,222
+
+10 | COVID-19 26 | Diabetes Mellitus 35 | Influenza & Pneumonia 157 | Influenza & Pneumonia 458 | Influenza & Pneumonia 967 | Nephritis 2,442 | Septicemia 5,665 | COVID-19 49,932
+
+11 | Benign Neoplasms 22 | Septicemia 34 | Complicated Pregnancy 145 | Congenital Anomalies 438 | Nephritis 939 | Nephritis 2,320 | Hypertension 4,729 | Suicide 49,316
+
+CLRD: Chronic Lower Respiratory Disease
+
+COVID-19: Coronavirus disease 2019 caused by severe acute respiratory syndrome coronavirus 2
+
+Note: Suicide is not among the eleven leading causes of death among children in the 0-4 year age group nor in adults in the age group 65 years and older (data not shown).
+
+Suicide Rates
+
+Trends over Time
+
+Suicide rates are based on the number of people who have died by suicide per 100,000 population. The use of ‘age-adjusted’ rates allows for comparison of differences in population age distributions and changes in population size over time, including from one year to another year.
+
+Figure 1 shows age-adjusted suicide rates in the United States for each year from 2000 through 2023 for the total population, and for males and females separately.
+
+The total age-adjusted suicide rate in the United States increased 35.2% from 10.4 per 100,000 in 2000 to 14.2 per 100,000 in 2018, before declining to 13.9 per 100,000 in 2019 and declining again to 13.5 per 100,000 in 2020. The total age-adjusted suicide rate in the United States increased to 14.0 per 100,000 in 2021, increased again to 14.2 per 100,000 in 2022, and then decreased to 14.1 per 100,000 in 2023.
+
+In 2023, the suicide rate among males was nearly 4 times higher (22.8 per 100,000) than among females (5.9 per 100,000).
+
+Figure 1
+
+Suicide Rates in the United States (2000-2023)
+
+Year | Total Population | Female | Male
+
+2000 | 10.4 | 4.0 | 17.7
+
+2001 | 10.7 | 4.1 | 18.2
+
+2002 | 11.0 | 4.2 | 18.5
+
+2003 | 10.8 | 4.2 | 18.1
+
+2004 | 11.0 | 4.5 | 18.1
+
+2005 | 10.9 | 4.4 | 18.1
+
+2006 | 11.0 | 4.5 | 18.1
+
+2007 | 11.3 | 4.7 | 18.5
+
+2008 | 11.6 | 4.8 | 19.0
+
+2009 | 11.8 | 4.9 | 19.2
+
+2010 | 12.1 | 5.0 | 19.8
+
+2011 | 12.3 | 5.2 | 20.0
+
+2012 | 12.5 | 5.4 | 20.3
+
+2013 | 12.6 | 5.5 | 20.2
+
+2014 | 13.0 | 5.8 | 20.7
+
+2015 | 13.3 | 6.0 | 21.0
+
+2016 | 13.4 | 6.0 | 21.3
+
+2017 | 14.0 | 6.1 | 22.4
+
+2018 | 14.2 | 6.2 | 22.8
+
+2019 | 13.9 | 6.0 | 22.4
+
+2020 | 13.5 | 5.5 | 21.9
+
+2021 | 14.0 | 5.7 | 22.8
+
+2022 | 14.2 | 5.9 | 22.9
+
+2023 | 14.1 | 5.9 | 22.8
+
+Demographics
+
+Crude suicide rate calculations take population size within subgroups in any given year or timeframe into account. They can be a useful tool for understanding the relative proportion of people affected within different demographic groups.
+
+Figure 2 shows the crude rates of suicide within sex and age categories in 2023.
+
+Among females, the suicide rate was highest for those aged 45-64 (8.6 per 100,000).
+
+Among males, the suicide rate was highest for those aged 75 and older (40.7 per 100,000).
+
+Figure 2
+
+Suicide Rates by Age (2023)
+
+Age Group | Female | Male
+
+10–14 | 2.1 | 2.5
+
+15–24 | 5.5 | 21.2
+
+25–44 | 7.7 | 29.8
+
+45–64 | 8.6 | 29.2
+
+65–74 | 6.2 | 26.5
+
+75+ | 5.1 | 40.7
+
+Figure 3 shows the age-adjusted rates of suicide for race and ethnicity groups in 2023 based on data from the CDC’s WISQARS Fatal Injury Data Visualization Tool .
+
+The rates of suicide were highest for American Indian/Alaskan Native, Non-Hispanic males (35.3 per 100,000), followed by White, Non-Hispanic males (28.0 per 100,000). Among females, the rates of suicide were highest for American Indian/Alaskan Native, Non-Hispanic females (12.4 per 100,000) and White, Non-Hispanic females (7.4 per 100,000).
+
+Figure 3
+
+Suicide Rates by Race and Ethnicity (2023)
+
+Race and Ethnicity | Female | Male
+
+AI/AN | 12.4 | 35.3
+
+Asian/PI | 3.7 | 10.3
+
+Black | 3.5 | 15.1
+
+White | 7.4 | 28.0
+
+Hispanic* | 3.0 | 13.3
+
+*Persons of Hispanic origin may be of any race; all other racial and ethnic groups are non-Hispanic
+AI/AN = American Indian/Alaskan Native, PI = Pacific Islander
+
+Suicide Rates by State
+
+Just as state population numbers and age distributions vary, suicide rates can vary widely from state to state. Based on data from the CDC WISQARS Fatal Injury Data Visualization Tool , Figure 4 shows a map of the United States with each state’s age-adjusted suicide rate in 2023 indicated by color. This age adjustment of suicide rates allows for the comparison of states in a way that the age distribution differences between states do not affect the suicide rate.
+
+Figure 4
+
+Source: CDC - WISQARS (Web-based Injury Statistics Query and Reporting System) Fatal Injury Mapping
+Website: https://wisqars.cdc.gov:8443/cdcMapFramework/mapModuleInterface.jsp Applied Filters: Suicide All Injury Deaths
+States: All States
+Race: All Races
+Ethnicity: All Ethnicities
+Sex: All Sexes
+Year Range: 2018-2023
+Age Range: All Ages
+
+Suicide by Method
+
+Data in Table 2 and Figure 5 are courtesy of the CDC WISQARS Fatal Injury Reports .
+
+Number of Suicide Deaths by Method
+
+Table 2 includes information on the total number of suicides for the most common methods.
+
+In 2023, firearms were the most common method used in suicide deaths in the United States, accounting for over half of all suicide deaths (27,300).
+
+Table 2
+
+Download PNG image
+
+Download PDF document
+
+Suicide by Method (2023)
+Data Courtesy of CDC
+
+Suicide Method | Number of Deaths
+
+Total | 49,316
+
+Firearm | 27,300
+
+Suffocation | 12,023
+
+Poisoning | 5,944
+
+Other | 4,049
+
+Percent of Suicide Deaths by Method
+
+Figure 5 shows the percentages of suicide deaths by method among females and males in 2023. Among females, the most common methods of suicide were firearm (35.0%), poisoning (29.6%), and suffocation (25.9%). Among males, the most common methods of suicide were firearm (60.7%) followed by suffocation (24.0%).
+
+Figure 5
+
+Percentage of Suicide Deaths by Method in the United States (2023)
+
+Sex | Other | Poisoning | Suffocation | Firearm
+
+Female | 9.5 | 29.6 | 25.9 | 35.0
+
+Male | 7.9 | 7.4 | 24.0 | 60.7
+
+Suicide Thoughts and Behaviors Among U.S. Adults
+
+Data in Figure 6, Figure 7, and Figure 8 are based on data from the 2024 National Survey on Drug Use and Health  (NSDUH)^1 by the Substance Abuse and Mental Health Services Administration  (SAMHSA).
+
+Figure 6 shows that 5.5% of adults age 18 and older in the United States had serious thoughts about suicide in 2024.
+
+Among adults across all age groups, the prevalence of serious suicide thoughts was highest among young adults age 18-25 (12.6%).
+
+Among adults age 18 and older, the prevalence of serious suicide thoughts was highest among adults who identify with two or more races (10.7%).
+
+Figure 6
+
+Past Year Prevalence of Suicide Thoughts Among U.S. Adults (2024)
+
+Demographic | Percent
+
+Overall | 5.5
+
+Sex | Female | 5.5
+
+Male | 5.5
+
+Age | 18-25 | 12.6
+
+26-49 | 6.1
+
+50+ | 2.9
+
+Race and Ethnicity | Hispanic or Latino* | 5.4
+
+White | 5.4
+
+Black or African American | 5.5
+
+AI/AN | 7.3
+
+NH/OPI | 2.6
+
+Asian | 4.4
+
+2 or More | 10.7
+
+* Persons of Hispanic origin may be of any race; all other racial and ethnic groups are non-Hispanic.
+NH/OPI = Native Hawaiian / Other Pacific Islander | AI/AN = American Indian / Alaskan Native
+
+Figure 7 shows that in 2024, 0.8% of adults age 18 and older in the United States report they attempted suicide in the past year.
+
+Among adults across all age groups, the prevalence of suicide attempt in the past year was highest among young adults age 18-25 years old (2.0%).
+
+Among adults age 18 and older, the prevalence of suicide attempts in the past year was highest among adults who identify with two or more races (1.9%).
+
+Figure 7
+
+Past Year Prevalence of Suicide Attempts Among U.S. Adults (2024)
+
+Demographic | Percent
+
+Overall | 0.8
+
+Sex | Female | 0.9
+
+Male | 0.8
+
+Age | 18-25 | 2.0
+
+26-49 | 0.8
+
+50+ | 0.6
+
+Race and Ethnicity | Hispanic or Latino* | 1.0
+
+White | 0.8
+
+Black or African American | 1.1
+
+AI/AN | 1.7
+
+NH/OPI | 0.6
+
+Asian | 0.2
+
+2 or More | 1.9
+
+* Persons of Hispanic origin may be of any race; all other racial and ethnic groups are non-Hispanic.
+NH/OPI = Native Hawaiian / Other Pacific Islander | AI/AN = American Indian / Alaskan Native
+
+Figure 8 shows that in 2024, 14.3 million adults age 18 or older reported having serious thoughts of suicide, and 2.2 million adults attempted suicide during the past year.
+
+Figure 8
+
+Past Year Suicide Thoughts and Behaviors Among U.S. Adults (2024)
+
+Category | Number
+
+Thoughts of suicide | 14.3 million
+
+Made suicide plans | 4.6 million
+
+Attempted suicide | 2.2 million
+
+Made plans and attempted suicide | 1.8 million
+
+Made no plans and attempted suicide | 424,000
+
+Data Sources
+
+Centers for Disease Control and Prevention. (2025). Web-based Injury Statistics Query and Reporting System (WISQARS). Atlanta, GA: National Centers for Injury Prevention and Control, Centers for Disease Control and Prevention. Retrieved from https://www.cdc.gov/injury/wisqars/index.html .
+
+Substance Abuse and Mental Health Services Administration. (2025). Key substance use and mental health indicators in the United States: Results from the 2024 National Survey on Drug Use and Health (HHS Publication No. PEP25-07-007, NSDUH Series H-60). Rockville, MD: Center for Behavioral Health Statistics and Quality, Substance Abuse and Mental Health Services Administration. Retrieved from https://www.samhsa.gov/data/report/2024-nsduh-annual-national-report .
+
+Statistical Methods and Measurement Caveats
+
+National Survey on Drug Use and Health (NSDUH)
+
+Population:
+
+NSDUH participants are representative of the civilian, non-institutionalized population age 12 years old or older residing within the United States.
+
+The survey covers residents of households (persons living in houses/townhouses, apartments, condominiums; civilians living in housing on military bases, etc.) and persons in non-institutional group quarters (for example: shelters, rooming/boarding houses, college dormitories, migratory workers' camps, and halfway houses).
+
+The survey does not cover persons who, for the entire year, had no fixed address (for example: persons experiencing homelessness and/or transient persons not in shelters); were on active military duty; or who resided in institutional group quarters (for example: correctional facilities and hospitals). The survey also does not include persons who are unable to complete the survey in either English or Spanish or persons who are not physically or mentally capable of completing the interview.
+
+A self-administered demographics section is included at the beginning of the questionnaire, and it includes questions about sex, Hispanic origin, and race that are used to create estimates for reports and tables.
+
+Interview Response and Completion:
+
+The 2024 NSDUH continued the use of multimode data collection procedures (both in-person and virtual data collection) that were first implemented in the fourth quarter of the 2020 NSDUH. Overall, 39.8% of interviews were completed via the web, and 60.2% were completed in person. For comparison, more than half of interviews in 2021 (54.6%) were completed via the web. In 2024, the weighted response rates for household screening and for interviewing were 21.9% and 51.5%, respectively, for an overall response rate of 11.3% for people age 12 or older.
+
+In 2024, 47.9% of the selected NSDUH sample of people 18 or older did not complete the interview. This rate of non-response is lower than in 2021, but higher than in years 2020 and earlier.
+
+Reasons for non-response to interviewing include the following: refusal to participate (23.6%); respondent unavailable, never at home, or did not respond to the web survey (19.5%); and other reasons such as partially completed but unusable interviews, physically/mentally incapable or language barriers (4.8%).
+
+People with suicide behavior may disproportionately fall into these non-response categories. While NSDUH weighting includes non-response adjustments to reduce bias, these adjustments may not fully account for differential non-response by suicide behavior status. Prior to the 2020 NSDUH, this bias was deemed small and inconsequential due to low rates of item nonresponse and low prevalence estimates for outcomes imputed using the zero-fill method. With the increase in break-offs among adults in 2020 who completed the questionnaire via the web, the potential bias of this approach for handling missing data became of greater concern. Therefore, missing values in the variables associated with multiple outcomes, including for suicide thoughts and behaviors, were statistically imputed beginning in 2021.
+
+Given the use of multimode data collection procedures through the entirety of the collection year and the rate of non-response, comparison of estimates from the 2024 NSDUH with those from prior years must be made with caution.
+
+Please see the 2024 National Survey on Drug Use and Health Methodological Summary and Definitions report for further information on how these data were collected and calculated.
+
+Last Updated: August 2025
+
+If You are in Crisis
+
+If you are in crisis, call or text the 988 Suicide & Crisis Lifeline at 988, available 24 hours a day, 7 days a week. The Lifeline provides confidential support to anyone in suicidal crisis or emotional distress. Support is also available via live chat . Para ayuda en español, llame al 988.
+
+Additional Resources
+
+National Suicide Prevention Lifeline
+
+Veterans Crisis Line
+
+National Action Alliance for Suicide Prevention
+
+National Library of Medicine - Suicide
+
+National Strategy for Suicide Prevention
+
+NIMH Multimedia on Suicide Prevention
+
+NIMH Suicide Prevention
+
+StopBullying.gov

@@ -1,0 +1,385 @@
+                                       NATIONAL HURRICANE CENTER
+                                         TROPICAL CYCLONE REPORT
+
+                                                               HURRICANE HELENE
+                                                                                  (AL092024)
+                                                                       24–27 September 2024
+
+               Andrew B. Hagen, John P. Cangialosi, Marc Chenard 1,
+                                  Laura Alaka, and Sandy Delgado
+                                         National Hurricane Center
+                                                17 February 2026 2
+
+
+
+
+         GOES-16 INFRARED IMAGE OF HELENE AT 0200 UTC 27 SEPTEMBER 2024 PRIOR TO LANDFALL IN FLORIDA.
+                                    IMAGE COURTESY OF NOAA/NESDIS/STAR.
+
+
+             Helene made landfall in the Florida Big Bend region as a category 4 hurricane (on
+      the Saffir-Simpson Hurricane Wind Scale). The storm brought catastrophic inland flooding,
+      extreme winds, deadly storm surge, and numerous tornadoes that devastated portions of
+      the southeastern United States and southern Appalachians. Helene is responsible for at
+      least 250 fatalities in the United States (including at least 175 direct deaths), making it the
+      deadliest hurricane in the contiguous U.S. since Katrina in 2005. Helene also produced
+      tropical storm conditions and minor damage across portions of Mexico and Cuba.
+
+1
+  NOAA/NWS/NCEP Weather Prediction Center, College Park, MD
+2
+  This version updates the fatality count by removing one direct fatality that is no longer classified as associated with
+Helene, and also adds one indirect fatality. These changes are based on new data provided by North Carolina and are
+also reflected in that state’s fatality count. Previous updates: 8 April 2025 to add a direct fatality in North Carolina and
+remove an erroneous rainfall observation in Tennessee (EMBT1), which resulted in a change to the highest rainfall
+amount in Tennessee; 21 March 2025 to update casualty statistics for North Carolina and remove an erroneous rainfall
+observation (BLAN7) in North Carolina. Original report dated 19 March 2025.
+
+                                                                                                                Hurricane Helene         2
+
+
+
+Hurricane Helene
+24–27 SEPTEMBER 2024
+
+
+TABLE OF CONTENTS
+
+SYNOPTIC HISTORY ....................................................................................................... 3
+METEOROLOGICAL STATISTICS .................................................................................. 5
+ Winds and Pressure ....................................................................................................... 5
+ Highest Measured Wind Gusts by State ......................................................................... 8
+ Highest Measured Wind Gusts by State ......................................................................... 9
+ Storm Surge ................................................................................................................... 9
+ Rainfall and Flooding .................................................................................................... 12
+ Highest Rainfall Totals by State ................................................................................... 14
+ Highest Rainfall and Record River Crests by North Carolina County ........................... 15
+ Tornadoes .................................................................................................................... 16
+CASUALTY AND DAMAGE STATISTICS ..................................................................... 17
+ Direct Deaths by State and Type .................................................................................. 17
+ Total Deaths by State ................................................................................................... 18
+FORECAST AND WARNING CRITIQUE ....................................................................... 27
+GENESIS ........................................................................................................................ 27
+TRACK ........................................................................................................................... 28
+INTENSITY ..................................................................................................................... 28
+WIND WATCHES AND WARNINGS ............................................................................. 29
+STORM SURGE WATCHES AND WARNINGS ............................................................ 29
+RAINFALL FORECASTS AND FLOODING OUTLOOKS ............................................. 30
+IMPACT-BASED DECISION SUPPORT SERVICES (IDSS) AND PUBLIC COMMUNICATION
+........................................................................................................................................ 31
+ACKNOWLEDGEMENTS .............................................................................................. 32
+ADDITIONAL NWS RESOURCES ............................................................................... 105
+
+                                                                                       Hurricane Helene       3
+
+
+
+Hurricane Helene
+24–27 SEPTEMBER 2024
+
+
+
+SYNOPTIC HISTORY
+
+         Helene originated from a Central American Gyre (CAG) 3 that developed on 20 September.
+During 20–22 September, the system had a large low-level cyclonic circulation (Fig. 1a) and
+closed cyclonic flow (Fig. 1b) with peak winds occurring over a broad region, well away from the
+center (Fig. 1c). The large gyre was initially centered over Central America, and it brought heavy
+rains to portions of Nicaragua and Honduras as it moved slowly northward. By 1200 UTC 23
+September, the large circulation straddled Central America and the northwestern Caribbean Sea
+as deep convection began to organize near a mid-level vorticity maximum about 130 n mi south
+of Grand Cayman. However, the broad nature of the system meant it initially lacked the well-
+defined low-level center necessary to be a tropical cyclone. The National Hurricane Center (NHC)
+initiated potential tropical cyclone advisories at that time since the system was expected to
+become a tropical cyclone and bring tropical storm conditions to land areas within the next couple
+of days.
+
+        The disturbance moved slowly northwestward over the northwestern Caribbean Sea
+during the next 12 to 24 h while deep convection gradually increased. Satellite and aircraft data
+indicate that a well-defined low-level center formed by 1200 UTC 24 September, marking the
+formation of a tropical storm when the system was located about 175 n mi south of the western
+tip of Cuba. At the time of genesis, Helene was already producing 40-kt winds. The “best track”
+chart of Helene’s path is given in Fig. 2, with the wind and pressure histories shown in Figs. 3 and
+4, respectively. The best track positions and intensities are listed in Table 1 4.
+
+        Later that day, deep convection consolidated near the center and banding increased.
+Consequently, Helene steadily strengthened in conducive environmental conditions of low wind
+shear, high moisture, and very warm sea surface temperatures. Helene became a 55-kt tropical
+storm by 0600 UTC 25 September when the center was located about 50 n mi east of Cozumel,
+Mexico, and became a hurricane 6 h later while located just east of Cancun. Although Helene
+did not make landfall on the Yucatan Peninsula, Helene’s large wind field brought tropical-storm-
+force winds to the far northeastern portions of the Yucatan Peninsula, including the Cancun and
+Cabo Catoche areas, and also brought tropical storm conditions to portions of western Cuba.
+
+
+
+3 A Central American gyre (CAG) is a broad lower-tropospheric cyclonic circulation occurring near Central
+
+America. For more information please refer to Papin, P., L. F. Bosart, R. D. Torn, 2017: A Climatology of
+Central         American         Gyres.         Mon.         Wea.         Rev.,         145,        1983-2000.
+http://journals.ametsoc.org/doi/pdf/10.1175/MWR-D-16-0411.1
+4 A digital record of the complete best track, including wind radii, can be found on line at
+
+ftp://ftp.nhc.noaa.gov/atcf. Data for the current year’s storms are located in the btk directory, while previous
+years’ data are located in the archive directory.
+
+                                                                               Hurricane Helene     4
+
+
+         Helene entered the Gulf of America later that day as a category 1 hurricane and turned
+northward on the western side of a subtropical ridge centered over the western Atlantic. Satellite
+and aircraft data indicate that Helene developed a secondary wind maximum farther from the
+center from late 25 September through early 26 September, which caused the intensity to level
+off. However, the wind field expanded significantly during this time, with tropical-storm-force
+winds extending outward up to 360 n mi from the center in the northeastern quadrant. After the
+outer wind maximum began to contract and Helene developed a better-defined inner core, the
+hurricane rapidly intensified on 26 September over the very warm Gulf waters while accelerating
+north-northeastward between the ridge and a deep-layer cut-off low centered over the Tennessee
+Valley. During this time, the inner core of the hurricane contracted further, but the outer wind field
+remained very large. Although aircraft reconnaissance reported the presence of an eye since
+about 0600 UTC 26 September, Helene lacked a clear eye in geostationary satellite images for
+most of the morning. Later, a relatively clear eye was able to maintain itself on geostationary
+imagery beginning around 1800 UTC that day until landfall 9 h later. Helene intensified into a
+105-kt major hurricane by 1800 UTC 26 September when the eye was located about 150 n mi
+west-southwest of Tampa, Florida. The cyclone continued to rapidly strengthen and reached a
+peak intensity of 120 kt just 6 h later when it was located about 80 n mi south-southwest of the
+coast of the Florida Big Bend region. The category 4 hurricane maintained its intensity until it
+made landfall about 10 n mi southwest of Perry, Florida, around 0310 UTC 27 September, making
+it the strongest landfalling hurricane in the Florida Big Bend region since reliable records began
+around 1900.
+
+        Helene was moving extremely quickly when it made landfall in Florida, with a forward
+motion of 27 kt toward the north-northeast (Fig. 5). The hurricane then turned northward shortly
+after moving inland as it started to interact with the mid- to upper-level low located over the Ohio
+Valley, but its fast forward motion continued while it moved across Georgia. As a result of the
+fast forward motion, Helene’s strong winds, especially in gusts, penetrated far inland. Surface
+and radar data indicate that Helene remained a hurricane as the center moved inland over
+southern Georgia, but the structure of the eye degraded, and Helene is estimated to have
+weakened to a 60-kt tropical storm around 0900 UTC 27 September when the center was located
+about 30 n mi east of Macon, Georgia. The center of the system quickly approached the Georgia-
+South Carolina-North Carolina border region by 1200 UTC that day, when widespread destruction
+from flooding, landslides and strong wind gusts was occurring across the southern Appalachians.
+The fast forward speed of the cyclone as it began to pivot around the cut-off low resulted in a
+widespread area of hurricane-force wind gusts primarily east of the center, especially in areas of
+elevated terrain in the southern Appalachians. Hurricane-force wind gusts spread as far east as
+coastal portions of Georgia and southern South Carolina, and as far northwest as the mountains
+of western North Carolina.
+
+       The storm turned northwestward during the afternoon hours (local time) on 27 September
+as it merged with the cut-off low to its west. This interaction and the loss of deep convection
+caused Helene to become post-tropical by 1800 UTC that day as it moved into southern Kentucky,
+with maximum sustained winds of around 40 kt. During the next day or so, the post-tropical low
+made a slow cyclonic loop and dissipated shortly after 1800 UTC 28 September over north-central
+Tennessee.
+
+                                                                              Hurricane Helene    5
+
+
+
+METEOROLOGICAL STATISTICS
+
+        Observations in Helene (Figs. 3 and 4) include subjective satellite-based Dvorak
+technique intensity estimates from the Tropical Analysis and Forecast Branch (TAFB) and the
+Satellite Analysis Branch (SAB), objective Advanced Dvorak Technique (ADT) estimates and
+Satellite Consensus (SATCON) estimates from the Cooperative Institute for Meteorological
+Satellite Studies/University of Wisconsin-Madison. Observations also include flight-level, stepped
+frequency microwave radiometer (SFMR), and dropwindsonde observations from ten flights of the
+53rd Weather Reconnaissance Squadron of the U.S. Air Force Reserve Command and six flights
+from NOAA’s Aircraft Operations Center (Fig. 6). These flights provided a total of 38 center “fixes”
+during Helene’s lifecycle. In addition, there were two surveillance flights conducted by the NOAA
+G-IV jet. Data and imagery from NOAA polar-orbiting satellites including the Advanced
+Microwave Sounding Unit (AMSU), the NASA Global Precipitation Mission (GPM), the European
+Space Agency’s Advanced Scatterometer (ASCAT), Defense Meteorological Satellite Program
+(DMSP) satellites, and the Time-Resolved Observations of Precipitation structure and storm
+Intensity with a Constellation of Smallsats (TROPICS) satellites, among others, were also useful
+in constructing the best track of Helene. In addition, radar data from the United States, the
+Cayman Islands, Mexico and Cuba provided important information on Helene. Saildrone
+observations, as well as observations from unmanned aircraft system (UAS) flights operated by
+NOAA (not shown in Figs. 3 or 4) were also helpful in analyzing Helene’s wind field.
+
+       Ship reports of winds of tropical storm force associated with Helene are given in Table 2,
+and selected surface observations from land stations and data buoys are given in Table 3. A
+supplemental file containing a larger selection of surface and buoy observations is available for
+download on the NHC website at www.nhc.noaa.gov/data/tcr/supplemental/helene.zip. This file
+also contains rainfall reports from National Weather Service Cooperative (COOP) stations and
+the Community Collaborative Rain, Hail and Snow Network (CoCoRaHs) sites. A map of selected
+peak wind gusts across the eastern United States is shown in Figure 7.
+
+
+
+
+Winds and Pressure
+        Helene rapidly intensified as it accelerated north-northeastward over the Gulf of America
+on 26 September, reaching an estimated peak intensity of 120 kt at 0000 UTC 27 September.
+The estimated peak intensity is based on a peak 700-mb flight-level wind of 134 kt measured by
+the Air Force Reserve Hurricane Hunters at 2346 UTC 26 September and a peak 750-mb flight-
+level wind of 139 kt measured by the NOAA Hurricane Hunters at 0035 UTC 27 September. Both
+observations correspond to approximately 120-kt winds at the surface using standard reduction
+factors. A sustained wind of 69 kt with a gust of 93 kt was measured by NOAA buoy 42036 in the
+northeastern Gulf of America when it was in the western eyewall of Helene at 2254 UTC
+26 September. The buoy reported a minimum pressure of 949 mb at 2310 UTC. Around the time
+of peak intensity over the northeastern Gulf, satellite-based Synthetic Aperture Radar data
+captured the extent of Helene’s inner-core wind field (Fig. 8).
+
+
+                                                                                      Hurricane Helene       17
+
+
+EF-1 tornado in Sumter County, South Carolina, that occurred around 0932 UTC 27 September
+had a path width of about 1,000 yards. In North Carolina, one EF-3 tornado occurred around
+1730 UTC 27 September in Nash County.
+
+       After Helene became post-tropical, an EF-1 tornado occurred in Rockingham County,
+North Carolina and an EF-2 tornado occurred in Pittsylvania County, Virginia.
+
+
+
+
+CASUALTY AND DAMAGE STATISTICS
+
+         Reports from official state government sources as well as media reports indicate that
+Helene is responsible for at least 175 direct 13 deaths in the United States. Storm surge caused
+14 of those fatalities - all in Florida. Helene’s winds are responsible for 65 of the direct deaths -
+the most direct wind deaths from any tropical cyclone in the continental United States going back
+to at least 1963 14, according to data from Rappaport (2014) that covered the 1963–2012 period,
+and reports on U.S. hurricanes since that time available at NHC. Of the 65 direct wind fatalities,
+61 were caused by falling trees during the storm. A breakdown of direct wind fatalities by state
+are as follows: Georgia (26), South Carolina (24), North Carolina (8), Florida (4), Virginia (2) and
+Indiana (1). Freshwater flooding, which includes landslides and debris flows, was responsible for
+at least 94 of the direct deaths: 77 in North Carolina, 15 in Tennessee and 2 in South Carolina.
+There were also 2 deaths caused by a tornado in Georgia that was associated with Helene,
+mentioned above. As of this writing there are at least 5 individuals listed as missing from western
+North Carolina and eastern Tennessee. A breakdown of direct deaths sorted by type and state
+is listed in the table below.
+
+
+                              Direct Deaths by State and Type
+
+                                          Storm          Freshwater
+ State                    Wind            Surge           Flooding           Tornado             TOTAL
+
+ Florida                     4              14                                                      18
+
+ Georgia                    26                                                   2                  28
+
+ South Carolina             24                                 2                                    26
+
+ North Carolina              8                                77                                    85
+
+
+
+13 Deaths occurring as a direct result of the forces of the tropical cyclone are referred to as “direct” deaths.
+
+These would include those persons who drowned in storm surge, rough seas, rip currents, and freshwater
+floods. Direct deaths also include casualties resulting from lightning and wind-related events (e.g.,
+collapsing structures). Deaths occurring from such factors as heart attacks, house fires, electrocutions from
+downed powerlines, vehicle accidents on wet roads, etc., are considered “indirect” deaths.
+14 Rappaport, E. N. 2014: Fatalities in the United States from Atlantic Tropical Cyclones. Bull. Amer. Meteor.
+
+Soc., 95, 341-346.
+
+                                                                             Hurricane Helene   18
+
+
+
+
+                          Direct Deaths by State and Type
+
+                                      Storm          Freshwater
+ State                 Wind           Surge           Flooding      Tornado          TOTAL
+
+ Tennessee                                              15                              15
+
+ Virginia                2                                                               2
+
+ Indiana                 1                                                               1
+
+ TOTAL                   65            14               94               2             175
+
+         At least 72 indirect fatalities are linked to Helene: 23 in South Carolina, 22 in North
+Carolina, 16 in Florida, 9 in Georgia, 1 in Tennessee and 1 in Virginia. Many of the indirect
+fatalities were from medical issues, heart attacks, car accidents and incidents during post-storm
+cleanup. In addition to the 175 direct and 72 indirect fatalities, 3 people died of unknown causes
+related to Helene, which brings the total number of Helene-related fatalities in the United States
+to 250. Figure 23 shows a map depicting the locations of all known fatalities associated with
+Helene. A breakdown of direct fatalities by type is depicted in Figure 24. This figure shows that
+all the direct deaths occurred to the right of the path of Helene’s center. The freshwater flooding
+fatalities were clustered in western North Carolina, eastern Tennessee and northwestern South
+Carolina. The wind fatalities were more spread out, with the largest number occurring in Georgia
+and South Carolina within 150 n mi to the right of the path of Helene’s center. A breakdown of
+the total deaths by state is shown in the table below.
+
+
+                                    Total Deaths by State
+
+ State                Direct Deaths      Indirect Deaths          Unknown            TOTAL
+
+ Florida                      18                16                                     34
+
+ Georgia                      28                 9                                     37
+
+ South Carolina               26                23                   1                 50
+
+ North Carolina               85                22                                     107
+
+ Tennessee                    15                 1                   2                 18
+
+ Virginia                      2                 1                                      3
+
+ Indiana                       1                                                        1
+
+ Total                        175               72                   3                 250
+
+                                                                               Hurricane Helene     19
+
+
+       Across the Southeast U.S., Helene caused at least 117 injuries, and at least 2700 people
+were rescued from high water. About half of the rescues occurred due to storm surge along the
+west coast of Florida, and more than 1000 were due to freshwater flooding in western North
+Carolina.
+
+        According to the NOAA National Centers for Environmental Information (NCEI) 15, Helene
+caused an estimated $78.7 billion in damage in the United States. This makes Helene the 7th
+costliest U.S. hurricane (adjusted to 2024 values) 16 behind Katrina, Harvey, Ian, Maria, Sandy,
+and Ida. Most of this damage occurred in Florida, Georgia, South Carolina, North Carolina,
+eastern Tennessee and southwestern Virginia.
+
+       An estimated 7.4 million customers 17 (about 16.2 million people) lost power in the United
+States due to Helene between 26–28 September. The maximum outage count at any given
+moment in time was about 4.79 million customers (Fig. 25). Florida experienced the largest loss
+of power with ~1.69 million customers losing power. South Carolina, Georgia and North Carolina
+experienced an estimated 1.59 million, 1.28 million and 1.18 million outages, respectively.
+
+        More detailed information about the impacts and damage for each region affected by
+Helene are given below.        Maps showing U.S. counties by state can be found at:
+https://www.census.gov/geographies/reference-maps/2000/geo/state-county-outline-2000.html
+
+
+
+Florida
+
+       Helene produced significant storm surge damage along Florida’s Gulf Coast from Taylor
+County southward to Collier County. Near where the landfall occurred, Helene’s peak storm
+surge, estimated at 12–16 ft AGL, destroyed about 80 percent of the buildings in Keaton Beach
+and Steinhatchee (Fig. 26). In Horseshoe Beach, storm surge destroyed roughly 70 percent of
+the town. Notably, high evacuation rates in those areas resulted in no reported storm surge
+deaths. In coastal Levy County, the towns of Cedar Key and Yankeetown were devastated by
+record-breaking storm surge. Media reports 18 indicate that about 25 percent of the homes in
+Cedar Key were destroyed, along with numerous businesses. In Yankeetown, 20 people were
+rescued from their rooftops. In Citrus County, storm surge inundated at least 300 homes in Crystal
+River and Homosassa Springs with water up to 5 ft deep inside homes, and crews rescued 85
+people and pets from the floodwaters.
+
+        In Hernando County, at least 500 homes suffered major damage, mostly from storm surge
+flooding along the barrier islands and immediate coast, and 18 people were rescued from the
+floodwaters. In Pasco County, first responders had to make 200 high water rescues from coastal
+areas due to storm surge, and at least 9,900 structures suffered damage, the majority of which
+were due to storm surge flooding in coastal parts of the county. In Pinellas County, 12 people
+drowned in the surge. Media reports indicate that 9 of these 12 victims were located on the barrier
+
+15 https://www.ncei.noaa.gov/access/billions/events
+16 https://www.ncei.noaa.gov/access/billions/dcmi.pdf
+17 Estimate is based on PowerOutage.US storm summary. https://poweroutage.us/about/majorevents
+18    https://www.palmbeachpost.com/story/news/2024/09/29/reality-of-hurricanes-devastation-setting-in-
+along-with-relief/75430622007/
+

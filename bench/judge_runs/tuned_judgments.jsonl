@@ -1,0 +1,237 @@
+{"id": "b001", "verdict": "supported", "reason": "ok"}
+{"id": "b002", "verdict": "supported", "reason": "899 rounds to about 900"}
+{"id": "b003", "verdict": "mismatch", "reason": "10,791 kWh is annual, not monthly"}
+{"id": "b004", "verdict": "mismatch", "reason": "14,774 is Louisiana; Hawaii is 6,178"}
+{"id": "b005", "verdict": "mismatch", "reason": "14,407 is the 2020 figure; 2022 is 14,774"}
+{"id": "b007", "verdict": "supported", "reason": "RECS 2020 Hawaii 7,976 kWh"}
+{"id": "b009", "verdict": "mismatch", "reason": "unit is kWh not MWh"}
+{"id": "b010", "verdict": "supported", "reason": "4,178 billion kWh is about 4.2 trillion"}
+{"id": "b011", "verdict": "supported", "reason": "table"}
+{"id": "b012", "verdict": "supported", "reason": "table"}
+{"id": "b013", "verdict": "supported", "reason": "table"}
+{"id": "b014", "verdict": "mismatch", "reason": "73.62 billion kWh not million"}
+{"id": "b017", "verdict": "supported", "reason": "ok"}
+{"id": "b018", "verdict": "mismatch", "reason": "barrels not gallons"}
+{"id": "b019", "verdict": "supported", "reason": "7.52 billion rounds to 7.5"}
+{"id": "b020", "verdict": "mismatch", "reason": "7.52 billion barrels is the annual total, not per month"}
+{"id": "b022", "verdict": "supported", "reason": "1.53 billion metric tons"}
+{"id": "b023", "verdict": "mismatch", "reason": "1.53 billion is metric tons; short tons is 1.69 billion"}
+{"id": "b024", "verdict": "supported", "reason": "0.81 lb per kWh"}
+{"id": "b025", "verdict": "mismatch", "reason": "2.31 lb/kWh is coal; natural gas is 0.96"}
+{"id": "b026", "verdict": "supported", "reason": "coal 781 million short tons"}
+{"id": "b028", "verdict": "mismatch", "reason": "0.81 is pounds not kilograms"}
+{"id": "b029", "verdict": "supported", "reason": "ok"}
+{"id": "b030", "verdict": "mismatch", "reason": "73% is share of residential meters that are AMI; residential is 88% of installations"}
+{"id": "b031", "verdict": "mismatch", "reason": "119 million not 119,000"}
+{"id": "b032", "verdict": "supported", "reason": "ok"}
+{"id": "b034", "verdict": "supported", "reason": "ok"}
+{"id": "b035", "verdict": "mismatch", "reason": "49% was 1978; 2025 is 38%"}
+{"id": "b036", "verdict": "supported", "reason": "ok"}
+{"id": "b037", "verdict": "mismatch", "reason": "9.2 quads is production; consumption was 8.8"}
+{"id": "b038", "verdict": "mismatch", "reason": "22.8 quads is the 2005 consumption peak; production peaked at 24.1"}
+{"id": "b039", "verdict": "supported", "reason": "ok"}
+{"id": "b040", "verdict": "supported", "reason": "ok"}
+{"id": "b043", "verdict": "supported", "reason": "ok"}
+{"id": "b044", "verdict": "mismatch", "reason": "12% is the 1990 share; 2025 is 24%"}
+{"id": "b045", "verdict": "supported", "reason": "ok"}
+{"id": "b046", "verdict": "supported", "reason": "ok"}
+{"id": "b047", "verdict": "mismatch", "reason": "4.43 trillion kWh not billion"}
+{"id": "b048", "verdict": "unsupported", "reason": "7% is solar's share; no petroleum share given"}
+{"id": "b049", "verdict": "mismatch", "reason": "hydropower was about 23% not 25%"}
+{"id": "b051", "verdict": "supported", "reason": "ok"}
+{"id": "b052", "verdict": "mismatch", "reason": "374.05 is million gallons per day, not barrels"}
+{"id": "b053", "verdict": "mismatch", "reason": "46% is share of petroleum by volume; transportation energy share is 56%"}
+{"id": "b054", "verdict": "supported", "reason": "ok"}
+{"id": "b056", "verdict": "supported", "reason": "ok"}
+{"id": "b058", "verdict": "supported", "reason": "ok"}
+{"id": "b059", "verdict": "supported", "reason": "17.9 percent is nearly 18"}
+{"id": "b060", "verdict": "mismatch", "reason": "335.7 billion is not adjusted; adjusted is 347.3"}
+{"id": "b061", "verdict": "supported", "reason": "ok"}
+{"id": "b062", "verdict": "mismatch", "reason": "total retail grew 5.6 percent; 10.4 is e-commerce"}
+{"id": "b063", "verdict": "mismatch", "reason": "Q3 2026 adjusted share is 17.9; 17.1 is Q3 2025"}
+{"id": "b064", "verdict": "mismatch", "reason": "1,941.9 billion not million"}
+{"id": "b065", "verdict": "supported", "reason": "ok"}
+{"id": "b066", "verdict": "mismatch", "reason": "increase was 1.6 percent"}
+{"id": "b068", "verdict": "mismatch", "reason": "10.4 is a percent, not dollars"}
+{"id": "b069", "verdict": "supported", "reason": "ok"}
+{"id": "b070", "verdict": "supported", "reason": "ok"}
+{"id": "b071", "verdict": "supported", "reason": "ok"}
+{"id": "b072", "verdict": "mismatch", "reason": "1,398,000 is September; October is 1,295,000"}
+{"id": "b073", "verdict": "supported", "reason": "ok"}
+{"id": "b074", "verdict": "supported", "reason": "table shows -10.4% for total completions"}
+{"id": "b078", "verdict": "supported", "reason": "ok"}
+{"id": "b079", "verdict": "supported", "reason": "ok"}
+{"id": "b080", "verdict": "mismatch", "reason": "77,540 is the 2022 figure"}
+{"id": "b081", "verdict": "mismatch", "reason": "3.0 percent is men; women rose 1.5"}
+{"id": "b082", "verdict": "supported", "reason": "ok"}
+{"id": "b083", "verdict": "mismatch", "reason": "workers rose 2.2 million, or 1.3 percent"}
+{"id": "b084", "verdict": "supported", "reason": "ok"}
+{"id": "b086", "verdict": "supported", "reason": "ok"}
+{"id": "b088", "verdict": "supported", "reason": "ok"}
+{"id": "b089", "verdict": "mismatch", "reason": "SPM rate was 12.9 percent; 11.1 is official"}
+{"id": "b090", "verdict": "mismatch", "reason": "fell 0.4 percentage points, not percent"}
+{"id": "b091", "verdict": "supported", "reason": "ok"}
+{"id": "b092", "verdict": "mismatch", "reason": "36.8 million people, not percent"}
+{"id": "b093", "verdict": "supported", "reason": "ok"}
+{"id": "b094", "verdict": "supported", "reason": "36.8 million is nearly 37 million"}
+{"id": "b095", "verdict": "supported", "reason": "ok"}
+{"id": "b098", "verdict": "supported", "reason": "ok"}
+{"id": "b099", "verdict": "supported", "reason": "ok"}
+{"id": "b100", "verdict": "supported", "reason": "ok"}
+{"id": "b101", "verdict": "mismatch", "reason": "decline was 0.7 percentage points, not percent"}
+{"id": "b102", "verdict": "mismatch", "reason": "direct purchase was 10.2; 2.6 is TRICARE"}
+{"id": "b103", "verdict": "mismatch", "reason": "rate rose to 5.8 percent, not 6.8"}
+{"id": "b105", "verdict": "unsupported", "reason": "10.8% adult uninsured rate not in passages"}
+{"id": "b106", "verdict": "mismatch", "reason": "92.0 is percent; 305.2 million people"}
+{"id": "b107", "verdict": "supported", "reason": "ok"}
+{"id": "b108", "verdict": "mismatch", "reason": "2.2 percent was Q2; Q3 was 4.3"}
+{"id": "b110", "verdict": "supported", "reason": "ok"}
+{"id": "b111", "verdict": "mismatch", "reason": "4.3 is a percent annual rate, not dollars"}
+{"id": "b112", "verdict": "supported", "reason": "ok"}
+{"id": "b113", "verdict": "mismatch", "reason": "PCE rose 63.8 billion; 200.5 is DPI"}
+{"id": "b114", "verdict": "mismatch", "reason": "0.7 percent is a monthly rate, not annual"}
+{"id": "b115", "verdict": "mismatch", "reason": "saving was 1.00 trillion not billion"}
+{"id": "b116", "verdict": "supported", "reason": "ok"}
+{"id": "b118", "verdict": "mismatch", "reason": "1.00 is trillion dollars; saving rate is 4.1 percent"}
+{"id": "b119", "verdict": "supported", "reason": "ok"}
+{"id": "b120", "verdict": "supported", "reason": "ok"}
+{"id": "b121", "verdict": "mismatch", "reason": "23% and 180,000 is production excluding US; consumption rose 27%"}
+{"id": "b122", "verdict": "mismatch", "reason": "68,100 is 2022; 2023 is 46,000"}
+{"id": "b123", "verdict": "mismatch", "reason": "46,000 is per ton, not per kilogram"}
+{"id": "b124", "verdict": "supported", "reason": "ok"}
+{"id": "b125", "verdict": "supported", "reason": "ok"}
+{"id": "b126", "verdict": "mismatch", "reason": "passage says 1.6 billion, not 1.8"}
+{"id": "b127", "verdict": "unsupported", "reason": "US production is withheld; no 5,000 figure"}
+{"id": "b128", "verdict": "supported", "reason": "Chile reserves 9,300,000"}
+{"id": "b129", "verdict": "mismatch", "reason": "November price was about $23,000, not $2,300"}
+{"id": "b130", "verdict": "supported", "reason": "ok"}
+{"id": "b131", "verdict": "supported", "reason": "ok"}
+{"id": "b132", "verdict": "mismatch", "reason": "$11.2 billion was 2022; 2023 was $9.9 billion"}
+{"id": "b133", "verdict": "supported", "reason": "ok"}
+{"id": "b134", "verdict": "supported", "reason": "ok"}
+{"id": "b135", "verdict": "supported", "reason": "5,000 thousand tons is 5 million"}
+{"id": "b136", "verdict": "mismatch", "reason": "12,000 thousand is China refinery production; mine production was 1,700"}
+{"id": "b137", "verdict": "mismatch", "reason": "passage says 33 percent, not 38"}
+{"id": "b138", "verdict": "mismatch", "reason": "390 is cents per pound, i.e. $3.90"}
+{"id": "b139", "verdict": "mismatch", "reason": "2.1 billion tons, not million"}
+{"id": "b141", "verdict": "mismatch", "reason": "1.1 million tons not ounces"}
+{"id": "b142", "verdict": "supported", "reason": "ok"}
+{"id": "b143", "verdict": "supported", "reason": "ok"}
+{"id":"b144","verdict":"supported","reason":"Passage states an estimated 50% of US cobalt consumed went to superalloys, mainly aircraft gas turbine engines."}
+{"id":"b145","verdict":"mismatch","reason":"144,000 is the 2022 figure; 2023 Congo production is 170,000."}
+{"id":"b146","verdict":"supported","reason":"Indonesia mine production rose from 9,600 (2022) to 17,000 (2023)."}
+{"id":"b147","verdict":"mismatch","reason":"Value was $270 million, not billion."}
+{"id":"b148","verdict":"supported","reason":"2022 US spot cathode price is 30.78 dollars per pound, i.e. nearly $31."}
+{"id":"b149","verdict":"mismatch","reason":"World resources are about 25 million tons; 35% is an import-source share, not 35 million tons."}
+{"id":"b150","verdict":"mismatch","reason":"2023 imports for consumption were 9,600; 5,300 is exports."}
+{"id":"b151","verdict":"unsupported","reason":"No passage mentions Gecamines or its production."}
+{"id":"b152","verdict":"mismatch","reason":"Price 30.78 is dollars per pound, not per kilogram."}
+{"id":"b153","verdict":"supported","reason":"Passage says identified world terrestrial cobalt resources are about 25 million tons."}
+{"id":"b154","verdict":"supported","reason":"Passage states NHE grew 7.2% to $5.3 trillion in 2024."}
+{"id":"b155","verdict":"supported","reason":"$15,474 per person rounds to about $15,500."}
+{"id":"b156","verdict":"mismatch","reason":"7.8% is Medicare growth; Medicaid grew 6.6%."}
+{"id":"b157","verdict":"mismatch","reason":"Hospital spending grew 8.9% in 2024; 10.6% was 2023."}
+{"id":"b158","verdict":"mismatch","reason":"GDP share was 18.0% in 2024; 20.6% is the 2034 projection."}
+{"id":"b159","verdict":"supported","reason":"Medicare spending was $1,118.0 billion in 2024, above $1.1 trillion."}
+{"id":"b160","verdict":"mismatch","reason":"Spending was $467.0 billion, not million."}
+{"id":"b161","verdict":"mismatch","reason":"Out-of-pocket spending was $556.6 billion, not $586.6 billion."}
+{"id":"b162","verdict":"supported","reason":"2020 per capita spending ranged from $7,522 in Utah (low end) to $14,007 in New York."}
+{"id":"b163","verdict":"mismatch","reason":"7.7% is projected annual growth for 2025-34; 2024 growth was 7.8%."}
+{"id":"b164","verdict":"supported","reason":"California 2020 personal health care spending was $410.9 billion, 12.2% of US total."}
+{"id":"b165","verdict":"mismatch","reason":"Growth was 8.8 percent, not $8.8 billion."}
+{"id":"b167","verdict":"supported","reason":"Medicare per beneficiary highest in Florida at $13,652 in 2020."}
+{"id":"b168","verdict":"supported","reason":"About 49.6 million public school students in fall 2022."}
+{"id":"b169","verdict":"supported","reason":"Current expenditures per student were $15,591 in 2021-22, roughly $15,600."}
+{"id":"b170","verdict":"supported","reason":"14.4 million Hispanic public school students in fall 2022."}
+{"id":"b171","verdict":"mismatch","reason":"Fall 2022 enrollment was 19.0 million; 21.1 million was fall 2012."}
+{"id":"b172","verdict":"supported","reason":"1,965,000 bachelor's degrees conferred in 2022-23."}
+{"id":"b173","verdict":"mismatch","reason":"Total current expenditures were $768 billion, not million."}
+{"id":"b174","verdict":"mismatch","reason":"53 percent (10.1 million) were enrolled, not 53 million."}
+{"id":"b176","verdict":"mismatch","reason":"84% of public school teachers stayed; 82% is the private school figure."}
+{"id":"b177","verdict":"supported","reason":"1,965,000 bachelor's degrees in 2022-23 is nearly 2 million."}
+{"id":"b179","verdict":"supported","reason":"3.2 million FTE public school teachers in fall 2022."}
+{"id":"b181","verdict":"supported","reason":"Private nonprofit 4-year tuition and fees were $40,700 in 2022-23."}
+{"id":"b182","verdict":"mismatch","reason":"$10,400 is the 2012-13 figure; 2022-23 public 4-year was $9,800."}
+{"id":"b183","verdict":"supported","reason":"Private for-profit 4-year tuition and fees were $18,200 in 2022-23."}
+{"id":"b184","verdict":"supported","reason":"Public institutions' on-campus total cost of attendance was $27,100 in 2022-23."}
+{"id":"b186","verdict":"supported","reason":"$40,700 is nearly $41,000."}
+{"id":"b187","verdict":"unsupported","reason":"No public 2-year tuition figure appears in the passage."}
+{"id":"b189","verdict":"supported","reason":"Undergraduate enrollment was 15.4 million in fall 2021."}
+{"id":"b190","verdict":"mismatch","reason":"15.9 million was fall 2020; fall 2021 was 15.4 million."}
+{"id":"b191","verdict":"mismatch","reason":"Female enrollment fell 13%; 17% is male."}
+{"id":"b192","verdict":"supported","reason":"Two or more races rose 126 percent from 293,700 to 663,100."}
+{"id":"b193","verdict":"supported","reason":"433,500 nonresident postbaccalaureate students, up 40 percent from 2010."}
+{"id":"b194","verdict":"mismatch","reason":"Hispanic enrollment grew 81 percent; 36 percent is Asian."}
+{"id":"b196","verdict":"mismatch","reason":"Enrollment fell 3 percent (15.9 to 15.4 million, about 0.5 million), not 3 million."}
+{"id":"b197","verdict":"supported","reason":"251,000 public charter school teachers in 2020-21."}
+{"id":"b198","verdict":"mismatch","reason":"509,000 is the 2017-18 count; 2020-21 private teachers were 466,000."}
+{"id":"b199","verdict":"supported","reason":"Average base salary was $61,600 in 2020-21."}
+{"id":"b200","verdict":"supported","reason":"Private school pupil/teacher ratio was 12.5 in 2021."}
+{"id":"b201","verdict":"mismatch","reason":"Charter teachers were 22 percent higher; 5 percent is traditional public."}
+{"id":"b202","verdict":"supported","reason":"466,000 private school teachers is about 470,000."}
+{"id":"b205","verdict":"supported","reason":"ERS forecasts all-food prices up 2.9 percent in 2026."}
+{"id":"b206","verdict":"mismatch","reason":"2026 food-at-home forecast is 2.4 percent; 1.9 percent is for 2027."}
+{"id":"b207","verdict":"mismatch","reason":"Beef and veal forecast is 9.0 percent; 6.5 percent is for vegetables and sugar/sweets."}
+{"id":"b208","verdict":"mismatch","reason":"Egg prices rose 8.5 percent in 2024; 2025 was 21.9 percent."}
+{"id":"b209","verdict":"supported","reason":"Retail egg prices increased 32.2 percent in 2022."}
+{"id":"b210","verdict":"mismatch","reason":"The 81.9% decrease forecast is for farm-level egg prices, not retail."}
+{"id":"b211","verdict":"supported","reason":"Pork prices forecast to increase 0.9 percent in 2026."}
+{"id":"b212","verdict":"mismatch","reason":"Food-away-from-home forecast is 3.6 percent, not 3.9."}
+{"id":"b213","verdict":"mismatch","reason":"2026 food-away-from-home forecast is 3.6 percent; 3.5 is the historical average."}
+{"id":"b214","verdict":"supported","reason":"Farm-level wheat forecast to increase 19.3 percent in 2026, about 19%."}
+{"id":"b216","verdict":"unsupported","reason":"No fish and seafood forecast given; 2.4 percent is the food-at-home forecast."}
+{"id":"b217","verdict":"supported","reason":"Food-at-home prices averaged 2.6 percent per year increase 2006-2025."}
+{"id":"b218","verdict":"supported","reason":"Beef and veal forecast to increase 9.0 percent in 2026."}
+{"id":"b219","verdict":"supported","reason":"Roughly $1.537 trillion, 5.5-percent share of GDP in 2023."}
+{"id":"b220","verdict":"supported","reason":"$1.537 trillion is roughly $1.5 trillion."}
+{"id":"b221","verdict":"mismatch","reason":"Farm output was about 0.8 percent of GDP; 5.5 percent is the broader agriculture, food and related industries share."}
+{"id":"b222","verdict":"mismatch","reason":"Food share was 12.9 percent in 2024; 13.3 percent was 2004."}
+{"id":"b223","verdict":"supported","reason":"Total household spending averaged $78,500 in 2024."}
+{"id":"b224","verdict":"mismatch","reason":"Farm output was $222.3 billion, not million."}
+{"id":"b227","verdict":"supported","reason":"1.88 million farms in 2024, down 8 percent from 2.04 million in 2017."}
+{"id":"b228","verdict":"mismatch","reason":"2.04 million was 2017; 2024 had 1.88 million farms."}
+{"id":"b229","verdict":"mismatch","reason":"Average farm size was 466 acres, not hectares."}
+{"id":"b230","verdict":"supported","reason":"Inflation-adjusted NFI expected to fall 14.8 percent to $143.6 billion in 2026."}
+{"id":"b231","verdict":"supported","reason":"Animal and animal product receipts totaled $303.6 billion in 2025."}
+{"id":"b232","verdict":"supported","reason":"Poultry and egg receipts were $81.7 billion in 2025."}
+{"id":"b233","verdict":"supported","reason":"$103,495 median farm household income rounds to about $103,500."}
+{"id":"b235","verdict":"supported","reason":"54.9 million acres were irrigated in 2022."}
+{"id":"b238","verdict":"supported","reason":"Small family farms were 86 percent of US farms in 2025."}
+{"id":"b239","verdict":"mismatch","reason":"Figure is 54.9 million acres, not hectares."}
+{"id":"b240","verdict":"supported","reason":"Total food spending reached $2.51 trillion in 2025."}
+{"id":"b241","verdict":"supported","reason":"9.7 percent of disposable income is almost 10%."}
+{"id":"b242","verdict":"mismatch","reason":"Food-away-from-home was $1.41 trillion; $1.10 trillion is food at home."}
+{"id":"b243","verdict":"mismatch","reason":"10.4 percent was 1997; 2025 share was 9.7 percent."}
+{"id":"b244","verdict":"supported","reason":"Beef and veal prices rose 11.6 percent in 2025."}
+{"id":"b245","verdict":"supported","reason":"Food services took 35.5 cents of the 2025 food dollar."}
+{"id":"b247","verdict":"supported","reason":"US calorie availability averaged 3,902 per person per day in 2025."}
+{"id":"b250","verdict":"supported","reason":"Highest quintile spent $16,989 in 2024, about $17,000."}
+{"id":"b251","verdict":"supported","reason":"124,990 expected lung and bronchus cancer deaths in 2026."}
+{"id":"b252","verdict":"mismatch","reason":"Colorectal deaths are 55,230; 52,740 is pancreatic."}
+{"id":"b253","verdict":"supported","reason":"626,140 expected cancer deaths in 2026, about 626,000."}
+{"id":"b255","verdict":"supported","reason":"Lung and bronchus estimated 229,410 new cases in 2026."}
+{"id":"b256","verdict":"supported","reason":"Prostate is the leading diagnosis with 333,830 expected cases."}
+{"id":"b257","verdict":"mismatch","reason":"Roughly 2.1 million diagnoses expected, not 21 million."}
+{"id":"b259","verdict":"supported","reason":"Death rate 143.2 per 100,000 age-adjusted, 2020-2024 deaths."}
+{"id":"b260","verdict":"supported","reason":"18,640,213 people living with cancer in 2023, about 18.6 million."}
+{"id":"b261","verdict":"supported","reason":"New case rate was 450.7 per 100,000 age-adjusted."}
+{"id":"b262","verdict":"mismatch","reason":"39.2 is a lifetime risk percent, not per 100,000."}
+{"id":"b263","verdict":"supported","reason":"2,114,850 new cases estimated in 2026, more than 2.1 million."}
+{"id":"b267","verdict":"supported","reason":"Approximately 13.0 percent lifetime risk for women."}
+{"id":"b268","verdict":"supported","reason":"4,238,585 women living with breast cancer in 2023, roughly 4.2 million."}
+{"id":"b269","verdict":"mismatch","reason":"Death rates fell 1.2% per year; 0.7% is the rise in new cases over 2014-2023."}
+{"id":"b270","verdict":"supported","reason":"New case rate 132.5 per 100,000 women per year."}
+{"id":"b272","verdict":"mismatch","reason":"18.9 is a rate per 100,000 women, not a percentage."}
+{"id":"b273","verdict":"unsupported","reason":"No mammogram screening figure appears in the passages."}
+{"id":"b274","verdict":"supported","reason":"Death rate was 18.9 per 100,000 women per year."}
+{"id":"b275","verdict":"supported","reason":"Lung death rates falling 4.1% per year over 2015-2024."}
+{"id":"b276","verdict":"mismatch","reason":"New case rates fell 1.9% per year over 2014-2023; 4.1% is for deaths."}
+{"id":"b277","verdict":"supported","reason":"661,853 living with lung cancer in 2023, roughly 662,000."}
+{"id":"b278","verdict":"mismatch","reason":"Lung cancer is 20.0% of cancer deaths, not 2.0%."}
+{"id":"b279","verdict":"mismatch","reason":"Rate is 47.2 per 100,000, not per 1,000."}
+{"id":"b280","verdict":"supported","reason":"23.7% of lung and bronchus cancers diagnosed at the local stage."}
+{"id":"b282","verdict":"supported","reason":"Approximately 13.2 percent lifetime risk for men."}
+{"id":"b283","verdict":"supported","reason":"3,700,086 men living with prostate cancer in 2023, roughly 3.7 million."}
+{"id":"b284","verdict":"supported","reason":"New prostate case rates rising 2.7% per year over 2014-2023."}
+{"id":"b285","verdict":"supported","reason":"Prostate cancer represents 15.8% of all new cancer cases."}
+{"id":"b288","verdict":"unsupported","reason":"Passages show no median age at diagnosis for prostate cancer."}

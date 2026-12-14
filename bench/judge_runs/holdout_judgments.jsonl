@@ -1,0 +1,152 @@
+{"id": "h001", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h002", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h003", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h004", "verdict": "mismatch", "reason": "Uranus column, Neptune is 59,800"}
+{"id": "h005", "verdict": "mismatch", "reason": "1432 million km, not 1.43 million"}
+{"id": "h006", "verdict": "mismatch", "reason": "9.9 is hours not days"}
+{"id": "h007", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h008", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h009", "verdict": "mismatch", "reason": "ppm not ppb"}
+{"id": "h010", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h011", "verdict": "mismatch", "reason": "10^18 not 10^21"}
+{"id": "h012", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h014", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h015", "verdict": "mismatch", "reason": "cm not mm"}
+{"id": "h016", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h017", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h019", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h020", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h021", "verdict": "mismatch", "reason": "54.6 million km not billion"}
+{"id": "h022", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h023", "verdict": "mismatch", "reason": "-59 is Celsius not Fahrenheit"}
+{"id": "h024", "verdict": "mismatch", "reason": "26.50 is max velocity, mean is 24.08"}
+{"id": "h025", "verdict": "unsupported", "reason": "Olympus Mons not in passages"}
+{"id": "h026", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h027", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h028", "verdict": "mismatch", "reason": "mining fell 0.8, utilities fell 4.3"}
+{"id": "h029", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h030", "verdict": "mismatch", "reason": "0.7 was September, October fell 0.4"}
+{"id": "h031", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h033", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h034", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h035", "verdict": "mismatch", "reason": "5.01 is Dec 4-8, Dec 10 is 4.93"}
+{"id": "h036", "verdict": "mismatch", "reason": "30-year was 5.37, 5.42 is 20-year"}
+{"id": "h037", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h039", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h040", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h041", "verdict": "mismatch", "reason": "75 basis points, not 0.75"}
+{"id": "h042", "verdict": "mismatch", "reason": "3.50-3.75 was December 2025 not 2024"}
+{"id": "h043", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h044", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h045", "verdict": "unsupported", "reason": "January 2001 not in passages"}
+{"id": "h046", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h047", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h048", "verdict": "mismatch", "reason": "billions not millions"}
+{"id": "h049", "verdict": "mismatch", "reason": "-2.6 is October; September was +13.4"}
+{"id": "h051", "verdict": "mismatch", "reason": "annual rate not monthly"}
+{"id": "h052", "verdict": "unsupported", "reason": "no 48-month loan rate in passages"}
+{"id": "h053", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h054", "verdict": "mismatch", "reason": "2026 median is 2.0; 2.1 is 2025"}
+{"id": "h055", "verdict": "mismatch", "reason": "2024 PCE median 2.4; 2.8 is core"}
+{"id": "h056", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h057", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h058", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h059", "verdict": "mismatch", "reason": "72% is 2023; 2022 was 73%"}
+{"id": "h060", "verdict": "mismatch", "reason": "77% for under $25,000; 94% overall"}
+{"id": "h061", "verdict": "mismatch", "reason": "monthly not weekly"}
+{"id": "h062", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h065", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h066", "verdict": "mismatch", "reason": "2,992,295 million is trillion not billion"}
+{"id": "h067", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h068", "verdict": "mismatch", "reason": "+86,873 is weekly change; year-ago is +60,183"}
+{"id": "h070", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h071", "verdict": "mismatch", "reason": "per gallon not per mile"}
+{"id": "h073", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h074", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h075", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h076", "verdict": "mismatch", "reason": "per day not per week"}
+{"id": "h077", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h078", "verdict": "mismatch", "reason": "87.7 is 2000, 2018 was 67.4"}
+{"id": "h079", "verdict": "mismatch", "reason": "yard trimmings 12.1%; 21.6% is food"}
+{"id": "h080", "verdict": "mismatch", "reason": "680,000 tons not million"}
+{"id": "h081", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h082", "verdict": "unsupported", "reason": "no construction debris figure in passages"}
+{"id": "h083", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h084", "verdict": "mismatch", "reason": "million not thousand"}
+{"id": "h085", "verdict": "supported", "reason": "Passages state the claimed figure for the same subject, metric, unit and period."}
+{"id": "h086", "verdict": "mismatch", "reason": "8% is relative to 2020; 2021 change was 1%"}
+{"id": "h087", "verdict": "unsupported", "reason": "methane share not in passages"}
+{"id": "h088", "verdict": "supported", "reason": "states 75%"}
+{"id": "h089", "verdict": "supported", "reason": "matches"}
+{"id": "h090", "verdict": "mismatch", "reason": "source says 2.2 billion pounds"}
+{"id": "h092", "verdict": "supported", "reason": "13% offset stated"}
+{"id": "h093", "verdict": "supported", "reason": "matches"}
+{"id": "h094", "verdict": "mismatch", "reason": "rate is per 1,000 not 100,000"}
+{"id": "h095", "verdict": "mismatch", "reason": "64% is 2022; 2023 was 42%"}
+{"id": "h096", "verdict": "mismatch", "reason": "6.9 is for males, not females"}
+{"id": "h097", "verdict": "supported", "reason": "matches table"}
+{"id": "h098", "verdict": "supported", "reason": "13.6 million and 102.2 per 1,000"}
+{"id": "h099", "verdict": "mismatch", "reason": "3.9 is 2019; 2023 was 6.1"}
+{"id": "h100", "verdict": "mismatch", "reason": "IPV was 2.2; 4.1 is domestic violence"}
+{"id": "h102", "verdict": "mismatch", "reason": "robbery was 731,620 not 7.3 million"}
+{"id": "h103", "verdict": "supported", "reason": "matches table"}
+{"id": "h105", "verdict": "supported", "reason": "matches"}
+{"id": "h106", "verdict": "supported", "reason": "16,191,379 rounds to 16.2 million"}
+{"id": "h107", "verdict": "mismatch", "reason": "source says square miles"}
+{"id": "h108", "verdict": "mismatch", "reason": "5,146 is public airports"}
+{"id": "h109", "verdict": "mismatch", "reason": "source says $502 billion"}
+{"id": "h110", "verdict": "supported", "reason": "matches"}
+{"id": "h111", "verdict": "mismatch", "reason": "806,939 is CY2023"}
+{"id": "h112", "verdict": "supported", "reason": "matches"}
+{"id": "h113", "verdict": "mismatch", "reason": "3.6% to 43.6M is centers; TRACONs 3.3% to 19.8M"}
+{"id": "h114", "verdict": "mismatch", "reason": "source says 1.95 trillion"}
+{"id": "h115", "verdict": "mismatch", "reason": "34% increase not 34 launches"}
+{"id": "h117", "verdict": "supported", "reason": "matches"}
+{"id": "h119", "verdict": "supported", "reason": "matches"}
+{"id": "h120", "verdict": "mismatch", "reason": "acres not hectares"}
+{"id": "h122", "verdict": "mismatch", "reason": "16 states belongs to Lewis and Clark trail"}
+{"id": "h123", "verdict": "supported", "reason": "matches"}
+{"id": "h124", "verdict": "supported", "reason": "331,863,358"}
+{"id": "h125", "verdict": "mismatch", "reason": "325.5M is 2023"}
+{"id": "h126", "verdict": "supported", "reason": "matches"}
+{"id": "h127", "verdict": "mismatch", "reason": "total is 16.36 billion"}
+{"id": "h129", "verdict": "supported", "reason": "matches 1983"}
+{"id": "h131", "verdict": "supported", "reason": "matches"}
+{"id": "h132", "verdict": "supported", "reason": "36.2%"}
+{"id": "h133", "verdict": "mismatch", "reason": "26.4% is females"}
+{"id": "h135", "verdict": "supported", "reason": "matches"}
+{"id": "h136", "verdict": "unsupported", "reason": "anxiety figure not present"}
+{"id": "h137", "verdict": "supported", "reason": "matches"}
+{"id": "h138", "verdict": "supported", "reason": "29.2% and 11.5%"}
+{"id": "h139", "verdict": "mismatch", "reason": "5.0 million not 500,000"}
+{"id": "h140", "verdict": "supported", "reason": "matches"}
+{"id": "h141", "verdict": "mismatch", "reason": "61.0% is 2021"}
+{"id": "h143", "verdict": "unsupported", "reason": "bipolar figure not present"}
+{"id": "h144", "verdict": "supported", "reason": "matches"}
+{"id": "h145", "verdict": "supported", "reason": "matches"}
+{"id": "h146", "verdict": "mismatch", "reason": "2023 was 14.1"}
+{"id": "h147", "verdict": "mismatch", "reason": "60.7% is males; females 35.0%"}
+{"id": "h148", "verdict": "unsupported", "reason": "no suicide attempt figure"}
+{"id": "h150", "verdict": "supported", "reason": "matches"}
+{"id": "h151", "verdict": "unsupported", "reason": "no state data"}
+{"id": "h152", "verdict": "supported", "reason": "matches"}
+{"id": "h153", "verdict": "supported", "reason": "79,358 rounds to 79,000"}
+{"id": "h154", "verdict": "mismatch", "reason": "15,469 is 2016; 2023 was 3,984"}
+{"id": "h155", "verdict": "mismatch", "reason": "29,449 is cocaine; psychostimulants 34,855"}
+{"id": "h158", "verdict": "unsupported", "reason": "xylazine not mentioned"}
+{"id": "h159", "verdict": "supported", "reason": "matches"}
+{"id": "h160", "verdict": "unsupported", "reason": "eastern Pacific not given"}
+{"id": "h162", "verdict": "mismatch", "reason": "39-73 is mph; knots 34-63"}
+{"id": "h163", "verdict": "supported", "reason": "matches"}
+{"id": "h165", "verdict": "supported", "reason": "matches"}
+{"id": "h166", "verdict": "mismatch", "reason": "157 is mph; km/h is 252"}
+{"id": "h167", "verdict": "mismatch", "reason": "96-110 is Cat 2; Cat 3 is 111-129"}
+{"id": "h168", "verdict": "supported", "reason": "252 km/h is about 250"}
+{"id": "h169", "verdict": "supported", "reason": "matches"}
+{"id": "h170", "verdict": "supported", "reason": "~1.69 million"}
+{"id": "h171", "verdict": "mismatch", "reason": "50 is South Carolina; NC total 107"}
+{"id": "h172", "verdict": "mismatch", "reason": "peak was 120 kt not mph"}
+{"id": "h173", "verdict": "mismatch", "reason": "7.4 million customers"}
+{"id": "h174", "verdict": "mismatch", "reason": "61 by trees; 16 is Florida indirect"}
+{"id": "h175", "verdict": "supported", "reason": "matches"}
+{"id": "h176", "verdict": "unsupported", "reason": "insured losses not given"}

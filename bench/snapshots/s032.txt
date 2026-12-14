@@ -1,0 +1,940 @@
+SEER Cancer Stat Facts: Prostate Cancer
+
+Expand All
+Collapse All
+
+Statistics at a Glance
+
+At a Glance
+
+Estimated New Cases in 2026 333,830
+
+% of All New Cancer Cases 15.8%
+
+Estimated Deaths in 2026 36,320
+
+% of All Cancer Deaths 5.8%
+
+5-Year
+Relative Survival
+
+98.2%
+2016–2022
+
+Year
+Rate of New Cases — SEER 8
+Rate of New Cases — SEER 12
+Death Rate — U.S.
+5-Year Relative Survival — SEER 8
+
+Observed
+Modeled Trend
+Observed
+Modeled Trend
+Observed
+Modeled Trend
+Observed
+Modeled Trend
+
+1975
+95.39
+96.25
+-
+-
+30.94
+31.39
+67.68%
+67.81%
+
+1976
+97.31
+97.68
+-
+-
+31.74
+31.69
+70.07%
+68.83%
+
+1977
+100.12
+99.13
+-
+-
+31.85
+32.00
+70.69%
+69.83%
+
+1978
+98.93
+100.59
+-
+-
+32.69
+32.31
+71.09%
+70.81%
+
+1979
+103.11
+102.09
+-
+-
+32.86
+32.62
+72.07%
+71.76%
+
+1980
+105.11
+103.60
+-
+-
+33.09
+32.93
+71.86%
+72.69%
+
+1981
+106.13
+105.13
+-
+-
+33.28
+33.25
+73.30%
+73.59%
+
+1982
+105.38
+106.69
+-
+-
+33.49
+33.57
+73.56%
+74.47%
+
+1983
+108.26
+108.27
+-
+-
+34.06
+33.90
+74.31%
+75.32%
+
+1984
+108.53
+109.88
+-
+-
+34.17
+34.22
+74.44%
+76.15%
+
+1985
+114.21
+111.50
+-
+-
+34.05
+34.55
+75.67%
+76.95%
+
+1986
+117.29
+113.16
+-
+-
+35.08
+34.89
+77.95%
+77.74%
+
+1987
+131.94
+126.21
+-
+-
+35.33
+35.22
+81.25%
+78.50%
+
+1988
+136.53
+140.77
+-
+-
+36.15
+36.33
+84.33%
+83.81%
+
+1989
+143.15
+157.00
+-
+-
+37.43
+37.47
+85.49%
+87.92%
+
+1990
+167.09
+175.11
+-
+-
+38.90
+38.64
+89.71%
+91.03%
+
+1991
+205.87
+195.31
+-
+-
+39.61
+39.85
+93.09%
+93.38%
+
+1992
+224.93
+217.83
+225.11
+225.85
+39.74
+39.72
+96.72%
+95.13%
+
+1993
+196.09
+198.62
+197.60
+196.18
+39.88
+39.59
+95.52%
+95.18%
+
+1994
+172.06
+181.10
+171.47
+170.41
+39.04
+39.46
+94.99%
+95.24%
+
+1995
+162.96
+165.13
+161.85
+169.63
+37.78
+37.75
+95.71%
+95.29%
+
+1996
+163.08
+165.46
+162.01
+168.85
+36.48
+36.12
+96.82%
+96.85%
+
+1997
+166.60
+165.79
+166.86
+168.08
+34.57
+34.56
+97.66%
+97.90%
+
+1998
+161.54
+166.12
+163.04
+167.31
+32.99
+33.06
+98.20%
+98.60%
+
+1999
+174.66
+166.45
+173.86
+166.54
+31.93
+31.94
+99.19%
+99.07%
+
+2000
+174.50
+166.78
+172.57
+165.77
+30.81
+30.86
+99.12%
+99.38%
+
+2001
+177.23
+167.11
+174.19
+165.01
+29.94
+29.81
+100.00%
+99.59%
+
+2002
+173.62
+167.44
+171.46
+164.25
+29.16
+28.80
+99.74%
+99.73%
+
+2003
+163.99
+167.78
+161.04
+163.50
+27.60
+27.82
+99.37%
+99.82%
+
+2004
+160.11
+168.11
+161.48
+162.75
+26.61
+26.87
+99.82%
+99.88%
+
+2005
+154.62
+168.45
+152.41
+162.00
+25.79
+25.96
+99.57%
+99.92%
+
+2006
+169.70
+168.78
+162.22
+161.26
+24.64
+25.08
+99.93%
+99.88%
+
+2007
+171.05
+169.12
+164.50
+160.52
+24.63
+24.23
+99.90%
+99.82%
+
+2008
+154.54
+158.01
+150.78
+159.78
+23.39
+23.41
+99.24%
+99.74%
+
+2009
+151.50
+147.63
+147.57
+147.83
+22.50
+22.61
+99.35%
+99.61%
+
+2010
+142.81
+137.94
+140.20
+136.78
+22.18
+21.84
+99.55%
+99.42%
+
+2011
+135.92
+128.88
+133.64
+126.55
+21.21
+21.10
+99.28%
+99.14%
+
+2012
+112.37
+120.41
+110.27
+117.09
+20.04
+20.39
+98.52%
+98.72%
+
+2013
+109.15
+112.50
+106.21
+108.34
+19.81
+19.69
+98.19%
+98.10%
+
+2014
+100.43
+105.12
+97.73
+100.24
+19.71
+19.71
+97.60%
+97.18%
+
+2015
+107.54
+107.95
+101.61
+102.87
+19.60
+19.74
+97.27%
+97.58%
+
+2016
+110.79
+110.85
+104.89
+105.56
+20.12
+19.76
+98.17%
+97.92%
+
+2017
+117.09
+113.84
+111.01
+108.33
+19.63
+19.78
+98.08%
+98.22%
+
+2018
+119.28
+116.90
+112.75
+111.17
+19.75
+19.80
+98.65%
+98.48%
+
+2019
+123.70
+120.05
+117.19
+114.08
+19.36
+19.56
+-
+98.70%
+
+2020
+109.76
+123.28
+104.09
+117.07
+19.58
+19.33
+-
+98.88%
+
+2021
+130.51
+126.60
+124.39
+120.14
+19.09
+19.10
+-
+99.04%
+
+2022
+129.55
+130.01
+123.59
+123.29
+18.95
+18.87
+-
+99.18%
+
+2023
+127.08
+133.51
+120.12
+126.53
+18.56
+18.64
+-
+99.30%
+
+2024
+-
+-
+-
+-
+18.40
+18.42
+-
+-
+
+New cases come from SEER 12. Deaths come from U.S. Mortality.
+All Races, Males. Rates are Age-Adjusted.
+Modeled trend lines were calculated from the underlying rates using the Joinpoint Trend Analysis Software.
+
+The 2020 incidence rate is displayed but not used in the fit of the trend line(s). Impact of COVID on SEER Cancer Incidence 2020 data
+
+New cases are also referred to as incident cases in other publications. Rates of new cases are also referred to as incidence rates.
+
+Rate of New Cases and Deaths per 100,000: The rate of new cases of prostate cancer was 123.2 per 100,000 men per year. The death rate was 18.9 per 100,000 men per year. These rates are age-adjusted and based on 2019–2023 cases and 2020–2024 deaths.
+
+Lifetime Risk of Developing Cancer: Approximately 13.2 percent of men will be diagnosed with prostate cancer at some point during their lifetime, based on 2021–2023 data.
+
+Prevalence of This Cancer: In 2023, there were an estimated 3,700,086 men living with prostate cancer in the United States.
+
+Did You Know? Video Series
+
+Survival Statistics
+
+How Many People Survive 5 Years Or More after Being Diagnosed with Prostate Cancer?
+
+Relative survival is an estimate of the percentage of patients who would be expected to survive the effects of their cancer. It excludes the risk of dying from other causes. Because survival statistics are based on large groups of people, they cannot be used to predict exactly what will happen to an individual patient. No two patients are entirely alike, and treatment and responses to treatment can vary greatly.
+
+5-Year
+Relative Survival
+
+98.2%
+
+Based on data from SEER 21 (Excluding IL) 2016–2022. Gray figures represent those who have died from prostate cancer. Green figures represent those who have survived 5 years or more.
+
+Additional Information
+
+More about survival statistics
+
+Additional prostate cancer survival statistics in SEER*Explorer
+
+Survival by Stage
+
+Cancer stage at diagnosis, which refers to extent of a cancer in the body, determines treatment options and has a strong influence on the length of survival. In general, if the cancer is found only in the part of the body where it started it is localized (sometimes referred to as stage 1). If it has spread to a different part of the body, the stage is regional or distant. For prostate cancer, 69.5% are diagnosed at the local stage. The 5-year relative survival for localized prostate cancer is 100.0%.
+
+Percent of Cases & 5-Year Relative Survival by Stage at Diagnosis: Prostate Cancer
+
+Stage
+Percent of Cases
+5-Year Relative Survival
+
+Localized Confined to Primary Site
+69%
+100.0%
+
+Regional Spread to Regional Lymph Nodes
+14%
+100.0%
+
+Distant Cancer Has Metastasized
+9%
+40.1%
+
+Unknown Unstaged
+8%
+94.1%
+
+Percent of Cases by Stage
+
+Localized (69%)
+Confined to Primary Site
+
+Regional (14%)
+Spread to Regional Lymph Nodes
+
+Distant (9%)
+Cancer Has Metastasized
+
+Unknown (8%)
+Unstaged
+
+5-Year Relative Survival
+
+SEER 21 (Excluding IL) 2016–2022, All Races, Males by SEER Combined Summary Stage
+
+Additional Information
+
+More about prostate cancer staging
+
+Additional statistics on prostate cancer by stage in SEER*Explorer
+
+New Cases and Deaths
+
+How Common Is This Cancer?
+
+Compared to other cancers, prostate cancer is fairly common.
+
+Rank
+Common Types of Cancer
+Estimated New Cases 2026
+Estimated Deaths 2026
+
+1.
+Prostate Cancer
+333,830
+36,320
+
+2.
+Breast Cancer (Female)
+321,910
+42,140
+
+3.
+Lung and Bronchus Cancer
+229,410
+124,990
+
+4.
+Colorectal Cancer
+158,850
+55,230
+
+5.
+Melanoma of the Skin
+112,000
+8,510
+
+6.
+Bladder Cancer
+84,530
+17,870
+
+7.
+Kidney and Renal Pelvis Cancer
+80,450
+15,160
+
+8.
+Non-Hodgkin Lymphoma
+79,320
+19,970
+
+9.
+Uterine Cancer
+68,270
+14,450
+
+10.
+Leukemia
+67,790
+23,910
+
+Prostate cancer represents 15.8% of all new cancer cases in the U.S.
+
+15.8%
+
+In 2026, it is estimated that there will be 333,830 new cases of prostate cancer and an estimated 36,320 people will die of this disease.
+
+Who Gets This Cancer?
+
+Prostate cancer occurs only in men, and it is more common in older men than younger men. It is more likely to occur in men with a family history of prostate cancer and non-Hispanic Black men. The rate of new cases of prostate cancer was 123.2 per 100,000 men per year based on 2019–2023 cases, age-adjusted.
+
+Rate of New Cases per 100,000 Persons by Race/Ethnicity: Prostate Cancer
+
+Males
+
+All Races
+123.2
+
+Hispanic
+92.6
+
+Non-Hispanic American Indian/Alaska Native
+86.7
+
+Non-Hispanic Asian/Pacific Islander
+66.6
+
+Non-Hispanic Black
+200.1
+
+Non-Hispanic White
+122.2
+
+Females
+
+All Races
+Sex-specific cancer type
+
+Hispanic
+
+Non-Hispanic American Indian/Alaska Native
+
+Non-Hispanic Asian/Pacific Islander
+
+Non-Hispanic Black
+
+Non-Hispanic White
+
+All Races
+
+Hispanic
+
+Non-Hispanic American Indian/
+Alaska Native
+
+Non-Hispanic Asian /
+Pacific Islander
+
+Non-Hispanic Black
+
+Non-Hispanic White
+
+SEER 21 2019–2023, Age-Adjusted
+
+Percent of New Cases by Age Group: Prostate Cancer
+
+Age Range
+Percent of New Cases
+
+<20
+0.0%
+
+20–34
+0.0%
+
+35–44
+0.3%
+
+45–54
+5.7%
+
+55–64
+28.6%
+
+65–74
+43.3%
+
+75–84
+18.3%
+
+>84
+3.9%
+
+Prostate cancer is most frequently diagnosed among men aged 65–74.
+
+Median Age
+At Diagnosis
+
+68
+
+SEER 21 2019–2023, All Races, Males
+
+Who Dies From This Cancer?
+
+Because we have screening for prostate cancer, most of the time it is caught before it spreads to other parts of the body. Men who have prostate cancer that is characterized as localized or regional are not as likely to die as men whose cancer is distant. In general prostate cancer has excellent survival rates, but death rates are higher in non-Hispanic Black men, men who have advanced stage cancer, and men who are between the ages of 75 and 84. Prostate cancer is the fifth leading cause of cancer death in the United States. The death rate was 18.9 per 100,000 men per year based on 2020–2024, age-adjusted.
+
+Death Rate per 100,000 Persons by Race/Ethnicity: Prostate Cancer
+
+Males
+
+All Races
+18.9
+
+Hispanic
+15.0
+
+Non-Hispanic American Indian/Alaska Native
+17.4
+
+Non-Hispanic Asian/Pacific Islander
+8.7
+
+Non-Hispanic Black
+36.2
+
+Non-Hispanic White
+18.1
+
+Females
+
+All Races
+Sex-specific cancer type
+
+Hispanic
+
+Non-Hispanic American Indian/Alaska Native
+
+Non-Hispanic Asian/Pacific Islander
+
+Non-Hispanic Black
+
+Non-Hispanic White
+
+All Races
+
+Hispanic
+
+Non-Hispanic American Indian/
+Alaska Native
+
+Non-Hispanic Asian /
+Pacific Islander
+
+Non-Hispanic Black
+
+Non-Hispanic White
+
+U.S. 2020–2024, Age-Adjusted
+
+Percent of Deaths by Age Group: Prostate Cancer
+
+Age Range
+Percent of Deaths
+
+<20
+0.0%
+
+20–34
+0.0%
+
+35–44
+0.1%
+
+45–54
+1.0%
+
+55–64
+8.3%
+
+65–74
+24.9%
+
+75–84
+34.7%
+
+>84
+31.0%
+
+The percent of prostate cancer deaths is highest among men aged 75–84.
+
+Median Age
+At Death
+
+79
+
+U.S. 2020–2024, All Races, Males
+
+Trends in Rates
+
+Changes Over Time
+
+Keeping track of new cases, deaths, and survival over time (trends) can help scientists understand whether progress is being made and where additional research is needed to address challenges, such as improving screening or finding better treatments.
+
+Using statistical models for analysis, age-adjusted rates for new prostate cancer cases have been rising on average 2.7% each year over 2014–2023. Age-adjusted death rates have been falling on average 0.8% each year over 2015–2024. 5-year relative survival trends are shown below.
+
+New Cases, Deaths and 5-Year Relative Survival
+
+New cases come from SEER 8. Deaths come from U.S. Mortality.
+All Races, Males. Rates are Age-Adjusted.
+Modeled trend lines were calculated from the underlying rates using the Joinpoint Trend Analysis Software.
+
+The 2020 incidence rate is displayed but not used in the fit of the trend line(s). Impact of COVID on SEER Cancer Incidence 2020 data
+
+SEER 8 5-Year Relative Survival Percent from 1975–2018, All Races, Males.
+Modeled trend lines were calculated from the underlying rates using the Joinpoint Survival Model Software.
+
+Interactive Statistics with SEER*Explorer
+
+With SEER*Explorer, you can...
+
+Create custom graphs and tables
+
+Download data and images
+
+Share links to results
+
+SEER*Explorer is an interactive website that provides easy access to a wide range of SEER cancer statistics. It provides detailed statistics for a cancer site by sex, race, calendar year, age, and for a selected number of cancer sites, by stage and histology.
+
+Explore Additional Prostate Cancer Statistics
+
+More About This Cancer
+
+Cancer and the Prostate
+
+Figure: Prostate and Nearby Organs
+
+Figure: Anatomy diagram shows the prostate, urethra, penis, testicle, bladder, lymph nodes, seminal vesicle, and rectum are labeled. An inset provides a close-up view of the prostate, urethra, bladder, seminal vesicles, and rectum.
+
+This cancer forms in tissues of the prostate (a gland in the male reproductive system found below the bladder and in front of the rectum). The prostate surrounds the urethra, the tube through which urine flows. A healthy prostate is about the size of a walnut. If the prostate grows too large, it squeezes the urethra. This may slow or stop the normal flow of urine. Prostate cancer usually occurs in older men.
+
+Additional Information
+
+Learn more about prostate cancer
+
+More Information
+
+Here are some resources for learning more about prostate cancer.
+
+About risk factors and prevention for prostate cancer
+
+About symptoms, diagnosis, and treatment options for prostate cancer
+
+More about clinical trials
+
+References
+
+All statistics in this report are based on statistics from SEER and the Centers for Disease Control and Prevention's National Center for Health Statistics. Most can be found within SEER*Explorer.

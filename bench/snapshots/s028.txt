@@ -1,0 +1,1896 @@
+SEER Cancer Statistics Factsheets: Common Cancer Sites
+
+Expand All
+Collapse All
+
+Statistics at a Glance
+
+At a Glance
+
+Breast, lung and bronchus, prostate, and colorectal cancers account for almost 50% of all new cancer cases in the United States. Lung and bronchus, colorectal, pancreatic, and breast cancers are responsible for nearly 50% of all deaths.
+
+New Cancer Cases, 2026
+
+Prostate66
+333,830 (16%)
+
+Breast55
+324,580 (15%)
+
+Lung & Bronchus47
+229,410 (11%)
+
+Colon and rectum20
+158,850 (8%)
+
+Other999
+1,068,180 (51%)
+
+Cancer Deaths, 2026
+
+Lung & Bronchus47
+124,990 (20%)
+
+Colon and rectum20
+55,230 (9%)
+
+Pancreas40
+52,740 (8%)
+
+Breast55
+42,670 (7%)
+
+Other999
+350,510 (56%)
+
+New Cancer Cases, 2026
+
+Cancer Deaths, 2026
+
+How Many People Are Diagnosed with Cancer Each Year?
+
+In 2026, roughly 2.1 million people will be diagnosed with cancer in the United States. Prostate cancer is the leading cancer diagnosis with 333,830 expected cases. An estimated 321,910 women and 2,670 men will be diagnosed with breast cancer, which makes it the second most common cancer diagnosis. Lung and bronchus cancer is the third most common cancer diagnosis with an estimated 229,410 new cases.
+
+The top 12 most common cancer sites, shown below, will account for more than three quarters of all new cancer cases. For more cancer sites, see How Do Cancer Rates Compare?
+
+Male
+
+Prostate66
+333,830
+
+Breast55
+2,670
+
+Lung & Bronchus47
+110,910
+
+Colorectal20
+84,160
+
+Melanoma of the Skin53
+65,400
+
+Urinary Bladder71
+64,730
+
+Non-Hodgkin Lymphoma86
+43,770
+
+Kidney and Renal Pelvis72
+50,770
+
+Uterus58
+0
+
+Leukemia90
+39,070
+
+Pancreas40
+35,190
+
+Thyroid 80
+13,240
+
+Female
+
+Prostate 66
+0
+
+Breast 55
+321,910
+
+Lung & Bronchus 47
+118,500
+
+Colorectal 20
+74,690
+
+Melanoma of the Skin 53
+46,600
+
+Urinary Bladder 71
+19,800
+
+Non-Hodgkin Lymphoma 86
+35,550
+
+Kidney and Renal Pelvis 72
+29,680
+
+Corpus & Uterus, NOS 58
+68,270
+
+Leukemia 90
+28,720
+
+Pancreas 40
+32,340
+
+Thyroid 80
+32,000
+
+Source: Cancer Facts & Figures 2026, American Cancer Society (ACS), Atlanta, Georgia, 2026.
+
+How Many People Die of Cancer Each Year?
+
+In 2026, an estimated 626,140 people will die of cancer in the United States. Lung and bronchus cancer is responsible for the most deaths with 124,990 people expected to die from this disease. That is nearly three times the 55,230 deaths due to colorectal cancer, which is the second most common cause of cancer death. Pancreatic cancer is the third deadliest cancer, causing 52,740 deaths.
+
+The eight deadliest cancer sites, shown below, will account for almost two-thirds of all expected cancer deaths. For more cancer sites, see How Do Cancer Rates Compare?
+
+Male
+
+Lung and bronchus 47
+63,040
+
+Colon and rectum 20
+30,110
+
+Pancreas 40
+27,230
+
+Breast 55
+530
+
+Prostate 66
+36,320
+
+Liver & Intrahepatic Bile Duct 35
+19,650
+
+Leukemia 90
+13,900
+
+Non-Hodgkin Lymphoma 86
+11,710
+
+Female
+
+Lung and bronchus 47
+61,950
+
+Colon and rectum 20
+25,120
+
+Pancreas 40
+25,510
+
+Breast 55
+42,140
+
+Prostate 66
+0
+
+Liver & Intrahepatic Bile Duct 35
+11,330
+
+Leukemia 90
+10,010
+
+Non-Hodgkin Lymphoma 86
+8,260
+
+Source: Cancer Facts & Figures 2026, American Cancer Society (ACS), Atlanta, Georgia, 2026.
+
+New Cases, Deaths, and Survival
+
+How Do Cancer Rates Compare?
+
+For comparison purposes, new cases and deaths are generally expressed as a rate — the number per 100,000 in the total population. The rate of new cases is known as cancer incidence, and the death rate as mortality. Note that total population changes depending on what group you are looking at, so, for instance, the rate of new cases for females is the rate per 100,000 females in the U.S.
+
+The table below gives the predicted number of new cases and deaths in 2026, the age-adjusted rate of new cases and deaths over the most recent five years of data, and the five-year relative survival rate, representing the percent surviving their cancer diagnosis 5-years after diagnosis.
+
+You can sort on any column by clicking the header.
+
+Both Sexes
+
+Female
+
+Male
+
+Site
+Estimated New Cases (2026)
+Rate of New Cases (2019–2023)
+Estimated Deaths (2026)
+Death Rate (2020–2024)
+Relative Survival (%) (2016–2022)
+
+Anus
+11,270
+2.0
+1,700
+0.4
+70.9
+
+Bladder
+84,530
+17.9
+17,870
+4.1
+79.1
+
+Bone and Joint
+4,110
+1.1
+2,210
+0.5
+68.7
+
+Brain and Other Nervous System
+24,740
+6.1
+18,350
+4.4
+32.9
+
+Breast
+324,580
+70.0
+42,670
+10.4
+91.9
+
+Cervix Uteri
+13,490
+7.7
+4,200
+2.1
+68.8
+
+Colon and Rectum
+158,850
+37.6
+55,230
+12.7
+65.4
+
+Esophagus
+22,530
+4.2
+16,290
+3.7
+22.2
+
+Hodgkin Lymphoma
+8,920
+2.5
+1,100
+0.2
+89.3
+
+Kidney and Renal Pelvis
+80,450
+18.0
+15,160
+3.4
+79.2
+
+Larynx
+12,290
+2.5
+3,960
+0.9
+62.5
+
+Leukemia
+67,790
+14.7
+23,910
+5.7
+68.6
+
+Liver and Intrahepatic Bile Duct
+42,340
+9.5
+30,980
+6.6
+21.9
+
+Lung and Bronchus
+229,410
+47.2
+124,990
+30.2
+29.5
+
+Melanoma of the Skin
+112,000
+22.3
+8,510
+2.0
+94.7
+
+Myeloma
+36,000
+7.4
+10,850
+2.8
+63.7
+
+Non-Hodgkin Lymphoma
+79,320
+18.7
+19,970
+4.8
+74.3
+
+Oral Cavity and Pharynx
+60,480
+11.7
+13,150
+2.7
+69.9
+
+Ovary
+21,010
+10.4
+12,450
+5.7
+52.0
+
+Pancreas
+67,530
+13.9
+52,740
+11.3
+13.7
+
+Prostate
+333,830
+123.2
+36,320
+18.9
+98.2
+
+Small Intestine
+14,450
+2.7
+2,170
+0.5
+71.8
+
+Stomach
+31,510
+7.5
+10,740
+2.7
+39.8
+
+Testis
+9,810
+6.1
+630
+0.3
+94.6
+
+Thyroid
+45,240
+13.7
+2,320
+0.5
+98.3
+
+Uterus
+68,270
+28.7
+14,450
+5.4
+80.9
+
+Vulva
+7,130
+2.6
+1,750
+0.6
+69.7
+
+Site
+Estimated New Cases (2026)
+Rate of New Cases (2019–2023)
+Estimated Deaths (2026)
+Death Rate (2020–2024)
+Relative Survival (%) (2016–2022)
+
+Anus
+7,700
+2.4
+1,130
+0.4
+74.5
+
+Bladder
+19,800
+7.6
+5,230
+2.0
+75.0
+
+Bone and Joint
+1,820
+0.9
+970
+0.4
+70.7
+
+Brain and Other Nervous System
+10,910
+5.1
+8,380
+3.6
+34.9
+
+Breast
+321,910
+132.5
+42,140
+18.9
+91.9
+
+Cervix Uteri
+13,490
+7.7
+4,200
+2.1
+68.8
+
+Colon and Rectum
+74,690
+33.0
+25,120
+10.7
+66.5
+
+Esophagus
+4,950
+1.7
+3,350
+1.4
+24.2
+
+Hodgkin Lymphoma
+4,030
+2.3
+420
+0.2
+91.0
+
+Kidney and Renal Pelvis
+29,680
+12.3
+4,960
+2.1
+80.4
+
+Larynx
+2,560
+0.9
+780
+0.3
+59.6
+
+Leukemia
+28,720
+11.5
+10,010
+4.3
+68.8
+
+Liver and Intrahepatic Bile Duct
+14,550
+5.7
+11,330
+4.3
+22.3
+
+Lung and Bronchus
+118,500
+43.6
+61,950
+26.2
+34.1
+
+Melanoma of the Skin
+46,600
+17.9
+3,010
+1.3
+96.0
+
+Myeloma
+15,850
+6.1
+5,070
+2.3
+64.0
+
+Non-Hodgkin Lymphoma
+35,550
+15.6
+8,260
+3.6
+76.2
+
+Oral Cavity and Pharynx
+17,410
+6.6
+3,730
+1.4
+71.1
+
+Ovary
+21,010
+10.4
+12,450
+5.7
+52.0
+
+Pancreas
+32,340
+12.4
+25,510
+9.9
+14.0
+
+Prostate
+-
+-
+-
+-
+-
+
+Small Intestine
+6,980
+2.4
+920
+0.4
+73.3
+
+Stomach
+13,610
+5.9
+4,380
+2.0
+45.4
+
+Testis
+-
+-
+-
+-
+-
+
+Thyroid
+32,000
+20.0
+1,220
+0.5
+99.0
+
+Uterus
+68,270
+28.7
+14,450
+5.4
+80.9
+
+Vulva
+7,130
+2.6
+1,750
+0.6
+69.7
+
+Site
+Estimated New Cases (2026)
+Rate of New Cases (2019–2023)
+Estimated Deaths (2026)
+Death Rate (2020–2024)
+Relative Survival (%) (2016–2022)
+
+Anus
+3,570
+1.6
+570
+0.3
+64.4
+
+Bladder
+64,730
+31.0
+12,640
+7.0
+80.4
+
+Bone and Joint
+2,290
+1.2
+1,240
+0.6
+67.1
+
+Brain and Other Nervous System
+13,830
+7.1
+9,970
+5.3
+31.2
+
+Breast
+2,670
+1.2
+530
+0.3
+84.5
+
+Cervix Uteri
+-
+-
+-
+-
+-
+
+Colon and Rectum
+84,160
+42.7
+30,110
+15.1
+64.5
+
+Esophagus
+17,580
+7.1
+12,940
+6.4
+21.6
+
+Hodgkin Lymphoma
+4,890
+2.8
+680
+0.3
+87.9
+
+Kidney and Renal Pelvis
+50,770
+24.4
+10,200
+5.0
+78.5
+
+Larynx
+9,730
+4.3
+3,180
+1.6
+63.2
+
+Leukemia
+39,070
+18.5
+13,900
+7.6
+68.4
+
+Liver and Intrahepatic Bile Duct
+27,790
+13.9
+19,650
+9.3
+21.8
+
+Lung and Bronchus
+110,910
+52.0
+63,040
+35.4
+24.9
+
+Melanoma of the Skin
+65,400
+28.3
+5,500
+2.9
+93.8
+
+Myeloma
+20,150
+9.1
+5,780
+3.6
+63.4
+
+Non-Hodgkin Lymphoma
+43,770
+22.4
+11,710
+6.2
+72.6
+
+Oral Cavity and Pharynx
+43,070
+17.5
+9,420
+4.1
+69.5
+
+Ovary
+-
+-
+-
+-
+-
+
+Pancreas
+35,190
+15.7
+27,230
+12.9
+13.4
+
+Prostate
+333,830
+123.2
+36,320
+18.9
+98.2
+
+Small Intestine
+7,470
+3.1
+1,250
+0.5
+70.4
+
+Stomach
+17,900
+9.4
+6,360
+3.5
+35.9
+
+Testis
+9,810
+6.1
+630
+0.3
+94.6
+
+Thyroid
+13,240
+7.4
+1,100
+0.5
+96.4
+
+Uterus
+-
+-
+-
+-
+-
+
+Vulva
+-
+-
+-
+-
+-
+
+How Do the Most Common Cancers Compare by Race/Ethnicity?
+
+The rate and type of cancer diagnosis varies significantly by race and ethnicity. The graph below shows the age-adjusted rate of new cases, by race and ethnicity, for the four most commonly diagnosed cancers.
+
+Site
+All Races
+Hispanic
+NH AI/AN
+NH API
+NH Black
+NH White
+
+Female Breast 55
+132.5
+107.9
+119.4
+116.5
+132.4
+141.3
+
+Colon and rectum 20
+37.6
+35.2
+51.4
+30.4
+42.6
+38.0
+
+Lung & Bronchus 47
+47.2
+25.9
+50.6
+33.7
+51.2
+53.4
+
+Prostate 66
+123.2
+92.6
+86.7
+66.6
+200.1
+122.2
+
+Age-adjusted rates of new cases, SEER 21, 2019–2023
+aNon-Hispanic, b Asian & Pacific Islander, c American Indian/Alaska Native
+
+Cancer death rates, or mortality rates, also vary significantly by race and ethnicity. The graph below shows the age-adjusted death rate, by race and ethnicity, for the five most deadly cancers.
+
+Site
+All Races
+Hispanic
+NH AI/AN
+NH API
+NH Black
+NH White
+
+Female Breast 55
+18.9
+13.4
+16.9
+11.8
+25.9
+19.1
+
+Colon and rectum 20
+12.7
+10.5
+17.9
+8.9
+16.2
+12.9
+
+Lung & Bronchus 47
+30.2
+13.7
+31.3
+18.0
+31.7
+33.2
+
+Pancreas 40
+11.3
+8.9
+10.5
+7.7
+13.5
+11.6
+
+Prostate 66
+18.9
+15.0
+17.4
+8.7
+36.2
+18.1
+
+Age-adjusted death rates, U.S., 2020–2024
+aNon-Hispanic, b Asian & Pacific Islander, c American Indian/Alaska Native
+
+Trends in Rates
+
+What Are the Recent Trends in Rates of New Cancer Cases?
+
+Between 2019 and 2023, the overall age-adjusted rate of new cancers increased among men and increased among women. During this period, six of the 19 most common cancers in men and six of the 21 most common cancers in women showed statistically significant decreases in new cases. For men, lung and bronchus cancer showed the greatest decrease. For women, laryngeal cancer showed the greatest decrease.
+
+Trends In New Cases
+
+Male
+
+Prostate661
+3.2*
+
+Stomach181
+2.1*
+
+Thyroid801
+1.8*
+
+Myeloma891
+1.4*
+
+Melanoma of the Skin531
+1.3*
+
+Kidney and Renal Pelvis721
+1.2*
+
+Pancreas401
+1.1*
+
+Testis671
+0.9*
+
+Colon and Rectum201
+0.8*
+
+Oral Cavity and Pharynx31
+0.7*
+
+Leukemia900
+0.5
+
+All Sites11
+0.5*
+
+Hodgkin Lymphoma830
+0.3
+
+Esophagus170
+-0.1
+
+Non-Hodgkin Lymphoma861
+-0.3*
+
+Liver & IBD3551
+-0.4*
+
+Bladder711
+-1.1*
+
+Brain and Other Nervous System761
+-1.6*
+
+Larynx461
+-2.6*
+
+Lung and Bronchus471
+-2.7*
+
+Female
+
+Stomach181
+4.5*
+
+Melanoma of the Skin531
+2.1*
+
+Liver & IBD3551
+2.0*
+
+Thyroid801
+1.7*
+
+Uterus581
+1.4*
+
+Colon and Rectum201
+1.4*
+
+Pancreas401
+1.3*
+
+Breast551
+1.3*
+
+Kidney and Renal Pelvis721
+1.1*
+
+Oral Cavity and Pharynx31
+1.0*
+
+Ovary610
+1.0
+
+All Sites11
+0.9*
+
+Leukemia901
+0.8*
+
+Esophagus170
+0.4
+
+Myeloma890
+0.4
+
+Non-Hodgkin Lymphoma861
+-0.3*
+
+Hodgkin Lymphoma831
+-0.5*
+
+Brain and Other Nervous System761
+-0.5*
+
+Cervix Uteri570
+-0.6
+
+Bladder711
+-1.0*
+
+Lung and Bronchus471
+-1.2*
+
+Larynx461
+-2.2*
+
+Male
+
+Female
+
+AVERAGE ANNUAL PERCENT CHANGE (AAPC) 2019–2023
+
+*AAPC is significantly different from zero (p<.05)
+
+Rates are age-adjusted and adjusted for reporting delay in the registry
+
+The 2020 incidence rate is not used in the calculation of trends. Impact of COVID on SEER Cancer Incidence 2020 data
+
+What Are the Recent Trends in Cancer Death Rates?
+
+Between 2020 and 2024, overall age-adjusted death rate decreased on average 1.8 percent per year for men and 1.2 percent for women. During this period, thirteen of the 19 most common cancers in men and fourteen of the 21 most common cancers in women showed statistically significant decreases in death rates. Testicular cancer showed the greatest increase in death rates among men. Uterine cancer showed the greatest increase in death rates among women.
+
+Trends In Death Rates
+
+Male
+
+Testis671
+2.2*
+
+Oral Cavity and Pharynx31
+0.8*
+
+Pancreas400
+0.0
+
+Kidney and Renal Pelvis720
+-0.5
+
+Brain and Other Nervous System761
+-0.5*
+
+Thyroid800
+-0.6
+
+Larynx460
+-0.8
+
+Colon and Rectum201
+-0.8*
+
+Liver & IBD3551
+-0.9*
+
+Prostate661
+-1.2*
+
+Melanoma of the Skin531
+-1.3*
+
+Esophagus171
+-1.3*
+
+Stomach181
+-1.4*
+
+Bladder711
+-1.8*
+
+All Sites11
+-1.8*
+
+Leukemia901
+-2.0*
+
+Hodgkin Lymphoma831
+-2.8*
+
+Non-Hodgkin Lymphoma861
+-3.0*
+
+Lung and Bronchus471
+-4.5*
+
+Myeloma891
+-5.0*
+
+Female
+
+Uterus581
+1.2*
+
+Liver & IBD3551
+0.9*
+
+Oral Cavity and Pharynx31
+0.8*
+
+Pancreas400
+-0.1
+
+Thyroid800
+-0.3
+
+Brain and Other Nervous System760
+-0.3
+
+Melanoma of the Skin530
+-0.5
+
+Cervix Uteri571
+-0.7*
+
+Colon and Rectum201
+-0.7*
+
+Esophagus171
+-0.8*
+
+Breast551
+-1.2*
+
+All Sites11
+-1.2*
+
+Kidney and Renal Pelvis721
+-1.5*
+
+Bladder711
+-1.6*
+
+Leukemia901
+-1.7*
+
+Stomach181
+-1.7*
+
+Larynx461
+-2.1*
+
+Non-Hodgkin Lymphoma861
+-2.4*
+
+Lung and Bronchus471
+-3.0*
+
+Ovary611
+-3.1*
+
+Hodgkin Lymphoma831
+-3.7*
+
+Myeloma891
+-4.7*
+
+Male
+
+Female
+
+AVERAGE ANNUAL PERCENT CHANGE (AAPC) 2020–2024
+
+*AAPC is significantly different from zero (p<.05)
+
+Rates are age-adjusted
+
+Additional Information
+
+Average annual percent change (AAPC) is the year-to-year change averaged over a period of time, in this case, 5 years. Positive AAPC describes an increasing trend and a negative AAPC a decreasing one.
+
+Cancer in Context
+
+How Does Cancer Compare to Other Causes of Death?
+
+Cancer caused 20.2% of all deaths in the United States in 2024. Deaths due to heart disease and cancer caused nearly half of all deaths in the United States. Cancer is the leading cause of death for those under 65 years of age.
+
+Leading Causes of Death in the U.S., 2024
+
+Heart Disease 250
+683,476
+
+Cancer 201
+619,871
+
+Accidents (Unintentional Injury) 251
+197,441
+
+Chronic Lower Respiratory 253
+145,643
+
+Stroke (Cerebrovascular) 249
+166,851
+
+Alzheimer's 263
+116,022
+
+Diabetes 254
+94,445
+
+Nephritis & Nephrosis 258
+55,080
+
+Pneumonia & Influenze 252
+48,138
+
+Intentional Self-Harm (Suicide) 256
+48,821
+
+Leading Causes of Death in the U.S., 2024
+
+What Are the U.S. Death Rates?
+
+In the United States, heart disease death rates have decreased for people of all ages. In 1975, heart disease among those less than 65 caused 26% of deaths, compared to 17% in 2024. In those over 65, heart disease caused 44% of deaths in 1975, compared to 24% in 2024.
+
+Neoplasms have slightly decreased for people of all ages. In 1975, neoplasms for those less than 65 accounted for 22% of deaths in the United States, compared to 20% in 2024. In those over 65, neoplasms caused 18% of deaths in 1975, compared to 20% in 2024.
+
+Ages <65
+
+Year
+Heart Disease
+Cancer
+
+Rate Per 100,000
+% of Total Deaths
+Rate Per 100,000
+% of Total Deaths
+
+1975
+98.6
+26
+84.0
+22
+
+1976
+95.9
+26
+84.3
+23
+
+1977
+92.6
+26
+84.3
+23
+
+1978
+90.4
+26
+84.2
+24
+
+1979
+88.3
+26
+83.3
+24
+
+1980
+86.9
+26
+83.7
+24
+
+1981
+84.9
+26
+82.8
+25
+
+1982
+82.0
+26
+83.0
+26
+
+1983
+80.7
+26
+82.7
+26
+
+1984
+78.3
+25
+83.3
+26
+
+1985
+76.6
+25
+83.2
+26
+
+1986
+74.0
+24
+82.2
+26
+
+1987
+71.5
+23
+81.7
+26
+
+1988
+69.1
+22
+81.3
+26
+
+1989
+65.1
+21
+80.5
+26
+
+1990
+62.4
+21
+80.1
+26
+
+1991
+61.0
+20
+79.2
+26
+
+1992
+59.7
+20
+77.4
+26
+
+1993
+59.5
+20
+76.2
+26
+
+1994
+57.8
+20
+75.0
+26
+
+1995
+56.9
+20
+73.4
+25
+
+1996
+55.5
+20
+71.7
+26
+
+1997
+53.4
+21
+69.7
+27
+
+1998
+51.4
+20
+67.9
+27
+
+1999
+49.4
+20
+66.9
+27
+
+2000
+47.7
+19
+65.5
+27
+
+2001
+46.6
+19
+64.9
+26
+
+2002
+46.3
+19
+63.7
+26
+
+2003
+45.3
+19
+62.3
+26
+
+2004
+43.1
+19
+60.4
+26
+
+2005
+42.6
+18
+59.7
+26
+
+2006
+41.5
+18
+58.5
+26
+
+2007
+40.0
+18
+56.9
+26
+
+2008
+39.5
+18
+55.8
+26
+
+2009
+38.3
+18
+55.3
+26
+
+2010
+37.4
+18
+54.2
+27
+
+2011
+37.0
+18
+53.3
+26
+
+2012
+36.8
+18
+52.8
+26
+
+2013
+36.8
+18
+51.7
+26
+
+2014
+36.8
+18
+51.2
+25
+
+2015
+37.0
+18
+50.1
+25
+
+2016
+37.1
+17
+49.3
+24
+
+2017
+36.8
+17
+47.8
+23
+
+2018
+36.8
+17
+46.6
+23
+
+2019
+36.3
+17
+45.4
+22
+
+2020
+40.0
+16
+44.6
+18
+
+2021
+40.7
+15
+44.0
+16
+
+2022
+38.8
+16
+43.4
+18
+
+2023
+36.3
+16
+42.5
+19
+
+2024
+35.3
+17
+41.8
+20
+
+Ages 65+
+
+Year
+Heart Disease
+Cancer
+
+Rate Per 100,000
+% of Total Deaths
+Rate Per 100,000
+% of Total Deaths
+
+1975
+2767.9
+44
+994.3
+18
+
+1976
+2781.1
+44
+1017.9
+18
+
+1977
+2687.4
+44
+1022.8
+19
+
+1978
+2675.6
+44
+1035.0
+19
+
+1979
+2623.4
+45
+1042.4
+19
+
+1980
+2678.6
+44
+1058.9
+19
+
+1981
+2599.6
+44
+1061.1
+20
+
+1982
+2550.0
+44
+1074.7
+20
+
+1983
+2554.7
+44
+1083.9
+20
+
+1984
+2488.2
+43
+1093.2
+20
+
+1985
+2469.1
+42
+1097.5
+20
+
+1986
+2411.7
+42
+1108.1
+21
+
+1987
+2357.8
+41
+1112.7
+21
+
+1988
+2348.5
+40
+1121.2
+21
+
+1989
+2211.3
+39
+1140.0
+22
+
+1990
+2131.2
+39
+1148.5
+22
+
+1991
+2079.0
+38
+1154.8
+23
+
+1992
+2024.5
+38
+1154.9
+23
+
+1993
+2058.8
+37
+1163.3
+22
+
+1994
+1983.5
+37
+1158.1
+23
+
+1995
+1952.5
+36
+1154.5
+22
+
+1996
+1899.6
+36
+1143.0
+22
+
+1997
+1847.1
+35
+1129.1
+22
+
+1998
+1808.7
+35
+1120.1
+22
+
+1999
+1782.9
+34
+1126.4
+22
+
+2000
+1714.8
+33
+1120.4
+22
+
+2001
+1664.5
+32
+1105.0
+22
+
+2002
+1627.5
+32
+1097.9
+22
+
+2003
+1568.1
+31
+1080.4
+22
+
+2004
+1464.8
+30
+1061.5
+22
+
+2005
+1431.0
+30
+1053.9
+22
+
+2006
+1348.4
+29
+1036.8
+22
+
+2007
+1283.1
+28
+1025.7
+22
+
+2008
+1254.9
+28
+1010.2
+22
+
+2009
+1188.0
+27
+990.3
+22
+
+2010
+1157.2
+27
+985.6
+22
+
+2011
+1129.6
+26
+971.2
+22
+
+2012
+1107.3
+26
+959.1
+22
+
+2013
+1108.6
+26
+945.0
+21
+
+2014
+1088.6
+25
+936.7
+22
+
+2015
+1104.9
+25
+926.8
+21
+
+2016
+1082.5
+25
+912.9
+21
+
+2017
+1085.3
+25
+899.4
+21
+
+2018
+1078.5
+25
+882.4
+21
+
+2019
+1068.9
+25
+868.3
+21
+
+2020
+1100.3
+22
+857.2
+18
+
+2021
+1075.4
+22
+849.1
+18
+
+2022
+1076.8
+23
+834.6
+19
+
+2023
+1019.0
+24
+821.7
+20
+
+2024
+998.0
+24
+811.4
+20
+
+Ages <65
+
+Source: U.S. Mortality Files, National Center for Health Statistics, Centers for Disease Control and Prevention.
+
+Rates are age-adjusted.
+
+Ages 65+
+
+Source: U.S. Mortality Files, National Center for Health Statistics, Centers for Disease Control and Prevention.
+
+Rates are age-adjusted.
+
+Interactive Statistics with SEER*Explorer
+
+With SEER*Explorer, you can...
+
+Create custom graphs and tables
+
+Download data and images
+
+Share links to results
+
+SEER*Explorer is an interactive website that provides easy access to a wide range of SEER cancer statistics. It provides detailed statistics for a cancer site by sex, race, calendar year, age, and for a selected number of cancer sites, by stage and histology.
+
+Explore Additional Cancer Statistics
+
+More About Cancer Surveillance
+
+More Information
+
+Here are some resources for learning more about cancer surveillance:
